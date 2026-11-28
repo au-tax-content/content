@@ -1,155 +1,155 @@
 {
-  "fetched_at": "2026-11-28T09:11+00:00",
+  "fetched_at": "2026-11-28T13:25+00:00",
   "trending": [
     {
-      "audio_id": "1061351469184219",
-      "title": "Ghoulish Grooves (Reels Sound - Listicle)",
-      "display_artist": "Otis McDonald",
-      "duration_in_ms": 33910
-    },
-    {
-      "audio_id": "1417253966978163",
-      "title": "Quiet Down",
-      "display_artist": "Jackson Whalan",
-      "duration_in_ms": 68380
-    },
-    {
-      "audio_id": "776992364728059",
-      "title": "Magica (Instrumental)",
+      "audio_id": "719926354250794",
+      "title": "Magica",
       "display_artist": "half.cool",
       "duration_in_ms": 157782
     },
     {
-      "audio_id": "1361915537947793",
-      "title": "Smooth Like Silk",
-      "display_artist": "Brian Withycombe",
-      "duration_in_ms": 168044
+      "audio_id": "751749036366357",
+      "title": "Alive",
+      "display_artist": "Alan Avry",
+      "duration_in_ms": 157384
     },
     {
-      "audio_id": "1058192823775815",
-      "title": "Happy Techno",
-      "display_artist": "Ella Joy Meir",
-      "duration_in_ms": 128581
+      "audio_id": "649251140409579",
+      "title": "City Walk",
+      "display_artist": "Dhruv Goel",
+      "duration_in_ms": 86859
     },
     {
-      "audio_id": "284619490858224",
-      "title": "Be Happy (Instrumental)",
-      "display_artist": "J.Wire",
-      "duration_in_ms": 203731
+      "audio_id": "1383932499216748",
+      "title": "Blows",
+      "display_artist": "Tony Dark Eyes",
+      "duration_in_ms": 130000
     },
     {
-      "audio_id": "1096969411301220",
-      "title": "Good Love",
-      "display_artist": "Adam Griffith",
-      "duration_in_ms": 149255
-    },
-    {
-      "audio_id": "27981001488189072",
-      "title": "Starlight",
-      "display_artist": "cloud cover",
-      "duration_in_ms": 76670
-    },
-    {
-      "audio_id": "1352337306404213",
-      "title": "Redux (feat. My City Glory)",
-      "display_artist": "Ross Lara",
-      "duration_in_ms": 243803
-    },
-    {
-      "audio_id": "564171319633869",
-      "title": "Smiling",
-      "display_artist": "half.cool",
-      "duration_in_ms": 135666
-    },
-    {
-      "audio_id": "262939100157147",
-      "title": "Fofo Danba (feat. Gnawa of Hope)",
-      "display_artist": "Jayme Stone & David Travers-Smith",
-      "duration_in_ms": 227340
-    },
-    {
-      "audio_id": "1039998750519068",
-      "title": "Bling (Instrumental)",
-      "display_artist": "Sugartapes",
-      "duration_in_ms": 130730
-    },
-    {
-      "audio_id": "1283465480256117",
-      "title": "No Borders",
-      "display_artist": "Fellow Travelers",
-      "duration_in_ms": 204634
-    },
-    {
-      "audio_id": "969600794596390",
-      "title": "Sitaron Ke Pass",
-      "display_artist": "Rik Basu",
-      "duration_in_ms": 164040
-    },
-    {
-      "audio_id": "1384407049029080",
-      "title": "In The Swamp",
-      "display_artist": "Giulio Cercato",
-      "duration_in_ms": 128005
-    },
-    {
-      "audio_id": "1483304217150434",
-      "title": "Soft Oblivion",
-      "display_artist": "Sunday Scary",
-      "duration_in_ms": 81650
-    },
-    {
-      "audio_id": "1353423956484689",
-      "title": "Mejor (Better Without You)",
-      "display_artist": "Kolektivo",
-      "duration_in_ms": 145350
-    },
-    {
-      "audio_id": "986402833374088",
-      "title": "Traveling (Reels Sound - Reveal)",
-      "display_artist": "Mike Block",
-      "duration_in_ms": 15090
-    },
-    {
-      "audio_id": "1778243000276633",
-      "title": "Cruise Ship Robot",
-      "display_artist": "Fellow Travelers",
-      "duration_in_ms": 63364
-    },
-    {
-      "audio_id": "763775223134409",
-      "title": "Love Ka Funda",
-      "display_artist": "Neha Karode",
-      "duration_in_ms": 172540
-    },
-    {
-      "audio_id": "738343045653257",
-      "title": "Voice Of The Nomad (Instrumental)",
-      "display_artist": "Symphonic Planet",
-      "duration_in_ms": 222711
-    },
-    {
-      "audio_id": "1172555077735329",
-      "title": "Staring At The Sun (Instrumental)",
-      "display_artist": "Chela Rivas",
-      "duration_in_ms": 153490
-    },
-    {
-      "audio_id": "4644092079154714",
-      "title": "Sun Setting",
-      "display_artist": "cloud cover",
-      "duration_in_ms": 77920
-    },
-    {
-      "audio_id": "1103167153704657",
-      "title": "Seaside (feat. Kianna)",
-      "display_artist": "Giulio Cercato",
-      "duration_in_ms": 182732
-    },
-    {
-      "audio_id": "670370158013398",
-      "title": "First To The Finish Line",
+      "audio_id": "1393492214591308",
+      "title": "Your Life Keeps Changing",
       "display_artist": "Trout Recording",
-      "duration_in_ms": 197360
+      "duration_in_ms": 195848
+    },
+    {
+      "audio_id": "1147818560896993",
+      "title": "Moomba",
+      "display_artist": "Chela Rivas",
+      "duration_in_ms": 177650
+    },
+    {
+      "audio_id": "1256262805563232",
+      "title": "Fez Funk 71",
+      "display_artist": "Global Genius",
+      "duration_in_ms": 141850
+    },
+    {
+      "audio_id": "854498947596909",
+      "title": "Low Lamp Glow",
+      "display_artist": "cloud cover",
+      "duration_in_ms": 79250
+    },
+    {
+      "audio_id": "1293231607944747",
+      "title": "Blissful Morning 10s",
+      "display_artist": "Makana",
+      "duration_in_ms": 10001
+    },
+    {
+      "audio_id": "431031239099153",
+      "title": "Cumbia Del Gran Inka",
+      "display_artist": "Ecklectic Music",
+      "duration_in_ms": 210890
+    },
+    {
+      "audio_id": "1048580704644076",
+      "title": "Blurred",
+      "display_artist": "Vestevent",
+      "duration_in_ms": 63060
+    },
+    {
+      "audio_id": "1743387879788196",
+      "title": "Mayan Seed (Mayan Rap)",
+      "display_artist": "Pat Boy",
+      "duration_in_ms": 210840
+    },
+    {
+      "audio_id": "930063635946769",
+      "title": "Alright Okay (Instrumental)",
+      "display_artist": "Alex Blue",
+      "duration_in_ms": 207850
+    },
+    {
+      "audio_id": "1825796768391942",
+      "title": "Late Night Feels Right",
+      "display_artist": "Afterlight",
+      "duration_in_ms": 65973
+    },
+    {
+      "audio_id": "956037293363777",
+      "title": "Night Flight",
+      "display_artist": "Global Genius",
+      "duration_in_ms": 181149
+    },
+    {
+      "audio_id": "1745297583459379",
+      "title": "Night Vision",
+      "display_artist": "Giulio Cercato",
+      "duration_in_ms": 59560
+    },
+    {
+      "audio_id": "4279731068945414",
+      "title": "Work From Home",
+      "display_artist": "ill Think in ink",
+      "duration_in_ms": 69346
+    },
+    {
+      "audio_id": "957044555314519",
+      "title": "Soft Murmurs",
+      "display_artist": "Marshall Watson",
+      "duration_in_ms": 270610
+    },
+    {
+      "audio_id": "144656271808142",
+      "title": "Love On Me",
+      "display_artist": "Mike Floss",
+      "duration_in_ms": 136716
+    },
+    {
+      "audio_id": "1744694772899065",
+      "title": "Vaishnav Jan (Instrumental)",
+      "display_artist": "stereogully",
+      "duration_in_ms": 126070
+    },
+    {
+      "audio_id": "1078528543557591",
+      "title": "Impulso",
+      "display_artist": "Adam Griffith",
+      "duration_in_ms": 129737
+    },
+    {
+      "audio_id": "1433969201357515",
+      "title": "Batucada (Instrumental)",
+      "display_artist": "Chela Rivas",
+      "duration_in_ms": 118130
+    },
+    {
+      "audio_id": "2093431711024868",
+      "title": "Sunset Beach",
+      "display_artist": "bbox",
+      "duration_in_ms": 196210
+    },
+    {
+      "audio_id": "4061328070829826",
+      "title": "Snake Bites",
+      "display_artist": "Summer Islands",
+      "duration_in_ms": 69425
+    },
+    {
+      "audio_id": "998072695333315",
+      "title": "Last Night",
+      "display_artist": "Kolektivo",
+      "duration_in_ms": 191780
     }
   ],
   "searches": {
