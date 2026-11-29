@@ -21,5 +21,10 @@
   "audio_note": "Enjoy Yourself - LAVLO (hip-hop instrumental)",
   "format": "motion",
   "modelled_on": "Myth-bust / 'stop doing this' hooks with one number per card",
-  "status": "queued"
+  "status": "published",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18118457753135797",
+  "published_at": "2026-11-29T08:36:32.247556+00:00",
+  "permalink": "https://www.instagram.com/reel/DgUanHmiZk9/"
 }
