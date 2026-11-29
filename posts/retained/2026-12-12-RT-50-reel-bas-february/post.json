@@ -1,0 +1,22 @@
+{
+  "id": "RT-50",
+  "account": "retained",
+  "type": "reel",
+  "series": "Keep more",
+  "pillar": "compliance",
+  "publish_at": "2026-12-12T19:30:00+11:00",
+  "caption": "Oct–Dec BAS is due 28 February 2027.\n\nHere’s what goes in it: GST net (collected minus credits), PAYG withholding if you have employees, PAYG instalments if the ATO has set a rate for you.\n\nLodge early. Pay on time. No surprises.\n\n#retained #bas #gst #smallbusiness #australia",
+  "images": [],
+  "figures_checked": [
+    "GST registration threshold $75,000 turnover (ato.gov.au 15 Nov 2026)",
+    "Oct-Dec BAS due 28 February 2027 (ato.gov.au 15 Nov 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "2022652068369715",
+  "audio_note": "With Me - Giulio Cercato",
+  "format": "motion reel",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

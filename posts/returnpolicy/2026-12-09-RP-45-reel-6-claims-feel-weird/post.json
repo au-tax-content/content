@@ -1,0 +1,21 @@
+{
+  "id": "RP-45",
+  "account": "returnpolicy",
+  "type": "reel",
+  "series": "Pay less, legally",
+  "pillar": "claims",
+  "publish_at": "2026-12-09T12:30:00+11:00",
+  "caption": "6 work claims you’re probably not making.\n\nThe obvious ones: uniform, tools, home office. But these ones get missed.\n\nUnion fees. Income protection premiums (outside super). Sun protection for outdoor workers. Last year’s tax agent fee. Self-education for your current role. Work phone and internet.\n\nIf you spend it for work, check if it’s claimable. 2026–27.\n\n#returnpolicy #claimcheck #tax #australia #paylesslegally",
+  "images": [],
+  "figures_checked": [
+    "union fees, income protection, sun protection claimable 2026-27 (ato.gov.au 15 Nov 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "231239336414259",
+  "audio_note": "Right Here Right Now - Jumbo",
+  "format": "looping list",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

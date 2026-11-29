@@ -44,3 +44,9 @@
 | Clothing: conventional clothing not claimable; laundry $1 per load (50c mixed); sun protection claimable for prolonged outdoor work; tax agent fee and $2+ DGR donations deductible; work items $300 or less immediate, over $300 depreciated | n/a | ato.gov.au clothing-laundry-and-dry-cleaning-expenses; protective-items; managing-your-tax-affairs; fixed-rate-method | 15 Nov 2026 |
 | Business operating expenses: bad debts, bank fees, interest on business borrowings, accountant/tax agent/bookkeeper fees, insurance, business share of phone and internet | n/a | ato.gov.au deductions-for-other-operating-expenses | 15 Nov 2026 |
 | WFH fixed rate: still only 70c listed for 2024–25 and 2025–26; no 2026–27 rate published (do not state one) | 2025–26 | ato.gov.au fixed-rate-method | 15 Nov 2026 |
+
+## 29 Nov 2026 (week of 7–13 Dec): figures reuse
+
+All figures for Dec 7–13 posts reuse the 15 Nov 2026 verified entries above. No new ATO pages checked (figures unchanged). One new arithmetic entry:
+
+| RT-44 same-income comparison: sole trader $100K, no planning (Owner A) → $4,020 + 30%×$55,000 = $20,520 + $2,000 Medicare levy − $1,000 SBIO = $21,520; with $32,500 concessional super (Owner B) → taxable $67,500 → $4,020 + 30%×$22,500 = $10,770 + $1,350 Medicare levy − $1,000 SBIO + $4,875 fund tax (15%×$32,500) = $15,995; gap ~$5,525 | 2026–27 | Arithmetic from 2026–27 tax rates (15 Nov 2026) + super fund tax rate 15% | 29 Nov 2026 |

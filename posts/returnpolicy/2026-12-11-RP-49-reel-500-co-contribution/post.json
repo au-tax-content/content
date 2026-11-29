@@ -1,0 +1,21 @@
+{
+  "id": "RP-49",
+  "account": "returnpolicy",
+  "type": "reel",
+  "series": "Pay less, legally",
+  "pillar": "super",
+  "publish_at": "2026-12-11T19:30:00+11:00",
+  "caption": "The government will put $500 into your super. Most people miss it.\n\nSuper co-contribution: 50 cents for every $1 you contribute after tax. Max $500 per year.\n\nEligibility: income under $64,293 for 2026–27, phases out from $49,293. Must earn at least 10% from work or business.\n\nThe ATO adds it automatically after you lodge your return.\n\n#returnpolicy #super #paylesslegally #tax #australia",
+  "images": [],
+  "figures_checked": [
+    "super co-contribution max $500, lower threshold $49,293, higher $64,293 2026-27 (ato.gov.au 15 Nov 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "2662790980841451",
+  "audio_note": "Make Me - Giulio Cercato",
+  "format": "motion reel",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

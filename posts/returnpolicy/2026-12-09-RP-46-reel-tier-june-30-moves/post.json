@@ -1,0 +1,24 @@
+{
+  "id": "RP-46",
+  "account": "returnpolicy",
+  "type": "reel",
+  "series": "Pay less, legally",
+  "pillar": "lead",
+  "publish_at": "2026-12-09T19:30:00+11:00",
+  "caption": "I ranked 6 moves employees can make before June 30 (S–D tier).\n\nD: Doing nothing.\nC: Hospital cover to dodge the Medicare Levy Surcharge (over $105K singles).\nB: The $1,000 standard deduction — only the floor if your real claims are under it.\nA: Itemising deductions — track everything eligible.\nA: Carry-forward super — balance under $500K? Use unused caps from prior years.\nS: Salary sacrifice — 15% fund tax instead of your marginal rate. Set it up now.\n\nFigures: 2026–27.\n\n#returnpolicy #paylesslegally #tax #super #australia",
+  "images": [],
+  "figures_checked": [
+    "MLS singles threshold $105,000 2026-27 (ato.gov.au 15 Nov 2026)",
+    "standard deduction $1,000 2026-27 (ato.gov.au 15 Nov 2026)",
+    "carry-forward: balance under $500,000 at prior 30 June (ato.gov.au 15 Nov 2026)",
+    "concessional super cap $32,500 2026-27 (ato.gov.au 15 Nov 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "473593418286514",
+  "audio_note": "Wolf Party",
+  "format": "tier list",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

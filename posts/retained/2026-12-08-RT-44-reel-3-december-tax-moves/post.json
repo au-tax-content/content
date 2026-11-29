@@ -1,0 +1,27 @@
+{
+  "id": "RT-44",
+  "account": "retained",
+  "type": "reel",
+  "series": "Keep more",
+  "pillar": "lead",
+  "publish_at": "2026-12-08T19:30:00+11:00",
+  "caption": "Same profit. Very different tax bills.\n\nTwo sole traders. Same $100K income. One plans — one doesn’t.\n\nOwner A: $21,520 total tax. No planning.\nOwner B: $15,995 total tax. Maximises the $32,500 concessional super cap at 15% fund tax.\nGap: ~$5,500. Same profit.\n\nSuper contributions are locked until retirement — not right for everyone. Talk to a registered adviser.\nFigures: 2026–27.\n\n#retained #keepmore #tax #super #australia",
+  "images": [],
+  "figures_checked": [
+    "income tax rates 2026-27: 0/19/30/37/45% (ato.gov.au 15 Nov 2026)",
+    "Medicare levy 2% (ato.gov.au 15 Nov 2026)",
+    "SBIO 16% capped $1,000, turnover <$5M 2026-27 (ato.gov.au 15 Nov 2026)",
+    "concessional super cap $32,500 2026-27 (ato.gov.au 15 Nov 2026)",
+    "super fund tax rate 15% (ato.gov.au 15 Nov 2026)",
+    "Owner A arithmetic: $4,020 + 30%x$55,000 = $20,520 + $2,000 Medicare - $1,000 SBIO = $21,520 (checked 29 Nov 2026)",
+    "Owner B arithmetic: taxable $67,500 -> $4,020 + 30%x$22,500 = $10,770 + $1,350 Medicare - $1,000 SBIO + $4,875 fund tax = $15,995 (checked 29 Nov 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "473593418286514",
+  "audio_note": "Wolf Party",
+  "format": "motion reel",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

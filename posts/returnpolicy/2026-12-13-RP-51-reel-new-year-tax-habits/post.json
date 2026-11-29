@@ -1,0 +1,21 @@
+{
+  "id": "RP-51",
+  "account": "returnpolicy",
+  "type": "reel",
+  "series": "Pay less, legally",
+  "pillar": "lead",
+  "publish_at": "2026-12-13T19:30:00+11:00",
+  "caption": "New year money reset: 3 things to set up in January.\n\nMost people wait until tax time to get organised. That’s June — 6 months too late.\n\n1. Set up a receipts folder now. Photo everything work-related.\n2. Review your PAYG withholding. Income changed? Adjust now.\n3. Find your lost super. $21B+ unclaimed. About 4 million Australians held 2+ super accounts at 30 June 2026. Find them in MyGov.\n\n#returnpolicy #paylesslegally #tax #australia #super",
+  "images": [],
+  "figures_checked": [
+    "lost super $21B+, ~4 million people held 2+ accounts at 30 June 2026 (ato.gov.au 15 Nov 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "2022652068369715",
+  "audio_note": "With Me - Giulio Cercato",
+  "format": "motion reel",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

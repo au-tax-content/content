@@ -1,0 +1,24 @@
+{
+  "id": "RP-50",
+  "account": "returnpolicy",
+  "type": "reel",
+  "series": "Pay less, legally",
+  "pillar": "lead",
+  "publish_at": "2026-12-12T19:30:00+11:00",
+  "caption": "What your salary sacrifice actually saves you.\n\nIf you earn $80K and sacrifice $10K into super: taxed at 15% inside the fund, not at your 32% marginal rate (inc. Medicare levy).\n\nThat’s a $1,700 saving on $10K — still in your super, working for you.\n\nThe catch: reduces take-home pay, locked until retirement, capped at $32,500 total concessional. 2026–27.\n\n#returnpolicy #paylesslegally #super #tax #australia",
+  "images": [],
+  "figures_checked": [
+    "concessional super cap $32,500 2026-27 (ato.gov.au 15 Nov 2026)",
+    "super fund tax rate 15% (ato.gov.au 15 Nov 2026)",
+    "income tax + Medicare combined rate 32% at $80K income 2026-27 (ato.gov.au 15 Nov 2026)",
+    "saving arithmetic: 32%-15% = 17% on $10,000 = $1,700 (checked 29 Nov 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "735839672867594",
+  "audio_note": "Astral Plane",
+  "format": "motion reel",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

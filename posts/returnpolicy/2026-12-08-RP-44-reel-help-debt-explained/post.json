@@ -1,0 +1,21 @@
+{
+  "id": "RP-44",
+  "account": "returnpolicy",
+  "type": "reel",
+  "series": "Pay less, legally",
+  "pillar": "education",
+  "publish_at": "2026-12-08T19:30:00+11:00",
+  "caption": "HELP debt: how the system actually works.\n\nIt’s not standard interest — it’s indexed annually to CPI or WPI, whichever is lower.\n\nRepayments are automatic above $69,528 income (2026–27) — your employer withholds extra and it goes straight to the ATO.\n\nAnd a pay rise near the threshold doesn’t hurt: repayments are a percentage of income, not a cliff.\n\n#returnpolicy #helpdebt #tax #australia #paylesslegally",
+  "images": [],
+  "figures_checked": [
+    "HELP repayment threshold $69,528 2026-27 (ato.gov.au 15 Nov 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "943652184067967",
+  "audio_note": "City Of Gardens - Dhruv Goel",
+  "format": "motion reel",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

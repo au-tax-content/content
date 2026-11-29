@@ -1,0 +1,23 @@
+{
+  "id": "RP-42",
+  "account": "returnpolicy",
+  "type": "reel",
+  "series": "Pay less, legally",
+  "pillar": "education",
+  "publish_at": "2026-12-07T12:30:00+11:00",
+  "caption": "10 side hustle tax rules every earner should know.\n\nRunning a side hustle? The ATO knows too — Airbnb, Uber, Airtasker all report earnings directly.\n\nTaxable from dollar one. GST at $75K turnover. Deductions for genuine expenses. Records for 5 years.\n\nFigures: 2026–27.\n\n#returnpolicy #sidehustle #tax #australia #paylesslegally",
+  "images": [],
+  "figures_checked": [
+    "GST registration threshold $75,000 turnover (ato.gov.au 15 Nov 2026)",
+    "SBIO capped $1,000, turnover <$5M, sole traders 2026-27 (ato.gov.au 15 Nov 2026)",
+    "records retention 5 years (ato.gov.au 15 Nov 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "2304550026744012",
+  "audio_note": "Pulse Del Sol - Neon Avenue",
+  "format": "looping list",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

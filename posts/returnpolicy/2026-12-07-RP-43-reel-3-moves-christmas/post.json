@@ -1,0 +1,21 @@
+{
+  "id": "RP-43",
+  "account": "returnpolicy",
+  "type": "reel",
+  "series": "Pay less, legally",
+  "pillar": "lead",
+  "publish_at": "2026-12-07T19:30:00+11:00",
+  "caption": "3 things smart salary earners do before Christmas.\n\nMost people wait until June to think about tax. By then the good moves are gone.\n\n1. Review salary sacrifice — 6 months left in the financial year. Cap $32,500 concessional.\n2. Start a December receipts folder — work tools, training, anything for your job.\n3. Check your PAYG withholding — if your situation changed this year, adjust now.\n\nFigures: 2026–27.\n\n#returnpolicy #paylesslegally #tax #salary #australia",
+  "images": [],
+  "figures_checked": [
+    "concessional super cap $32,500 2026-27 (ato.gov.au 15 Nov 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "1202372983891890",
+  "audio_note": "Champion Heart",
+  "format": "motion reel",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

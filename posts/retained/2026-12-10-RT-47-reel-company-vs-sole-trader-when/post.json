@@ -1,0 +1,22 @@
+{
+  "id": "RT-47",
+  "account": "retained",
+  "type": "reel",
+  "series": "Keep more",
+  "pillar": "structure",
+  "publish_at": "2026-12-10T19:30:00+11:00",
+  "caption": "Going from sole trader to company? Here’s what actually changes.\n\nLower tax rate (25% vs up to 45%) sounds great — until you count the complexity.\n\nHow you pay yourself changes. ASIC fees, annual reporting, company tax returns. Worth paying a registered adviser to model the numbers before you switch.\n\nFigures: 2026–27.\n\n#retained #structure #tax #smallbusiness #australia",
+  "images": [],
+  "figures_checked": [
+    "base rate entity company tax rate 25%, turnover <$50M 2026-27 (ato.gov.au 15 Nov 2026)",
+    "top personal rate 45% + 2% Medicare 2026-27 (ato.gov.au 15 Nov 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "1202372983891890",
+  "audio_note": "Champion Heart",
+  "format": "motion reel",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

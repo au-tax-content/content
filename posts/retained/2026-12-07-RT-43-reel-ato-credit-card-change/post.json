@@ -1,0 +1,22 @@
+{
+  "id": "RT-43",
+  "account": "retained",
+  "type": "reel",
+  "series": "Keep more",
+  "pillar": "lead",
+  "publish_at": "2026-12-07T19:30:00+11:00",
+  "caption": "3 legal moves that cut your December tax bill.\n\nEvery dollar of planning now is worth more than a dollar later.\n\n1. Prepay up to 12 months of rent, insurance or subscriptions — deduction lands this year.\n2. Check your super cap — $32,500 concessional for 2026–27. What’s left?\n3. Sub-$20K asset purchase — instant write-off if you use it this year.\n\nAll three work best when checked with a registered adviser before December ends.\n\n#retained #keepmore #smallbusiness #tax #australia",
+  "images": [],
+  "figures_checked": [
+    "concessional super cap $32,500 2026-27 (ato.gov.au 15 Nov 2026)",
+    "instant asset write-off <$20,000 per asset, turnover <$10M 2026-27 (ato.gov.au 15 Nov 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "1717052108678607",
+  "audio_note": "Thorough",
+  "format": "motion reel",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

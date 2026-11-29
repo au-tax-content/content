@@ -1,5 +1,13 @@
 # Notes: what's working (newest first)
 
+## 29 Nov 2026: weekly run (week of 7–13 Dec)
+
+**Scorecard (22–28 Nov):** No new stats available yet — all 22–28 Nov posts were queued last run, so they may be publishing now. Follower count not refreshed mid-week. Format direction from prior weeks still holds: list loops and tier lists outperform 5-card motion on reach and ss/1k.
+
+**Decisions:** Keep 3 looping lists per account per week (12:30 pm Mon/Wed/Fri). One tier list per account. One ladder (RT-48). Rest: hook_c + point motion Reels. Voiceover still on hold — vidIQ credits reset 3 Dec, resume from 14 Dec run. No carousels or stories.
+
+**Built this run:** RT-42–RT-51 and RP-42–RP-51 (Mon 7 Dec–Sun 13 Dec). Format mix per account: 3 looping lists (RT/RP-42, RT/RP-45, RT/RP-48 at 12:30 pm), 1 tier list (RT/RP-46), 1 ladder (RT-48), 5 motion Reels with full-colour hook covers. All silent (no voiceover). All figures reused from 15 Nov figures.md check; RT-44 arithmetic verified independently (see figures.md).
+
 ## 22 Nov 2026: weekly run (week of 30 Nov–6 Dec)
 
 **Scorecard (15–21 Nov):** Retained 4 followers (unchanged). Return Policy 3 (unchanged). Best by reach: RT-19 list loop 124 (1 save, 8.1 ss/1k), RP-21 tier list 108 (1 save, 9.3 ss/1k), RP-19 list loop 101, RT-21 tier list 68. Best ss/1k: RT-20 ladder 43.5 (1 save, 23 reach), RP-22 list loop 31.2 (1 save, 32 reach). Experiment result: list loops and tier lists outperform 5-card motion on both reach and ss/1k — these are the new default for high-volume slots. Voiced Reels (RT/RP-17) published Fri; too early to judge. 12:30 pm looping slots earn strong saves despite lower reach.

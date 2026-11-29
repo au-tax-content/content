@@ -1,0 +1,23 @@
+{
+  "id": "RT-46",
+  "account": "retained",
+  "type": "reel",
+  "series": "Keep more",
+  "pillar": "lead",
+  "publish_at": "2026-12-09T19:30:00+11:00",
+  "caption": "I ranked 6 December tax moves for business owners (S–D tier).\n\nD: Ignoring December — half the year gone with no plan.\nC: Christmas party spend — not a tax strategy.\nB: Buying things just to claim — only right if you needed it.\nA: Prepaying expenses — pulls deductions forward legally.\nA: Checking your super cap — $32,500 for 2026–27.\nS: Booking your adviser now — one December meeting sets your whole June strategy.\n\n#retained #keepmore #tax #smallbusiness #australia",
+  "images": [],
+  "figures_checked": [
+    "concessional super cap $32,500 2026-27 (ato.gov.au 15 Nov 2026)",
+    "FBT minor benefit exemption <$300 per person (ato.gov.au 15 Nov 2026)",
+    "instant asset write-off <$20,000 per asset 2026-27 (ato.gov.au 15 Nov 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "231239336414259",
+  "audio_note": "Right Here Right Now - Jumbo",
+  "format": "tier list",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}
