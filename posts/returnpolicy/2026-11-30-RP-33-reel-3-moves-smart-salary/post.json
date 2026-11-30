@@ -13,12 +13,17 @@
     "standard deduction $1,000 from 2026-27 (ato.gov.au 15 Nov 2026)",
     "carry-forward super: balance under $500K at prior 30 June (ato.gov.au 15 Nov 2026)"
   ],
-  "status": "queued",
+  "status": "published",
   "trial": true,
   "graduation": "SS_PERFORMANCE",
   "audio_id": "881039403273388",
   "audio_note": "Show Me Cape Town - The.Wav",
   "format": "motion reel",
   "video": "reel.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18114734708524100",
+  "published_at": "2026-11-30T17:14:38.002419+00:00",
+  "permalink": "https://www.instagram.com/reel/DgX6yEtjY0r/"
 }
