@@ -1,6 +1,6 @@
 # Instagram stats
 
-Updated Mon 30 Nov 2026, 12:46 PM (Sydney). Refreshes about every 4 hours.
+Updated Tue 01 Dec 2026, 2:43 AM (Sydney). Refreshes about every 4 hours.
 
 ## Retained (@retained.au)
 
@@ -24,7 +24,7 @@ Updated Mon 30 Nov 2026, 12:46 PM (Sydney). Refreshes about every 4 hours.
 | [RT-04](https://www.instagram.com/reel/DfOqmDajkQk/) | Reels | 105 | 0 | 0 | 0 |
 | [RT-30](https://www.instagram.com/reel/DgR2Y2xgCEc/) | Reels | 103 | 0 | 1 | 0 |
 | [RT-14R](https://www.instagram.com/reel/Dfoqe3NILfO/) | Reels | 102 | 0 | 0 | 0 |
-| [RT-29](https://www.instagram.com/reel/DgPS46IjE4y/) | Reels | 96 | 0 | 0 | 0 |
+| [RT-32](https://www.instagram.com/reel/DgWpX_6l30u/) | Reels | 99 | 0 | 0 | 0 |
 
 ## Return Policy (@returnpolicy.au)
 
