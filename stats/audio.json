@@ -1,155 +1,155 @@
 {
-  "fetched_at": "2026-12-01T07:01+00:00",
+  "fetched_at": "2026-12-02T05:55+00:00",
   "trending": [
     {
-      "audio_id": "1702338174425471",
-      "title": "Forever Lost",
-      "display_artist": "cloud cover",
-      "duration_in_ms": 63601
+      "audio_id": "870219450754554",
+      "title": "We Are One (feat. Phillip J. Moore)",
+      "display_artist": "Mignon Geli",
+      "duration_in_ms": 198782
     },
     {
-      "audio_id": "363362966455554",
-      "title": "There's A Look In Your Eyes",
+      "audio_id": "1364566625814248",
+      "title": "Hold The Moment",
+      "display_artist": "Giulio Cercato",
+      "duration_in_ms": 55670
+    },
+    {
+      "audio_id": "6336323856380054",
+      "title": "Além Do Amor (Instrumental)",
+      "display_artist": "Che Robot",
+      "duration_in_ms": 257335
+    },
+    {
+      "audio_id": "1714954266435519",
+      "title": "Where To Now",
+      "display_artist": "Jordan Olmos",
+      "duration_in_ms": 66744
+    },
+    {
+      "audio_id": "683617687081103",
+      "title": "It's Over (Instrumental)",
       "display_artist": "Sleeping Lion",
-      "duration_in_ms": 176320
+      "duration_in_ms": 174050
     },
     {
-      "audio_id": "1057105246775705",
-      "title": "Coffee Shop Talk",
-      "display_artist": "Fellow Travelers",
-      "duration_in_ms": 63427
-    },
-    {
-      "audio_id": "480051914948119",
-      "title": "Dark Electronic Dance",
-      "display_artist": "bbox",
-      "duration_in_ms": 197560
-    },
-    {
-      "audio_id": "464510029914589",
-      "title": "Sleep & Breathe",
-      "display_artist": "Sugartapes",
-      "duration_in_ms": 156050
-    },
-    {
-      "audio_id": "702018822158454",
-      "title": "The Unknown",
-      "display_artist": "Ruby Amanfu",
-      "duration_in_ms": 210195
-    },
-    {
-      "audio_id": "1189504656286815",
-      "title": "Good Vibration (Instrumental)",
-      "display_artist": "Alex Blue",
-      "duration_in_ms": 185559
-    },
-    {
-      "audio_id": "1845014635967563",
-      "title": "Show It To Me",
-      "display_artist": "Kiri T",
-      "duration_in_ms": 174260
-    },
-    {
-      "audio_id": "907252617773606",
-      "title": "Breaking News (feat. Poccex)",
-      "display_artist": "Jumbo",
-      "duration_in_ms": 159049
-    },
-    {
-      "audio_id": "562186269039676",
-      "title": "Timing The Essence",
-      "display_artist": "Paul Fowler",
-      "duration_in_ms": 207250
-    },
-    {
-      "audio_id": "1224866571907397",
-      "title": "Cinematic Journey",
-      "display_artist": "Global Genius",
-      "duration_in_ms": 182860
-    },
-    {
-      "audio_id": "3596436567305197",
-      "title": "Bass (Reels Sound - Before And After)",
-      "display_artist": "Tony Dark Eyes",
-      "duration_in_ms": 16237
-    },
-    {
-      "audio_id": "649597917341596",
-      "title": "Hypercosmos (Reels Sound - Before And After)",
-      "display_artist": "Ella Joy Meir",
-      "duration_in_ms": 14833
-    },
-    {
-      "audio_id": "1278888264201782",
-      "title": "Put Your Hands Up",
+      "audio_id": "1041212245191400",
+      "title": "Wahoo",
       "display_artist": "cloud cover",
-      "duration_in_ms": 63260
+      "duration_in_ms": 56740
     },
     {
-      "audio_id": "220485707356668",
-      "title": "Son",
-      "display_artist": "Trout Recording",
-      "duration_in_ms": 180050
-    },
-    {
-      "audio_id": "2283472035193994",
-      "title": "Yum Yum Munch (Instrumental)",
-      "display_artist": "Ethan Schreiber",
-      "duration_in_ms": 141739
-    },
-    {
-      "audio_id": "1835436140952677",
-      "title": "Cabaret",
-      "display_artist": "Lightbox Music",
-      "duration_in_ms": 66300
-    },
-    {
-      "audio_id": "7415628768457581",
-      "title": "Fabi",
-      "display_artist": "Debjit Mahalanobis",
-      "duration_in_ms": 164498
-    },
-    {
-      "audio_id": "1477883946409356",
-      "title": "Safety",
+      "audio_id": "1671289783764236",
+      "title": "Fresh Air",
       "display_artist": "Adam Griffith",
-      "duration_in_ms": 202670
+      "duration_in_ms": 135250
     },
     {
-      "audio_id": "955432783384476",
-      "title": "Swan Lake Theme",
+      "audio_id": "397890202830542",
+      "title": "Carry The Motion",
+      "display_artist": "Global Genius",
+      "duration_in_ms": 194029
+    },
+    {
+      "audio_id": "320318480591717",
+      "title": "I Came Here To Dance",
+      "display_artist": "Jonny Houlihan",
+      "duration_in_ms": 212707
+    },
+    {
+      "audio_id": "1725690515216698",
+      "title": "Ron Ron",
+      "display_artist": "cloud cover",
+      "duration_in_ms": 60050
+    },
+    {
+      "audio_id": "869642962533139",
+      "title": "Street Dial",
+      "display_artist": "bbox",
+      "duration_in_ms": 64667
+    },
+    {
+      "audio_id": "1036422432422410",
+      "title": "Believe",
+      "display_artist": "LAVLO",
+      "duration_in_ms": 53590
+    },
+    {
+      "audio_id": "6292848014114761",
+      "title": "Glimmers",
+      "display_artist": "Jason Lesser",
+      "duration_in_ms": 194103
+    },
+    {
+      "audio_id": "1055818827037175",
+      "title": "Picture Perfect Method",
+      "display_artist": "erloom",
+      "duration_in_ms": 68980
+    },
+    {
+      "audio_id": "332160099200008",
+      "title": "Meditations",
+      "display_artist": "Adam Griffith",
+      "duration_in_ms": 152440
+    },
+    {
+      "audio_id": "1420506855161752",
+      "title": "Jupiter",
+      "display_artist": "hoyeon",
+      "duration_in_ms": 212050
+    },
+    {
+      "audio_id": "650403633770454",
+      "title": "VHS From December",
+      "display_artist": "Golden Braid Productions",
+      "duration_in_ms": 185764
+    },
+    {
+      "audio_id": "482669058185061",
+      "title": "Livin' In A Small Town (Instrumental)",
+      "display_artist": "Jonny Houlihan",
+      "duration_in_ms": 201290
+    },
+    {
+      "audio_id": "2583631098737267",
+      "title": "Window Haze",
+      "display_artist": "cloud cover",
+      "duration_in_ms": 62910
+    },
+    {
+      "audio_id": "985096574585846",
+      "title": "All Is Not Lost",
+      "display_artist": "Fellow Travelers",
+      "duration_in_ms": 63708
+    },
+    {
+      "audio_id": "1527675952172457",
+      "title": "Something Smells",
+      "display_artist": "Summer Islands",
+      "duration_in_ms": 70180
+    },
+    {
+      "audio_id": "2494128447733314",
+      "title": "Rush Against The Clock",
+      "display_artist": "Bloom",
+      "duration_in_ms": 62564
+    },
+    {
+      "audio_id": "667709151693541",
+      "title": "Soba (Sober) (feat. Sweech)",
+      "display_artist": "Afro Sound Machine",
+      "duration_in_ms": 196146
+    },
+    {
+      "audio_id": "592103269608712",
+      "title": "Halloween Night",
       "display_artist": "Mike Block",
-      "duration_in_ms": 163688
+      "duration_in_ms": 150819
     },
     {
-      "audio_id": "2380967985603637",
-      "title": "Cute Anticipation (Reels Sound - Listicle)",
-      "display_artist": "POTG",
-      "duration_in_ms": 12521
-    },
-    {
-      "audio_id": "1265020142291183",
-      "title": "One Chance (Instrumental)",
-      "display_artist": "Tony Dark Eyes",
-      "duration_in_ms": 151485
-    },
-    {
-      "audio_id": "1436329540537190",
-      "title": "Reflect And Rise 10s",
-      "display_artist": "Abby Posner",
-      "duration_in_ms": 10000
-    },
-    {
-      "audio_id": "1608074139737990",
-      "title": "Dune",
-      "display_artist": "Vibeyard",
-      "duration_in_ms": 218180
-    },
-    {
-      "audio_id": "2448155038677518",
-      "title": "Bhaalo Aachhi",
-      "display_artist": "Aritra Banerjee",
-      "duration_in_ms": 156755
+      "audio_id": "410556654559068",
+      "title": "What We Ain't Gone Do (feat. Plum Soul)",
+      "display_artist": "Jumbo",
+      "duration_in_ms": 232850
     }
   ],
   "searches": {
@@ -161,22 +161,22 @@
         "duration_in_ms": 182050
       },
       {
-        "audio_id": "2697378737086947",
-        "title": "Floods",
-        "display_artist": "Trout Recording",
-        "duration_in_ms": 152778
+        "audio_id": "302055452405923",
+        "title": "Me Gusta (Instrumental)",
+        "display_artist": "Giulio Cercato",
+        "duration_in_ms": 170715
       },
       {
-        "audio_id": "1567253696692852",
-        "title": "Jing Wu Shan (feat. Chinese Performing Arts of North America)",
-        "display_artist": "Mike Block (Producer)",
-        "duration_in_ms": 265477
+        "audio_id": "393903371411311",
+        "title": "The Nerve",
+        "display_artist": "Elad Marish",
+        "duration_in_ms": 216262
       },
       {
-        "audio_id": "1852688158814799",
-        "title": "Hypnotized (Instrumental)",
-        "display_artist": "Company Money",
-        "duration_in_ms": 172973
+        "audio_id": "871757270197013",
+        "title": "Scent of Sakura",
+        "display_artist": "Makana",
+        "duration_in_ms": 185504
       },
       {
         "audio_id": "649135317201397",
@@ -191,28 +191,28 @@
         "duration_in_ms": 179761
       },
       {
+        "audio_id": "417003198161987",
+        "title": "Cook It",
+        "display_artist": "Giulio Cercato",
+        "duration_in_ms": 125940
+      },
+      {
+        "audio_id": "1033455569449469",
+        "title": "Peace",
+        "display_artist": "LAVLO",
+        "duration_in_ms": 66420
+      },
+      {
+        "audio_id": "858102825742336",
+        "title": "Paralyzed Remix (Adam Griffith)",
+        "display_artist": "The K Club",
+        "duration_in_ms": 174435
+      },
+      {
         "audio_id": "2263439694405407",
         "title": "Golden Ascent",
         "display_artist": "Afterlight",
         "duration_in_ms": 65244
-      },
-      {
-        "audio_id": "1011961334426779",
-        "title": "Stillness",
-        "display_artist": "Daria Novo",
-        "duration_in_ms": 214620
-      },
-      {
-        "audio_id": "1899119408160179",
-        "title": "Mango",
-        "display_artist": "cloud cover",
-        "duration_in_ms": 48050
-      },
-      {
-        "audio_id": "1744948239772680",
-        "title": "Greatness",
-        "display_artist": "Jordan Olmos",
-        "duration_in_ms": 67660
       }
     ],
     "upbeat": [
@@ -229,34 +229,10 @@
         "duration_in_ms": 189134
       },
       {
-        "audio_id": "1852688158814799",
-        "title": "Hypnotized (Instrumental)",
-        "display_artist": "Company Money",
-        "duration_in_ms": 172973
-      },
-      {
         "audio_id": "975879893476442",
         "title": "Excited Day",
         "display_artist": "bbox",
         "duration_in_ms": 168048
-      },
-      {
-        "audio_id": "322514430236001",
-        "title": "Chasing Dreams",
-        "display_artist": "Giulio Cercato",
-        "duration_in_ms": 150458
-      },
-      {
-        "audio_id": "1066877225925121",
-        "title": "Way To Go",
-        "display_artist": "LAVLO",
-        "duration_in_ms": 53539
-      },
-      {
-        "audio_id": "1398708005534148",
-        "title": "Walk",
-        "display_artist": "LAVLO",
-        "duration_in_ms": 63400
       },
       {
         "audio_id": "1648815539871528",
@@ -275,6 +251,30 @@
         "title": "Greatness",
         "display_artist": "Jordan Olmos",
         "duration_in_ms": 67660
+      },
+      {
+        "audio_id": "1834841137494500",
+        "title": "Cool",
+        "display_artist": "LAVLO",
+        "duration_in_ms": 57910
+      },
+      {
+        "audio_id": "1511880570018285",
+        "title": "You Got This",
+        "display_artist": "Ecklectic Music",
+        "duration_in_ms": 219708
+      },
+      {
+        "audio_id": "308408673009800",
+        "title": "Ball Out",
+        "display_artist": "Jumbo",
+        "duration_in_ms": 153563
+      },
+      {
+        "audio_id": "969525530686955",
+        "title": "Shine On Me",
+        "display_artist": "Alan Avry",
+        "duration_in_ms": 169467
       }
     ],
     "chill": [
@@ -291,28 +291,34 @@
         "duration_in_ms": 178680
       },
       {
+        "audio_id": "558304531804241",
+        "title": "Hark The Herald Angels Sing",
+        "display_artist": "Brian Withycombe",
+        "duration_in_ms": 192430
+      },
+      {
+        "audio_id": "501344033570684",
+        "title": "The Gift of Time",
+        "display_artist": "Lyle Workman",
+        "duration_in_ms": 210351
+      },
+      {
+        "audio_id": "1532889486896230",
+        "title": "Busy",
+        "display_artist": "Kiri T",
+        "duration_in_ms": 175699
+      },
+      {
         "audio_id": "1256638451637432",
         "title": "Beautiful Life",
         "display_artist": "CALIDAD",
         "duration_in_ms": 170071
       },
       {
-        "audio_id": "2697378737086947",
-        "title": "Floods",
-        "display_artist": "Trout Recording",
-        "duration_in_ms": 152778
-      },
-      {
         "audio_id": "622819303274042",
         "title": "Good Time",
         "display_artist": "Alex Blue",
         "duration_in_ms": 141092
-      },
-      {
-        "audio_id": "302055452405923",
-        "title": "Me Gusta (Instrumental)",
-        "display_artist": "Giulio Cercato",
-        "duration_in_ms": 170715
       },
       {
         "audio_id": "441492899942129",
@@ -331,26 +337,20 @@
         "title": "Lofi Street",
         "display_artist": "bbox",
         "duration_in_ms": 182050
-      },
-      {
-        "audio_id": "358728548154546",
-        "title": "Shizuka",
-        "display_artist": "Adam Griffith, Austin Woodward",
-        "duration_in_ms": 244950
       }
     ],
     "money": [
+      {
+        "audio_id": "359619438592783",
+        "title": "Money",
+        "display_artist": "Mika Lett",
+        "duration_in_ms": 166203
+      },
       {
         "audio_id": "1041212245191400",
         "title": "Wahoo",
         "display_artist": "cloud cover",
         "duration_in_ms": 56740
-      },
-      {
-        "audio_id": "1579921342191993",
-        "title": "Motive (Instrumental)",
-        "display_artist": "Giulio Cercato",
-        "duration_in_ms": 189134
       },
       {
         "audio_id": "1511524456082021",
@@ -365,16 +365,16 @@
         "duration_in_ms": 198157
       },
       {
-        "audio_id": "1852688158814799",
-        "title": "Hypnotized (Instrumental)",
-        "display_artist": "Company Money",
-        "duration_in_ms": 172973
-      },
-      {
         "audio_id": "761131722980126",
         "title": "Summertime",
         "display_artist": "Phury",
         "duration_in_ms": 177929
+      },
+      {
+        "audio_id": "1108285910189784",
+        "title": "Knockout",
+        "display_artist": "Adam Griffith",
+        "duration_in_ms": 137167
       },
       {
         "audio_id": "643525747669446",
@@ -383,22 +383,22 @@
         "duration_in_ms": 124128
       },
       {
-        "audio_id": "322514430236001",
-        "title": "Chasing Dreams",
-        "display_artist": "Giulio Cercato",
-        "duration_in_ms": 150458
-      },
-      {
-        "audio_id": "1804932633795858",
-        "title": "Traka",
-        "display_artist": "Tony Dark Eyes",
-        "duration_in_ms": 121925
+        "audio_id": "634264354692567",
+        "title": "Feel Me Now",
+        "display_artist": "Julia Gartha",
+        "duration_in_ms": 152124
       },
       {
         "audio_id": "1060743318649873",
         "title": "Climb",
         "display_artist": "Maxsickboy",
         "duration_in_ms": 162310
+      },
+      {
+        "audio_id": "1287075799560528",
+        "title": "Here For The Savings (Reels Sound - Photo Dump)",
+        "display_artist": "Joe Kye",
+        "duration_in_ms": 28800
       }
     ],
     "corporate": [
@@ -409,16 +409,22 @@
         "duration_in_ms": 189134
       },
       {
-        "audio_id": "1852688158814799",
-        "title": "Hypnotized (Instrumental)",
-        "display_artist": "Company Money",
-        "duration_in_ms": 172973
+        "audio_id": "1704551184273568",
+        "title": "Waves (Instrumental)",
+        "display_artist": "Giulio Cercato",
+        "duration_in_ms": 138800
       },
       {
         "audio_id": "1398708005534148",
         "title": "Walk",
         "display_artist": "LAVLO",
         "duration_in_ms": 63400
+      },
+      {
+        "audio_id": "497518643975940",
+        "title": "We Fly High",
+        "display_artist": "Giulio Cercato",
+        "duration_in_ms": 160725
       },
       {
         "audio_id": "567822229681461",
@@ -445,25 +451,25 @@
         "duration_in_ms": 128729
       },
       {
-        "audio_id": "2133049300441390",
-        "title": "Matcha Latte",
-        "display_artist": "Giulio Cercato",
-        "duration_in_ms": 115982
+        "audio_id": "1511880570018285",
+        "title": "You Got This",
+        "display_artist": "Ecklectic Music",
+        "duration_in_ms": 219708
       },
       {
-        "audio_id": "523966117385305",
-        "title": "Big Leagues (Instrumental)",
-        "display_artist": "Mike Floss",
-        "duration_in_ms": 127863
-      },
-      {
-        "audio_id": "1043691433415099",
-        "title": "Feelings",
-        "display_artist": "Giulio Cercato",
-        "duration_in_ms": 138120
+        "audio_id": "735839672867594",
+        "title": "Astral Plane (Instrumental)",
+        "display_artist": "bbox",
+        "duration_in_ms": 170050
       }
     ],
     "hip hop instrumental": [
+      {
+        "audio_id": "920231970522157",
+        "title": "Open Air",
+        "display_artist": "Tokay",
+        "duration_in_ms": 179761
+      },
       {
         "audio_id": "111592121784382",
         "title": "You (Instrumental)",
@@ -477,22 +483,16 @@
         "duration_in_ms": 57910
       },
       {
-        "audio_id": "333708399180717",
-        "title": "Rings",
-        "display_artist": "Otis McDonald",
-        "duration_in_ms": 160873
+        "audio_id": "969525530686955",
+        "title": "Shine On Me",
+        "display_artist": "Alan Avry",
+        "duration_in_ms": 169467
       },
       {
-        "audio_id": "4209504865938640",
-        "title": "Enjoy Yourself",
+        "audio_id": "1068592065620532",
+        "title": "Legendary",
         "display_artist": "LAVLO",
-        "duration_in_ms": 55890
-      },
-      {
-        "audio_id": "877681320343875",
-        "title": "Central Park Romance",
-        "display_artist": "Global Genius",
-        "duration_in_ms": 175947
+        "duration_in_ms": 67490
       },
       {
         "audio_id": "1230234233801424",
@@ -519,10 +519,10 @@
         "duration_in_ms": 58745
       },
       {
-        "audio_id": "1068592065620532",
-        "title": "Legendary",
-        "display_artist": "LAVLO",
-        "duration_in_ms": 67490
+        "audio_id": "2913736298667265",
+        "title": "Kickstand",
+        "display_artist": "Lance Taber",
+        "duration_in_ms": 220831
       }
     ],
     "piano": [
@@ -533,16 +533,16 @@
         "duration_in_ms": 143830
       },
       {
-        "audio_id": "667025948686455",
-        "title": "Colors (Instrumental)",
-        "display_artist": "Yosi Mesbah",
-        "duration_in_ms": 186122
+        "audio_id": "558304531804241",
+        "title": "Hark The Herald Angels Sing",
+        "display_artist": "Brian Withycombe",
+        "duration_in_ms": 192430
       },
       {
-        "audio_id": "1154971944635968",
-        "title": "Make My Day",
-        "display_artist": "Marshall Rogalski",
-        "duration_in_ms": 181333
+        "audio_id": "501344033570684",
+        "title": "The Gift of Time",
+        "display_artist": "Lyle Workman",
+        "duration_in_ms": 210351
       },
       {
         "audio_id": "198902316154823",
@@ -551,16 +551,28 @@
         "duration_in_ms": 192597
       },
       {
-        "audio_id": "2697378737086947",
-        "title": "Floods",
-        "display_artist": "Trout Recording",
-        "duration_in_ms": 152778
+        "audio_id": "1532889486896230",
+        "title": "Busy",
+        "display_artist": "Kiri T",
+        "duration_in_ms": 175699
       },
       {
         "audio_id": "622819303274042",
         "title": "Good Time",
         "display_artist": "Alex Blue",
         "duration_in_ms": 141092
+      },
+      {
+        "audio_id": "887314389758766",
+        "title": "La La La",
+        "display_artist": "Julia Gartha",
+        "duration_in_ms": 142663
+      },
+      {
+        "audio_id": "302055452405923",
+        "title": "Me Gusta (Instrumental)",
+        "display_artist": "Giulio Cercato",
+        "duration_in_ms": 170715
       },
       {
         "audio_id": "976299230340697",
@@ -573,21 +585,21 @@
         "title": "Peaceful Piano",
         "display_artist": "Dr. Pheel",
         "duration_in_ms": 176250
-      },
-      {
-        "audio_id": "544713431841568",
-        "title": "Lofi Street",
-        "display_artist": "bbox",
-        "duration_in_ms": 182050
-      },
-      {
-        "audio_id": "1955898858137826",
-        "title": "Obsession",
-        "display_artist": "Daria Novo",
-        "duration_in_ms": 179910
       }
     ],
     "emotional": [
+      {
+        "audio_id": "2455125054821634",
+        "title": "Reflections (Instrumental)",
+        "display_artist": "Ella Joy Meir",
+        "duration_in_ms": 192050
+      },
+      {
+        "audio_id": "959794905484673",
+        "title": "Slow Down (feat. Dawson March)",
+        "display_artist": "The K Club",
+        "duration_in_ms": 152760
+      },
       {
         "audio_id": "632269391951772",
         "title": "The Pearly Gates",
@@ -601,22 +613,16 @@
         "duration_in_ms": 190128
       },
       {
-        "audio_id": "826323313280758",
-        "title": "Who You Are (Instrumental)",
-        "display_artist": "Ruby Amanfu",
-        "duration_in_ms": 201750
+        "audio_id": "2882485818586067",
+        "title": "Intoku (Giving In Secret)",
+        "display_artist": "Ross Lara",
+        "duration_in_ms": 152050
       },
       {
         "audio_id": "296861997666070",
         "title": "The Nature Of Memories",
         "display_artist": "Dhruv Goel",
         "duration_in_ms": 152354
-      },
-      {
-        "audio_id": "134367083941949",
-        "title": "Moments Emotional",
-        "display_artist": "Scott Dugdale",
-        "duration_in_ms": 71561
       },
       {
         "audio_id": "1418770625449048",
@@ -631,36 +637,30 @@
         "duration_in_ms": 317873
       },
       {
+        "audio_id": "134367083941949",
+        "title": "Moments Emotional",
+        "display_artist": "Scott Dugdale",
+        "duration_in_ms": 71561
+      },
+      {
+        "audio_id": "826323313280758",
+        "title": "Who You Are (Instrumental)",
+        "display_artist": "Ruby Amanfu",
+        "duration_in_ms": 201750
+      }
+    ],
+    "inspirational": [
+      {
         "audio_id": "2455125054821634",
         "title": "Reflections (Instrumental)",
         "display_artist": "Ella Joy Meir",
         "duration_in_ms": 192050
       },
-      {
-        "audio_id": "984456724611827",
-        "title": "Hope Begins",
-        "display_artist": "Neon Avenue",
-        "duration_in_ms": 64260
-      },
-      {
-        "audio_id": "1051788687548982",
-        "title": "Rewind",
-        "display_artist": "Giulio Cercato",
-        "duration_in_ms": 60050
-      }
-    ],
-    "inspirational": [
       {
         "audio_id": "1319124309324174",
         "title": "Imagination",
         "display_artist": "TRC Orchestral",
         "duration_in_ms": 153283
-      },
-      {
-        "audio_id": "2455125054821634",
-        "title": "Reflections (Instrumental)",
-        "display_artist": "Ella Joy Meir",
-        "duration_in_ms": 192050
       },
       {
         "audio_id": "565118654020261",
@@ -669,34 +669,22 @@
         "duration_in_ms": 187162
       },
       {
-        "audio_id": "984456724611827",
-        "title": "Hope Begins",
-        "display_artist": "Neon Avenue",
-        "duration_in_ms": 64260
-      },
-      {
-        "audio_id": "2569981020089689",
-        "title": "Momentum Rising",
-        "display_artist": "Auralux",
-        "duration_in_ms": 61531
-      },
-      {
-        "audio_id": "540038253374475",
-        "title": "Laconia",
-        "display_artist": "Adam Griffith",
-        "duration_in_ms": 161079
-      },
-      {
-        "audio_id": "27908405255457112",
-        "title": "When It Sparks",
-        "display_artist": "Magnetic Sirens",
-        "duration_in_ms": 61340
+        "audio_id": "1232530197323594",
+        "title": "Reflect And Rise",
+        "display_artist": "Abby Posner",
+        "duration_in_ms": 142456
       },
       {
         "audio_id": "24357110390657450",
         "title": "Elevate",
         "display_artist": "Giulio Cercato",
         "duration_in_ms": 114844
+      },
+      {
+        "audio_id": "540038253374475",
+        "title": "Laconia",
+        "display_artist": "Adam Griffith",
+        "duration_in_ms": 161079
       },
       {
         "audio_id": "1026516668753132",
@@ -709,6 +697,18 @@
         "title": "You Can Do It",
         "display_artist": "Global Genius",
         "duration_in_ms": 157357
+      },
+      {
+        "audio_id": "1552110258235996",
+        "title": "Vathapi Ganapathim Adi (feat. Arun Ramamurthy)",
+        "display_artist": "Mike Block (Producer)",
+        "duration_in_ms": 193888
+      },
+      {
+        "audio_id": "529190960794722",
+        "title": "Full Throttle",
+        "display_artist": "Trout Recording",
+        "duration_in_ms": 202329
       }
     ],
     "acoustic": [
@@ -719,10 +719,10 @@
         "duration_in_ms": 134546
       },
       {
-        "audio_id": "1011961334426779",
-        "title": "Stillness",
-        "display_artist": "Daria Novo",
-        "duration_in_ms": 214620
+        "audio_id": "4724608451159342",
+        "title": "Sunny Days",
+        "display_artist": "Giulio Cercato",
+        "duration_in_ms": 59950
       },
       {
         "audio_id": "536113000332712",
@@ -731,22 +731,28 @@
         "duration_in_ms": 163590
       },
       {
-        "audio_id": "2821317758248024",
-        "title": "Feels So Good",
-        "display_artist": "Giulio Cercato",
-        "duration_in_ms": 59200
-      },
-      {
         "audio_id": "1681984019700492",
         "title": "Feeling Good",
         "display_artist": "Neon Avenue",
         "duration_in_ms": 61399
       },
       {
-        "audio_id": "1150693053395073",
-        "title": "Trust",
-        "display_artist": "Dhruv Goel",
-        "duration_in_ms": 137050
+        "audio_id": "1811160616915036",
+        "title": "Warm Memories",
+        "display_artist": "Vestevent",
+        "duration_in_ms": 63650
+      },
+      {
+        "audio_id": "568864959648244",
+        "title": "The Kids Grew Up",
+        "display_artist": "Global Genius",
+        "duration_in_ms": 157645
+      },
+      {
+        "audio_id": "1011961334426779",
+        "title": "Stillness",
+        "display_artist": "Daria Novo",
+        "duration_in_ms": 214620
       },
       {
         "audio_id": "177945734116924",
@@ -761,19 +767,25 @@
         "duration_in_ms": 113927
       },
       {
-        "audio_id": "2249484511917953",
-        "title": "Life Is Good (Instrumental)",
-        "display_artist": "Jonny Houlihan",
-        "duration_in_ms": 213273
-      },
-      {
-        "audio_id": "297719304615733",
-        "title": "Deep Space",
-        "display_artist": "Middle Mountain",
-        "duration_in_ms": 260089
+        "audio_id": "1142191894080060",
+        "title": "You Give (feat. Latoya Lewis)",
+        "display_artist": "Phury",
+        "duration_in_ms": 258788
       }
     ],
     "motivational": [
+      {
+        "audio_id": "2321799517910165",
+        "title": "Spring Time",
+        "display_artist": "Black Box",
+        "duration_in_ms": 200470
+      },
+      {
+        "audio_id": "226065877006928",
+        "title": "Vayam",
+        "display_artist": "Satish Raghunathan",
+        "duration_in_ms": 172040
+      },
       {
         "audio_id": "1108285910189784",
         "title": "Knockout",
@@ -787,16 +799,22 @@
         "duration_in_ms": 131621
       },
       {
-        "audio_id": "322514430236001",
-        "title": "Chasing Dreams",
-        "display_artist": "Giulio Cercato",
-        "duration_in_ms": 150458
+        "audio_id": "2455125054821634",
+        "title": "Reflections (Instrumental)",
+        "display_artist": "Ella Joy Meir",
+        "duration_in_ms": 192050
       },
       {
-        "audio_id": "2821317758248024",
-        "title": "Feels So Good",
-        "display_artist": "Giulio Cercato",
-        "duration_in_ms": 59200
+        "audio_id": "1319124309324174",
+        "title": "Imagination",
+        "display_artist": "TRC Orchestral",
+        "duration_in_ms": 153283
+      },
+      {
+        "audio_id": "911121647760562",
+        "title": "Maya Maya",
+        "display_artist": "Neha Karode",
+        "duration_in_ms": 189660
       },
       {
         "audio_id": "296861997666070",
@@ -805,34 +823,16 @@
         "duration_in_ms": 152354
       },
       {
-        "audio_id": "999861584814881",
-        "title": "Ae Ajanabee",
-        "display_artist": "Sayan Chowdhury",
-        "duration_in_ms": 152830
+        "audio_id": "754353016314536",
+        "title": "Ishq Mastana (feat. Prashanth Techno)",
+        "display_artist": "Pavithra Chari",
+        "duration_in_ms": 241738
       },
       {
-        "audio_id": "565118654020261",
-        "title": "Inspired To Shine",
-        "display_artist": "Global Genius",
-        "duration_in_ms": 187162
-      },
-      {
-        "audio_id": "2257207031127327",
-        "title": "It's Okay",
-        "display_artist": "Ruby Amanfu",
-        "duration_in_ms": 202342
-      },
-      {
-        "audio_id": "2569981020089689",
-        "title": "Momentum Rising",
-        "display_artist": "Auralux",
-        "duration_in_ms": 61531
-      },
-      {
-        "audio_id": "1039931648209750",
-        "title": "Walk (Instrumental)",
-        "display_artist": "Tony Dark Eyes",
-        "duration_in_ms": 121194
+        "audio_id": "523966117385305",
+        "title": "Big Leagues (Instrumental)",
+        "display_artist": "Mike Floss",
+        "duration_in_ms": 127863
       }
     ]
   }
