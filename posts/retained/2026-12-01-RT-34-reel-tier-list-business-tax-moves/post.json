@@ -5,7 +5,7 @@
   "series": "Keep more",
   "pillar": "lead",
   "publish_at": "2026-12-01T19:30:00+11:00",
-  "caption": "I ranked 7 tax moves for small business owners \u2014 S to D tier.\n\nSome of these feel like they should be S tier. Scroll through before you decide.\n\nSave this. Which tier are you playing in?\n\n#RetainedAU #SmallBusiness #TaxStrategy #ABN #BusinessOwner",
+  "caption": "I ranked 7 tax moves for small business owners — S to D tier.\n\nSome of these feel like they should be S tier. Scroll through before you decide.\n\nSave this. Which tier are you playing in?\n\n#RetainedAU #SmallBusiness #TaxStrategy #ABN #BusinessOwner",
   "images": [],
   "figures_checked": [
     "concessional cap $32,500 2026-27 (ato.gov.au 15 Nov 2026)",
@@ -14,12 +14,17 @@
     "prepaid expenses 12-month rule (ato.gov.au 12 Nov 2026)",
     "company tax rate 25% (ato.gov.au 11 Nov 2026)"
   ],
-  "status": "queued",
+  "status": "published",
   "trial": true,
   "graduation": "SS_PERFORMANCE",
   "audio_id": "2022652068369715",
   "audio_note": "With Me (Instrumental) - Giulio Cercato",
   "format": "motion reel",
   "video": "reel.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18083634434546313",
+  "published_at": "2026-12-02T05:00:42.609462+00:00",
+  "permalink": "https://www.instagram.com/reel/DgbwS3XnKh6/"
 }
