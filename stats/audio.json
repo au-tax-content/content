@@ -1,53 +1,143 @@
 {
-  "fetched_at": "2026-12-02T05:55+00:00",
+  "fetched_at": "2026-12-03T10:22+00:00",
   "trending": [
     {
-      "audio_id": "870219450754554",
-      "title": "We Are One (feat. Phillip J. Moore)",
-      "display_artist": "Mignon Geli",
-      "duration_in_ms": 198782
-    },
-    {
-      "audio_id": "1364566625814248",
-      "title": "Hold The Moment",
-      "display_artist": "Giulio Cercato",
-      "duration_in_ms": 55670
-    },
-    {
-      "audio_id": "6336323856380054",
-      "title": "Além Do Amor (Instrumental)",
-      "display_artist": "Che Robot",
-      "duration_in_ms": 257335
-    },
-    {
-      "audio_id": "1714954266435519",
-      "title": "Where To Now",
-      "display_artist": "Jordan Olmos",
-      "duration_in_ms": 66744
-    },
-    {
-      "audio_id": "683617687081103",
-      "title": "It's Over (Instrumental)",
-      "display_artist": "Sleeping Lion",
-      "duration_in_ms": 174050
-    },
-    {
-      "audio_id": "1041212245191400",
-      "title": "Wahoo",
-      "display_artist": "cloud cover",
-      "duration_in_ms": 56740
-    },
-    {
-      "audio_id": "1671289783764236",
-      "title": "Fresh Air",
-      "display_artist": "Adam Griffith",
-      "duration_in_ms": 135250
-    },
-    {
-      "audio_id": "397890202830542",
-      "title": "Carry The Motion",
+      "audio_id": "322565551554019",
+      "title": "Deck The Halls (Jazz)",
       "display_artist": "Global Genius",
-      "duration_in_ms": 194029
+      "duration_in_ms": 141791
+    },
+    {
+      "audio_id": "193842924859531",
+      "title": "Holiday Bells",
+      "display_artist": "Scott Dugdale",
+      "duration_in_ms": 108959
+    },
+    {
+      "audio_id": "5481500628610429",
+      "title": "Sunset",
+      "display_artist": "Mike Block",
+      "duration_in_ms": 165257
+    },
+    {
+      "audio_id": "535567301789817",
+      "title": "Sorry I'm Not Sorry (feat. Bobby Brinker)",
+      "display_artist": "Bryan Todd",
+      "duration_in_ms": 178885
+    },
+    {
+      "audio_id": "291145420250021",
+      "title": "Brainwaves",
+      "display_artist": "Sugartapes",
+      "duration_in_ms": 144110
+    },
+    {
+      "audio_id": "2130902107351486",
+      "title": "The Wave (Instrumental)",
+      "display_artist": "Ecklectic Music",
+      "duration_in_ms": 194197
+    },
+    {
+      "audio_id": "1055133776790578",
+      "title": "Diamond Drip",
+      "display_artist": "PiNKSHGRFNGR",
+      "duration_in_ms": 153480
+    },
+    {
+      "audio_id": "1168499650409402",
+      "title": "Voyage (feat. Neelamjit Dhillon)",
+      "display_artist": "Dhruv Goel",
+      "duration_in_ms": 171200
+    },
+    {
+      "audio_id": "4476955119288232",
+      "title": "Follow The Bloops",
+      "display_artist": "erloom",
+      "duration_in_ms": 61344
+    },
+    {
+      "audio_id": "1190369505495446",
+      "title": "No Makeup Look (Reels Sound - Before And After)",
+      "display_artist": "POTG",
+      "duration_in_ms": 17850
+    },
+    {
+      "audio_id": "932088282720278",
+      "title": "Skills Over Luck",
+      "display_artist": "Giulio Cercato",
+      "duration_in_ms": 22994
+    },
+    {
+      "audio_id": "632269391951772",
+      "title": "The Pearly Gates",
+      "display_artist": "Brent Bourgeois",
+      "duration_in_ms": 201682
+    },
+    {
+      "audio_id": "1596264168805109",
+      "title": "Perrenke",
+      "display_artist": "Team Icon Music",
+      "duration_in_ms": 47058
+    },
+    {
+      "audio_id": "901455037857983",
+      "title": "It's A Vibe",
+      "display_artist": "Giulio Cercato",
+      "duration_in_ms": 109514
+    },
+    {
+      "audio_id": "1318693265497275",
+      "title": "Palooza!",
+      "display_artist": "Ecklectic Music",
+      "duration_in_ms": 129786
+    },
+    {
+      "audio_id": "5293714980852628",
+      "title": "Shadows In Motion",
+      "display_artist": "The Death Beats",
+      "duration_in_ms": 59940
+    },
+    {
+      "audio_id": "570891295192947",
+      "title": "Backflip (Reels Sound - Listicle)",
+      "display_artist": "Matan KG",
+      "duration_in_ms": 16779
+    },
+    {
+      "audio_id": "1588297948715714",
+      "title": "Beautiful Night (feat. Cullman Ave)",
+      "display_artist": "Bryan Todd",
+      "duration_in_ms": 186880
+    },
+    {
+      "audio_id": "1589469406086575",
+      "title": "Too Tired To Be Sad",
+      "display_artist": "Summer Islands",
+      "duration_in_ms": 73680
+    },
+    {
+      "audio_id": "894814365344163",
+      "title": "Take Me Back",
+      "display_artist": "Giulio Cercato",
+      "duration_in_ms": 126614
+    },
+    {
+      "audio_id": "245271388194108",
+      "title": "California Cry",
+      "display_artist": "bbox",
+      "duration_in_ms": 218930
+    },
+    {
+      "audio_id": "1156694106360418",
+      "title": "Battle For Bargains (Reels Sound - Listicle)",
+      "display_artist": "Trout Recording",
+      "duration_in_ms": 27508
+    },
+    {
+      "audio_id": "1373774969964444",
+      "title": "Travel Anywhere (Reels Sound - Listicle)",
+      "display_artist": "Gia Sky",
+      "duration_in_ms": 25210
     },
     {
       "audio_id": "320318480591717",
@@ -56,100 +146,10 @@
       "duration_in_ms": 212707
     },
     {
-      "audio_id": "1725690515216698",
-      "title": "Ron Ron",
-      "display_artist": "cloud cover",
-      "duration_in_ms": 60050
-    },
-    {
-      "audio_id": "869642962533139",
-      "title": "Street Dial",
-      "display_artist": "bbox",
-      "duration_in_ms": 64667
-    },
-    {
-      "audio_id": "1036422432422410",
-      "title": "Believe",
-      "display_artist": "LAVLO",
-      "duration_in_ms": 53590
-    },
-    {
-      "audio_id": "6292848014114761",
-      "title": "Glimmers",
-      "display_artist": "Jason Lesser",
-      "duration_in_ms": 194103
-    },
-    {
-      "audio_id": "1055818827037175",
-      "title": "Picture Perfect Method",
-      "display_artist": "erloom",
-      "duration_in_ms": 68980
-    },
-    {
-      "audio_id": "332160099200008",
-      "title": "Meditations",
-      "display_artist": "Adam Griffith",
-      "duration_in_ms": 152440
-    },
-    {
-      "audio_id": "1420506855161752",
-      "title": "Jupiter",
-      "display_artist": "hoyeon",
-      "duration_in_ms": 212050
-    },
-    {
-      "audio_id": "650403633770454",
-      "title": "VHS From December",
-      "display_artist": "Golden Braid Productions",
-      "duration_in_ms": 185764
-    },
-    {
-      "audio_id": "482669058185061",
-      "title": "Livin' In A Small Town (Instrumental)",
-      "display_artist": "Jonny Houlihan",
-      "duration_in_ms": 201290
-    },
-    {
-      "audio_id": "2583631098737267",
-      "title": "Window Haze",
-      "display_artist": "cloud cover",
-      "duration_in_ms": 62910
-    },
-    {
-      "audio_id": "985096574585846",
-      "title": "All Is Not Lost",
-      "display_artist": "Fellow Travelers",
-      "duration_in_ms": 63708
-    },
-    {
-      "audio_id": "1527675952172457",
-      "title": "Something Smells",
-      "display_artist": "Summer Islands",
-      "duration_in_ms": 70180
-    },
-    {
-      "audio_id": "2494128447733314",
-      "title": "Rush Against The Clock",
-      "display_artist": "Bloom",
-      "duration_in_ms": 62564
-    },
-    {
-      "audio_id": "667709151693541",
-      "title": "Soba (Sober) (feat. Sweech)",
-      "display_artist": "Afro Sound Machine",
-      "duration_in_ms": 196146
-    },
-    {
-      "audio_id": "592103269608712",
-      "title": "Halloween Night",
-      "display_artist": "Mike Block",
-      "duration_in_ms": 150819
-    },
-    {
-      "audio_id": "410556654559068",
-      "title": "What We Ain't Gone Do (feat. Plum Soul)",
-      "display_artist": "Jumbo",
-      "duration_in_ms": 232850
+      "audio_id": "296611643349149",
+      "title": "Exuma Blues (Reels Sound - Photo Dump)",
+      "display_artist": "The K Club",
+      "duration_in_ms": 15000
     }
   ],
   "searches": {
