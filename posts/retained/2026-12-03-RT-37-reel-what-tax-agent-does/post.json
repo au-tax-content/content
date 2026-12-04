@@ -5,18 +5,23 @@
   "series": "Keep more",
   "pillar": "strategy",
   "publish_at": "2026-12-03T19:30:00+11:00",
-  "caption": "What a registered tax agent actually does for small businesses.\n\nIt's not just lodging your return. The agents who earn their fee find the things you didn't know applied \u2014 before the ATO finds the things you got wrong.\n\nSave this for anyone who thinks a tax agent is optional.\n\n#RetainedAU #SmallBusiness #TaxAgent #ABN #BusinessTax",
+  "caption": "What a registered tax agent actually does for small businesses.\n\nIt's not just lodging your return. The agents who earn their fee find the things you didn't know applied — before the ATO finds the things you got wrong.\n\nSave this for anyone who thinks a tax agent is optional.\n\n#RetainedAU #SmallBusiness #TaxAgent #ABN #BusinessTax",
   "images": [],
   "figures_checked": [
     "small business tax offset 16% capped $1,000 (ato.gov.au 15 Nov 2026)",
     "failure to lodge penalty $364/28 days from July 2026 (ato.gov.au 15 Nov 2026)"
   ],
-  "status": "queued",
+  "status": "published",
   "trial": true,
   "graduation": "SS_PERFORMANCE",
   "audio_id": "960890649162903",
   "audio_note": "The Healing - Lyle Workman",
   "format": "motion reel",
   "video": "reel.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "17957140524341992",
+  "published_at": "2026-12-04T05:40:12.329231+00:00",
+  "permalink": "https://www.instagram.com/reel/Dgg-duHoHCC/"
 }
