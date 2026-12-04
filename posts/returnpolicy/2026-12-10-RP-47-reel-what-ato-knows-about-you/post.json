@@ -1,0 +1,21 @@
+{
+  "id": "RP-47",
+  "account": "returnpolicy",
+  "type": "reel",
+  "series": "Myths and ATO letters",
+  "pillar": "education",
+  "publish_at": "2026-12-10T19:30:00+11:00",
+  "caption": "What the ATO already knows before you lodge.\n\n1. Your wages, from your employer every pay (Single Touch Payroll)\n2. Bank interest, pre-filled for you\n3. Share sales, from share registries\n4. Crypto buys and sells, from exchanges\n5. Rideshare and short-stay income, reported by the platforms\n6. Property sales, from land titles offices\n7. Pensions, benefits and other government payments\n8. Rental bonds, from state bond authorities\n\nIf it's on this list and missing from your return, expect a letter. Save this for when you lodge.\n\nSource: ATO data-matching pages.\n\n#returnpolicy #ato #taxtime #australia #tax",
+  "images": [],
+  "figures_checked": [
+    "ATO data matching for individuals: STP wages, interest, share registries, crypto exchanges, sharing economy (SERR), land titles, government payments, rental bonds (ato.gov.au data-matching pages, checked 5 Dec 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "1717052108678607",
+  "audio_note": "Thorough",
+  "format": "looping list",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

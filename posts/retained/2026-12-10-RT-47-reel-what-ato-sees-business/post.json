@@ -1,0 +1,22 @@
+{
+  "id": "RT-47",
+  "account": "retained",
+  "type": "reel",
+  "series": "Keep more",
+  "pillar": "practical",
+  "publish_at": "2026-12-10T19:30:00+11:00",
+  "caption": "What the ATO already sees about your business before you lodge.\n\n1. Card payments, from your terminal provider\n2. Online sales totals, from selling platforms\n3. Rideshare trips, from the platforms\n4. Contractor payments, reported by the business that paid you (the taxable payments annual report covers construction, cleaning, couriers, IT and security)\n5. Government grants and payments\n6. Vehicles bought or sold, via state registries\n7. Foreign income, via AUSTRAC and treaty partners\n\nThe takeaway: keep records that match. Save this for when you do your books.\n\nSource: ATO data-matching and third-party reporting pages.\n\n#retained #soletrader #smallbusiness #ato #tax",
+  "images": [],
+  "figures_checked": [
+    "ATO data matching programs: merchant terminals, online selling, ride-sourcing, vehicles, AUSTRAC (ato.gov.au data-matching + specific-data-matching-programs, checked 5 Dec 2026)",
+    "TPAR industries and government grants (ato.gov.au third-party-reporting, checked 5 Dec 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "1202372983891890",
+  "audio_note": "Champion Heart",
+  "format": "looping list",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

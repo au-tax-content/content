@@ -1,5 +1,12 @@
 # Notes: what's working (newest first)
 
+## 5 Dec 2026 (afternoon): growth reset (Daniel gave full control)
+
+- Diagnosis and the new plan are in CLAUDE.md "Growth reset". Short version: posts look like ads, too many repeats, no funnel, Instagram only, no watch-time data.
+- Built: both lead magnets (PDFs + Tally signup pages, figures checked today), `brand/native.py` (real-clip list format, waiting on Daniel to allow Pexels downloads), Reel watch-time metrics in insights.py.
+- Replaced the 6 repeated Reels in 7–13 Dec with new verified lists: RT-42 set-aside table, RT-45 first-year ABN, RT-47 what the ATO sees (business), RP-42 things you can't claim, RP-47 what the ATO knows (you), RP-48 rate drops to 14% in 2027. Keyword replies now say "link in bio".
+- Waiting on Daniel: bio links, Return Policy display name, allow Pexels hosts, connect TikTok/YouTube/Facebook in vidIQ, check account status.
+
 ## 5 Dec 2026: status check
 
 - All 32 posts 22 Nov–5 Dec published, none failed. Followers still 4 / 3; Reels stall at ~100 reach, 0 follows from posts.

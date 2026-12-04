@@ -13,7 +13,7 @@ from datetime import timedelta
 from common import CURRENT, ROOT, ACCOUNTS, IGError, token_for, ig_get, iter_posts, save_json, now_utc, parse_time, open_issue
 
 FEED_METRICS = ["reach", "views", "likes", "comments", "saved", "shares", "total_interactions", "profile_visits", "follows"]
-REEL_METRICS = ["reach", "views", "likes", "comments", "saved", "shares", "total_interactions"]
+REEL_METRICS = ["reach", "views", "likes", "comments", "saved", "shares", "total_interactions", "ig_reels_avg_watch_time", "ig_reels_video_view_total_time"]
 STORY_METRICS = ["reach", "views", "replies", "shares", "follows", "profile_visits", "navigation", "total_interactions"]
 ACCOUNT_METRICS = ["reach", "views", "accounts_engaged", "total_interactions", "profile_views", "follows_and_unfollows", "profile_links_taps"]
 

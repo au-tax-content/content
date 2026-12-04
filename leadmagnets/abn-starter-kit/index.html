@@ -1,0 +1,306 @@
+<!doctype html><html lang="en-AU"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New ABN Starter Kit 2026–27 · Retained</title>
+<style>
+@font-face{font-family:'DM Serif Display';src:url('../../brand/fonts/dmserif.woff2');font-weight:400}
+@font-face{font-family:'IBM Plex Mono';src:url('../../brand/fonts/ibm-plex-mono-latin-400-normal.woff2');font-weight:400}
+@font-face{font-family:'IBM Plex Mono';src:url('../../brand/fonts/ibm-plex-mono-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:'IBM Plex Mono';src:url('../../brand/fonts/ibm-plex-mono-latin-600-normal.woff2');font-weight:600}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#CFC7B8}
+body{font-family:Inter,'Helvetica Neue',Arial,sans-serif;color:#0F1B2D;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;background:#F4F0E8;padding:96px 50px 66px 74px;
+  page-break-after:always;break-after:page;margin:0 auto}
+.page:last-child{page-break-after:auto;break-after:auto}
+@media screen{.page{margin:24px auto;box-shadow:0 8px 30px rgba(0,0,0,.2)}}
+.ledger{background:#F4F0E8 repeating-linear-gradient(180deg,transparent 0 27px,rgba(15,27,45,.055) 27px 28px)}
+.ledger::before{content:"";position:absolute;left:52px;top:0;bottom:0;width:3px;border-left:1px solid rgba(168,67,47,.35);border-right:1px solid rgba(168,67,47,.35)}
+.lh{position:absolute;left:74px;right:50px;top:30px;display:flex;justify-content:space-between;align-items:flex-start;padding-bottom:10px;
+  border-bottom:1px solid #B08D57;box-shadow:0 3px 0 -2px #B08D57}
+.lh::after{content:"";position:absolute;left:0;right:0;bottom:-5px;border-bottom:1px solid #B08D57}
+.lh-l{display:flex;align-items:center;gap:9px;font:600 13px 'IBM Plex Mono',monospace;letter-spacing:.32em;color:#0F1B2D}
+.lh-l.light{color:#F4F0E8}
+.coin{width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 38% 32%,#F6D58E,#C9A15F 62%,#8E6A2E);border:1.5px solid #7A5C2E}
+.lh-r{text-align:right;font:500 9.5px/1.5 'IBM Plex Mono',monospace;letter-spacing:.14em;color:#5A6474}
+.lh-r span{color:#7A5C2E}
+.ft{position:absolute;left:74px;right:50px;bottom:22px;display:flex;gap:20px;justify-content:space-between;align-items:flex-end;
+  font:400 8.6px/1.4 'IBM Plex Mono',monospace;color:#5A6474;border-top:1px solid #D9CFBE;padding-top:7px}
+.ft .pn{font-weight:600;font-size:11px;color:#0F1B2D;white-space:nowrap}
+.kick{font:600 10.5px 'IBM Plex Mono',monospace;letter-spacing:.2em;color:#7A5C2E;margin-bottom:8px}
+h2{font:400 42px/1.02 'DM Serif Display',serif;letter-spacing:-.01em;color:#0F1B2D}
+h2 em{font-style:normal;color:#B08D57}
+.lede{font-size:13.5px;line-height:1.5;color:#2C3a4f;margin:10px 0 16px;max-width:560px}
+b{font-weight:700} b.m{font-family:'IBM Plex Mono',monospace;font-weight:600;color:#7A5C2E}
+.sec{margin-top:12px}
+.sech{display:flex;align-items:center;gap:10px;font:400 21px 'DM Serif Display',serif;padding-bottom:6px;border-bottom:1.5px solid #0F1B2D;margin-bottom:2px}
+.sech span{width:24px;height:24px;border-radius:50%;background:#0F1B2D;color:#B08D57;font:600 12px/24px 'IBM Plex Mono';text-align:center}
+.ck{display:flex;gap:12px;padding:10px 0 10px;border-bottom:1px dashed #D9CFBE}
+.ck .box{flex:0 0 15px;height:15px;border:1.6px solid #0F1B2D;border-radius:3px;margin-top:2px;background:#FBF8F2}
+.ckt{font-weight:700;font-size:14.2px;margin-bottom:3px;display:flex;align-items:center;gap:8px}
+.ckb{font-size:12.8px;line-height:1.52;color:#2C3a4f}
+.tag{font:600 9.5px 'IBM Plex Mono';letter-spacing:.08em;background:#0F1B2D;color:#B08D57;padding:2px 7px;border-radius:999px}
+/* table */
+table.sa{width:100%;border-collapse:collapse;margin:4px 0 18px;background:#FBF8F2;border:1.5px solid #0F1B2D}
+.sa th{background:#0F1B2D;color:#F4F0E8;font:600 9.2px/1.3 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;padding:10px 8px;text-align:right}
+.sa th:first-child,.sa td:first-child{text-align:left;padding-left:14px}
+.sa td{font:500 13.4px 'IBM Plex Mono',monospace;padding:15px 8px;text-align:right;border-bottom:1px solid #D9CFBE}
+.sa tr:nth-child(even) td{background:rgba(176,141,87,.07)}
+.sa td.p{font-weight:600}
+.sa td.neg{color:#2E7D5B}
+.sa td.tot{font-weight:600;font-size:14px;background:rgba(176,141,87,.16)!important;color:#0F1B2D}
+.sa td.pct{white-space:nowrap}
+.barw{display:inline-block;width:62px;height:8px;background:#E6DFD2;border-radius:4px;margin-right:8px;vertical-align:middle;overflow:hidden}
+.bar{height:100%;background:#B08D57;border-radius:4px}
+.sa td.pct span{display:inline-block;width:44px;font-weight:600}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.panel{background:#FBF8F2;border:1.5px solid #0F1B2D;border-radius:10px;padding:15px 17px}
+.panel.navy{background:#0F1B2D;color:#F4F0E8}
+.ph{font:600 10px 'IBM Plex Mono',monospace;letter-spacing:.16em;color:#7A5C2E;margin-bottom:8px}
+.panel.navy .ph{color:#B08D57}
+.meth{padding-left:18px} .meth li{font-size:12.8px;line-height:1.48;margin-bottom:6px}
+.meth li::marker{font-family:'IBM Plex Mono';font-weight:600;color:#7A5C2E}
+.ex{margin-top:8px;border-top:1px dashed #D9CFBE;padding-top:9px;font:500 11.2px/1.6 'IBM Plex Mono',monospace}
+.ex span{display:block;font-weight:600;font-size:9.5px;letter-spacing:.14em;color:#7A5C2E;margin-bottom:2px}
+.g{color:#2E7D5B}
+.lo{list-style:none} .lo li{font-size:12.6px;line-height:1.47;padding:6px 0 6px 16px;position:relative;border-top:1px solid #1B2A41}
+.lo li:first-child{border-top:0}
+.lo li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:7px;background:#B08D57;border-radius:50%}
+.lo b{color:#fff}
+/* calendar */
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px;font:500 9.8px 'IBM Plex Mono',monospace;color:#5A6474}
+.lg{display:flex;align-items:center;gap:6px} .lg::before{content:"";width:11px;height:11px;border-radius:3px}
+.lg.q::before{background:#B08D57} .lg.r::before{background:#2E7D5B} .lg.p::before{background:#F4F0E8;border:2px solid #0F1B2D}
+.lg.b::before{background:#0F1B2D} .lg.h::before{background:#E6DFD2}
+.cal{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.mo{background:#FBF8F2;border:1.2px solid #0F1B2D;border-radius:8px;min-height:172px;padding:0 0 6px;overflow:hidden}
+.mo.fy{border-style:dashed}
+.moh{display:flex;justify-content:space-between;align-items:baseline;background:#0F1B2D;color:#F4F0E8;padding:6px 9px}
+.moh span{font:400 17px 'DM Serif Display'} .moh em{font:500 9.5px 'IBM Plex Mono';font-style:normal;color:#B08D57}
+.mo.fy .moh{background:#1B2A41}
+.ev{margin:7px 7px 0;padding:6px 8px;border-radius:5px;font-size:11.2px;line-height:1.32;display:flex;gap:6px;align-items:flex-start}
+.ev b{font:600 12px 'IBM Plex Mono';flex:0 0 auto}
+.ev.q{background:#B08D57;color:#0F1B2D} .ev.r{background:#2E7D5B;color:#fff} .ev.p{border:1.5px solid #0F1B2D;background:#F4F0E8}
+.ev.b{background:#0F1B2D;color:#F4F0E8} .ev.h{background:#E6DFD2;color:#2C3a4f}
+.every{margin-top:14px;display:flex;flex-wrap:wrap;gap:7px;align-items:center;font-size:11.5px} .every span{white-space:nowrap}
+.every b{font:600 10px 'IBM Plex Mono';letter-spacing:.16em;color:#7A5C2E;margin-right:4px}
+.every span{border:1.2px solid #0F1B2D;border-radius:999px;padding:4px 9px;background:#FBF8F2}
+/* review */
+.rev{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
+.rq{display:flex;gap:12px;background:#FBF8F2;border:1.4px solid #0F1B2D;border-radius:10px;padding:16px 16px;min-height:136px}
+.rq span{font:400 30px/1 'DM Serif Display';color:#B08D57}
+.rq b{display:block;font-size:15px;margin-bottom:4px}
+.rq div{font-size:13px;line-height:1.48;color:#2C3a4f}
+.close{position:relative;margin-top:28px;background:#0F1B2D;color:#F4F0E8;border-radius:12px;padding:24px 26px;min-height:150px}
+.close-h{font:400 30px/1.05 'DM Serif Display';color:#F4F0E8;margin-bottom:6px}
+.close p{font-size:13px;color:#C9C2B4;margin-bottom:14px;max-width:390px}
+.handle{display:inline-block;background:#B08D57;color:#0F1B2D;font:600 13.5px 'IBM Plex Mono';padding:8px 14px;border-radius:999px}
+.src{margin-top:16px;font:400 9.2px/1.55 'IBM Plex Mono',monospace;color:#5A6474}
+/* cover */
+.cover{background:#0F1B2D;padding:0;color:#F4F0E8}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 540px at 85% 8%,rgba(201,161,95,.22),transparent 60%),
+  repeating-linear-gradient(180deg,transparent 0 27px,rgba(244,240,232,.035) 27px 28px)}
+.cv-rule{position:absolute;left:0;right:0;top:0;height:10px;background:#B08D57}
+.cv-top{position:absolute;left:58px;right:58px;top:46px;display:flex;justify-content:space-between;align-items:center}
+.cv-tr{font:500 10.5px 'IBM Plex Mono';letter-spacing:.16em;color:#B08D57}
+.cv-kick{position:absolute;left:58px;top:150px;font:600 11px 'IBM Plex Mono';letter-spacing:.2em;color:#B08D57}
+.cover h1{position:absolute;left:54px;top:178px;font:400 100px/.95 'DM Serif Display';letter-spacing:-.015em;color:#F4F0E8}
+.cover h1 em{font-style:normal;color:#B08D57}
+.cv-sub{position:absolute;left:58px;top:392px;width:470px;font-size:16px;line-height:1.5;color:#D5CFC3}
+.cv-card{position:absolute;left:58px;top:488px;width:430px;background:#F4F0E8;color:#0F1B2D;border-radius:6px;padding:18px 22px 16px 34px;
+  transform:rotate(-1.5deg);box-shadow:0 24px 40px rgba(0,0,0,.45);
+  background-image:repeating-linear-gradient(180deg,transparent 0 25px,rgba(15,27,45,.07) 25px 26px)}
+.cv-card::before{content:"";position:absolute;left:20px;top:0;bottom:0;border-left:1px solid rgba(168,67,47,.45)}
+.cv-card-h{display:flex;justify-content:space-between;font:600 9.5px 'IBM Plex Mono';letter-spacing:.16em;color:#7A5C2E;margin-bottom:6px}
+.cv-line{display:flex;gap:8px;align-items:baseline;font:500 12.4px/26px 'IBM Plex Mono'}
+.cv-line b{flex:1;border-bottom:2px dotted #D9CFBE;transform:translateY(-4px)}
+.cv-line em{font-style:normal;font-weight:600} .cv-line em.g{color:#2E7D5B}
+.cv-line.tot{border-top:1.5px solid #0F1B2D;margin-top:4px;font-weight:600;font-size:14px}
+.cv-pct{position:absolute;right:-118px;top:-34px;width:104px;height:104px;border-radius:50%;background:#B08D57;color:#0F1B2D;
+  font:400 34px/1 'DM Serif Display';display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(8deg);
+  box-shadow:0 10px 20px rgba(0,0,0,.35)}
+.cv-pct small{font:600 8.5px 'IBM Plex Mono';letter-spacing:.06em;margin-top:4px}
+.cv-toc{position:absolute;left:58px;right:58px;bottom:88px;border-top:1px solid rgba(201,161,95,.5)}
+.cv-toc div{display:flex;align-items:baseline;gap:14px;font-size:13px;padding:8px 0;border-bottom:1px solid rgba(201,161,95,.25);color:#E7E1D5}
+.cv-toc span{font:600 11px 'IBM Plex Mono';color:#B08D57;width:22px}
+.cv-toc em{margin-left:auto;font:500 11px 'IBM Plex Mono';font-style:normal;color:#B08D57}
+.strip{margin-top:16px;display:flex;gap:20px;align-items:center;background:#0F1B2D;color:#F4F0E8;border-radius:10px;padding:16px 20px;font-size:13px;line-height:1.5}
+.strip b{color:#fff}
+.strip-n{font:400 30px/1 'DM Serif Display';color:#B08D57;white-space:nowrap} .strip-n span{color:#F4F0E8;margin:0 6px}
+.cv-foot{position:absolute;left:58px;right:58px;bottom:40px;font:500 10.5px 'IBM Plex Mono';letter-spacing:.06em;color:#8E97A6}
+</style></head><body>
+<section class="page cover">
+  <div class="cv-rule"></div>
+  <div class="cv-top"><div class="lh-l light"><span class="coin"></span>RETAINED</div><div class="cv-tr">FREE KIT · 2026–27 INCOME YEAR</div></div>
+  <div class="cv-kick">FOR NEW ABN HOLDERS AND FIRST-YEAR SOLE TRADERS</div>
+  <h1>New ABN<br><em>Starter Kit</em></h1>
+  <p class="cv-sub">Year one, done properly: the checklist, the set-aside numbers and the calendar,
+  checked against ato.gov.au.</p>
+  <div class="cv-card">
+    <div class="cv-card-h"><span>LEDGER · SET-ASIDE PREVIEW</span><span>P.4</span></div>
+    <div class="cv-line"><span>Net business profit</span><b></b><em>$80,000</em></div>
+    <div class="cv-line"><span>Income tax (2026–27 resident rates)</span><b></b><em>$14,520</em></div>
+    <div class="cv-line"><span>Medicare levy 2%</span><b></b><em>$1,600</em></div>
+    <div class="cv-line"><span>Small business income tax offset</span><b></b><em class="g">−$1,000</em></div>
+    <div class="cv-line tot"><span>Set aside</span><b></b><em>$15,120</em></div>
+    <div class="cv-pct">18.9<small>% of profit</small></div>
+  </div>
+  <div class="cv-toc">
+    <div><span>01</span>First-year checklist, part one<em>p.2</em></div>
+    <div><span>02</span>First-year checklist, part two<em>p.3</em></div>
+    <div><span>03</span>How much to set aside<em>p.4</em></div>
+    <div><span>04</span>Your first-year calendar<em>p.5</em></div>
+    <div><span>05</span>Year-end review<em>p.6</em></div>
+  </div>
+  <div style="position:absolute;right:60px;top:610px;transform:rotate(-6deg)"><div class="mascot" data-wave="0" style="position:relative;width:180px;height:225.0px;">
+<svg viewBox="0 0 200 250" width="180" height="225.0">
+ <defs><radialGradient id="cg" cx="40%" cy="35%"><stop offset="0" stop-color="#F6D58E"/><stop offset=".65" stop-color="#C9A15F"/><stop offset="1" stop-color="#8E6A2E"/></radialGradient></defs>
+ <line x1="80" y1="185" x2="70" y2="232" stroke="#0F1B2D" stroke-width="9" stroke-linecap="round"/>
+ <line x1="120" y1="185" x2="130" y2="232" stroke="#0F1B2D" stroke-width="9" stroke-linecap="round"/>
+ <ellipse cx="66" cy="236" rx="16" ry="7" fill="#0F1B2D"/><ellipse cx="134" cy="236" rx="16" ry="7" fill="#0F1B2D"/>
+ <line x1="22" y1="112" x2="2" y2="150" stroke="#F4F0E8" stroke-width="9" stroke-linecap="round"/><circle cx="2" cy="152" r="9" fill="#F4F0E8"/>
+ <g class="arm" data-ox="178" data-oy="112"><line x1="178" y1="112" x2="198" y2="70" stroke="#F4F0E8" stroke-width="9" stroke-linecap="round"/><circle cx="198" cy="66" r="9" fill="#F4F0E8"/></g>
+ <circle cx="100" cy="110" r="84" fill="url(#cg)" stroke="#7A5C2E" stroke-width="6"/>
+ <circle cx="100" cy="110" r="66" fill="none" stroke="#E8C77D" stroke-width="3" stroke-dasharray="4 7"/>
+ <g class="eye" data-cy="92"><ellipse cx="76" cy="92" rx="11" ry="14" fill="#0F1B2D"/><circle cx="80" cy="87" r="4" fill="#fff"/></g>
+ <g class="eye" data-cy="92"><ellipse cx="124" cy="92" rx="11" ry="14" fill="#0F1B2D"/><circle cx="128" cy="87" r="4" fill="#fff"/></g>
+ <circle cx="76" cy="92" r="23" fill="none" stroke="#0F1B2D" stroke-width="5"/><circle cx="124" cy="92" r="23" fill="none" stroke="#0F1B2D" stroke-width="5"/>
+ <line x1="99" y1="92" x2="101" y2="92" stroke="#0F1B2D" stroke-width="5"/>
+ <path d="M70 66 q8 -8 18 -3" stroke="#0F1B2D" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M112 63 q10 -5 18 3" stroke="#0F1B2D" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <path d="M76 132 q24 22 48 0" stroke="#0F1B2D" stroke-width="6" fill="#7A2E2E" stroke-linecap="round"/>
+ <path d="M84 176 l16 10 l16 -10 l0 22 l-16 -10 l-16 10 z" fill="#0F1B2D"/><circle cx="100" cy="187" r="5" fill="#C9A15F"/>
+</svg></div></div>
+  <div class="cv-foot">@retained.au · Education only. Not tax advice. We don't prepare or lodge returns.</div>
+</section><section class="page ledger "><div class="lh"><div class="lh-l"><span class="coin"></span>RETAINED</div><div class="lh-r">NEW ABN STARTER KIT · 2026–27<br><span>PAGE 2 · CHECKLIST</span></div></div>
+  <div class="kick">FIRST-YEAR CHECKLIST · PART ONE</div>
+  <h2>Set it up right <em>once</em></h2>
+  <p class="lede">Tick these off in your first weeks. Each one is cheap to do now and painful to fix later.</p>
+  <div class="sec"><div class="sech"><span>A</span>Registrations</div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">Get your ABN</div><div class="ckb">Your 11-digit Australian business number identifies your business to government and customers. Apply through the Business Registration Service (business.gov.au), which also handles other key registrations.</div></div></div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">Trading under a different name?</div><div class="ckb">If you trade under anything other than your own name, you'll generally need to register a business name too. business.gov.au explains how.</div></div></div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">Know your GST line<span class="tag">$75K</span></div><div class="ckb">You must register for GST within <b>21 days</b> of your GST turnover reaching <b class='m'>$75,000</b> or more. GST turnover is your total business <b>income, not profit</b>: this month plus the previous 11 (current), or this month plus the next 11 (projected). Below that, registering is optional. You need an ABN first.</div></div></div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">Driving passengers? Different rule</div><div class="ckb">Taxi, limousine and ride-sourcing (rideshare) drivers must register for GST from the start, whatever their turnover.</div></div></div>
+  </div>
+  <div class="sec"><div class="sech"><span>B</span>Money and records</div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">Open a separate business bank account</div><div class="ckb">Sole traders don't have to, but the ATO says it's advisable so business and personal money stay apart. Partnerships, companies and trusts must have one.</div></div></div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">Pick a record system and keep everything 5 years<span class="tag">5 YRS</span></div><div class="ckb">You must keep records of every transaction for your tax, GST and super affairs. Most records need to be kept for <b class='m'>5 years</b>. Digital is fine, as long as records are protected from being altered.</div></div></div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">Set money aside from every payment</div><div class="ckb">No employer is withholding tax for you now. The ATO suggests putting money aside for your expected tax bill, making tax pre-payments, or voluntarily entering PAYG instalments. Page 4 shows how much.</div></div></div>
+  </div>
+  <div class="strip"><div class="strip-n">ABN<span>≠</span>GST</div><div><b>Having an ABN doesn't mean you charge GST.</b>
+  For most new sole traders, registering is only required once GST turnover reaches $75,000 (drivers carrying passengers for a fare register from the start). Not registered? Don't charge GST.</div></div>
+<div class="ft"><span>General information only, not personal advice. Rules as at 5 Dec 2026, 2026–27 income year. Check ato.gov.au or a registered tax agent for your situation.</span><span class="pn">2 / 6</span></div></section><section class="page ledger "><div class="lh"><div class="lh-l"><span class="coin"></span>RETAINED</div><div class="lh-r">NEW ABN STARTER KIT · 2026–27<br><span>PAGE 3 · CHECKLIST</span></div></div>
+  <div class="kick">FIRST-YEAR CHECKLIST · PART TWO</div>
+  <h2>Lodge, pay, and <em>keep more</em></h2>
+  <div class="sec"><div class="sech"><span>C</span>Lodging and paying</div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">Diary your BAS dates (once you're registered for GST)</div><div class="ckb">Quarterly BAS is due <b class='m'>28 Oct</b>, <b class='m'>28 Feb</b>, <b class='m'>28 Apr</b> and <b class='m'>28 Jul</b>. Monthly BAS is due on the 21st of the next month. Due date on a weekend or public holiday? You have until the next business day. Lodging online may get you an extra 2 weeks, except for the Oct–Dec quarter.</div></div></div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">Know when PAYG instalments kick in</div><div class="ckb">The ATO enters you automatically when <b>all three</b> apply: instalment income of <b class='m'>$4,000+</b> on your latest return, tax payable of <b class='m'>$1,000+</b> on your latest assessment, and notional tax of <b class='m'>$500+</b>. New to business? The ATO says it's a good idea to enter voluntarily.</div></div></div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">Your own tax return</div><div class="ckb">As a sole trader, your business profit goes in your individual return. Lodging it yourself? It's due by <b class='m'>31 October</b>. Registered tax agents can generally lodge later.</div></div></div>
+  </div>
+  <div class="sec"><div class="sech"><span>D</span>Super for yourself</div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">No one pays super guarantee for you</div><div class="ckb">Sole traders don't have to pay super guarantee for themselves. You can choose to make personal contributions, and most people can claim a tax deduction for them until they turn 75.</div></div></div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">Claiming it? Paperwork first<span class="tag">$32.5K</span></div><div class="ckb">Give your fund a <b>notice of intent</b> and get its acknowledgment <b>before</b> you claim the deduction in your return. Deducted contributions count toward the concessional cap: <b class='m'>$32,500</b> in 2026–27. The catch: that money is locked in super until you can access it.</div></div></div>
+  </div>
+  <div class="sec"><div class="sech"><span>E</span>Two concessions worth knowing</div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">Instant asset write-off<span class="tag">$20K</span></div><div class="ckb">Business assets costing <b class='m'>less than $20,000</b> each can be written off in the year they're first used or installed ready for use, if aggregated turnover is under <b class='m'>$10 million</b>. Permanent from 1 July 2026. Dearer assets can go into the small business pool (15% in year one, 30% after). The catch: you still spend the cash, and the deduction only saves tax at your rate.</div></div></div>
+    <div class="ck"><span class="box"></span><div><div class="ckt">Small business income tax offset<span class="tag">16%</span></div><div class="ckb">Sole traders (and partners) with aggregated turnover under <b class='m'>$5 million</b> get <b class='m'>16%</b> off the income tax on their net small business income, up to <b class='m'>$1,000</b> a year. The ATO works it out from your return; it's built into page 4.</div></div></div>
+  </div>
+<div class="ft"><span>General information only, not personal advice. Rules as at 5 Dec 2026, 2026–27 income year. Check ato.gov.au or a registered tax agent for your situation.</span><span class="pn">3 / 6</span></div></section><section class="page ledger "><div class="lh"><div class="lh-l"><span class="coin"></span>RETAINED</div><div class="lh-r">NEW ABN STARTER KIT · 2026–27<br><span>PAGE 4 · SET-ASIDE TABLE</span></div></div>
+  <div class="kick">THE NUMBER EVERY NEW SOLE TRADER ASKS FOR</div>
+  <h2>How much to <em>set aside</em></h2>
+  <p class="lede" style="max-width:470px">Estimated income tax plus Medicare levy, less the small business income tax offset, for an Australian-resident
+  sole trader with no other income, at 2026–27 rates. Move the % into a separate account each time you're paid.</p>
+  <table class="sa">
+    <thead><tr><th>Net business profit</th><th>Income tax</th><th>Medicare levy 2%</th><th>Small business offset</th><th>Set aside</th><th>% of profit</th><th>Per month</th></tr></thead>
+    <tbody><tr><td class="p">$20,000</td><td>$270</td><td>$400</td><td class="neg">−$43</td><td class="tot">$627</td><td class="pct"><div class="barw"><div class="bar" style="width:12%"></div></div><span>3.1%</span></td><td>$52</td></tr><tr><td class="p">$40,000</td><td>$3,270</td><td>$800</td><td class="neg">−$523</td><td class="tot">$3,547</td><td class="pct"><div class="barw"><div class="bar" style="width:35%"></div></div><span>8.9%</span></td><td>$296</td></tr><tr><td class="p">$60,000</td><td>$8,520</td><td>$1,200</td><td class="neg">−$1,000</td><td class="tot">$8,720</td><td class="pct"><div class="barw"><div class="bar" style="width:56%"></div></div><span>14.5%</span></td><td>$727</td></tr><tr><td class="p">$80,000</td><td>$14,520</td><td>$1,600</td><td class="neg">−$1,000</td><td class="tot">$15,120</td><td class="pct"><div class="barw"><div class="bar" style="width:74%"></div></div><span>18.9%</span></td><td>$1,260</td></tr><tr><td class="p">$100,000</td><td>$20,520</td><td>$2,000</td><td class="neg">−$1,000</td><td class="tot">$21,520</td><td class="pct"><div class="barw"><div class="bar" style="width:84%"></div></div><span>21.5%</span></td><td>$1,793</td></tr><tr><td class="p">$120,000</td><td>$26,520</td><td>$2,400</td><td class="neg">−$1,000</td><td class="tot">$27,920</td><td class="pct"><div class="barw"><div class="bar" style="width:91%"></div></div><span>23.3%</span></td><td>$2,327</td></tr><tr><td class="p">$150,000</td><td>$36,570</td><td>$3,000</td><td class="neg">−$1,000</td><td class="tot">$38,570</td><td class="pct"><div class="barw"><div class="bar" style="width:100%"></div></div><span>25.7%</span></td><td>$3,214</td></tr></tbody>
+  </table>
+  <div class="row2">
+    <div class="panel">
+      <div class="ph">THE METHOD</div>
+      <ol class="meth">
+        <li><b>Income tax</b> on profit at 2026–27 resident rates: nil to $18,200; 15c per $1 to $45,000; $4,020 + 30c to $135,000; $31,020 + 37c to $190,000; $51,370 + 45c above.</li>
+        <li><b>Add Medicare levy</b>: 2% of taxable income.</li>
+        <li><b>Subtract the offset</b>: 16% of the income tax, capped at $1,000.</li>
+      </ol>
+      <div class="ex"><span>EXAMPLE · $80,000 PROFIT</span>
+        $4,020 + 30% × $35,000 = <b>$14,520</b> tax, + $1,600 Medicare levy, − $1,000 offset (16% would be $2,323, capped)
+        = <b class="g">$15,120</b>, or 18.9%.</div>
+    </div>
+    <div class="panel navy">
+      <div class="ph">WHAT THIS TABLE LEAVES OUT</div>
+      <ul class="lo">
+        <li><b>Other income</b>, such as a job or investments. It pushes your business profit into higher brackets.</li>
+        <li><b>Study loan (HELP) repayments</b>, which come on top.</li>
+        <li><b>Medicare levy low-income reduction and surcharge.</b></li>
+        <li><b>Other tax offsets</b>, like the low income tax offset. At lower profits your real bill can be smaller, so treat those rows as a ceiling.</li>
+        <li><b>GST.</b> If you're registered, the GST you collect isn't yours. Hold it separately for your BAS.</li>
+      </ul>
+    </div>
+  </div>
+  <div style="position:absolute;right:50px;top:96px;width:120px;height:120px;border-radius:50%;background:#0F1B2D"></div><div style="position:absolute;right:64px;top:104px;transform:rotate(8deg)"><div class="mascot" data-wave="0" style="position:relative;width:92px;height:115.0px;">
+<svg viewBox="0 0 200 250" width="92" height="115.0">
+ <defs><radialGradient id="cg" cx="40%" cy="35%"><stop offset="0" stop-color="#F6D58E"/><stop offset=".65" stop-color="#C9A15F"/><stop offset="1" stop-color="#8E6A2E"/></radialGradient></defs>
+ <line x1="80" y1="185" x2="70" y2="232" stroke="#0F1B2D" stroke-width="9" stroke-linecap="round"/>
+ <line x1="120" y1="185" x2="130" y2="232" stroke="#0F1B2D" stroke-width="9" stroke-linecap="round"/>
+ <ellipse cx="66" cy="236" rx="16" ry="7" fill="#0F1B2D"/><ellipse cx="134" cy="236" rx="16" ry="7" fill="#0F1B2D"/>
+ <line x1="22" y1="112" x2="2" y2="150" stroke="#F4F0E8" stroke-width="9" stroke-linecap="round"/><circle cx="2" cy="152" r="9" fill="#F4F0E8"/>
+ <g class="arm" data-ox="178" data-oy="112"><line x1="178" y1="112" x2="198" y2="70" stroke="#F4F0E8" stroke-width="9" stroke-linecap="round"/><circle cx="198" cy="66" r="9" fill="#F4F0E8"/></g>
+ <circle cx="100" cy="110" r="84" fill="url(#cg)" stroke="#7A5C2E" stroke-width="6"/>
+ <circle cx="100" cy="110" r="66" fill="none" stroke="#E8C77D" stroke-width="3" stroke-dasharray="4 7"/>
+ <g class="eye" data-cy="92"><ellipse cx="76" cy="92" rx="11" ry="14" fill="#0F1B2D"/><circle cx="80" cy="87" r="4" fill="#fff"/></g>
+ <g class="eye" data-cy="92"><ellipse cx="124" cy="92" rx="11" ry="14" fill="#0F1B2D"/><circle cx="128" cy="87" r="4" fill="#fff"/></g>
+ <circle cx="76" cy="92" r="23" fill="none" stroke="#0F1B2D" stroke-width="5"/><circle cx="124" cy="92" r="23" fill="none" stroke="#0F1B2D" stroke-width="5"/>
+ <line x1="99" y1="92" x2="101" y2="92" stroke="#0F1B2D" stroke-width="5"/>
+ <path d="M70 66 q8 -8 18 -3" stroke="#0F1B2D" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M112 63 q10 -5 18 3" stroke="#0F1B2D" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <path d="M76 132 q24 22 48 0" stroke="#0F1B2D" stroke-width="6" fill="#7A2E2E" stroke-linecap="round"/>
+ <path d="M84 176 l16 10 l16 -10 l0 22 l-16 -10 l-16 10 z" fill="#0F1B2D"/><circle cx="100" cy="187" r="5" fill="#C9A15F"/>
+</svg></div></div>
+<div class="ft"><span>General information only, not personal advice. Rules as at 5 Dec 2026, 2026–27 income year. Check ato.gov.au or a registered tax agent for your situation.</span><span class="pn">4 / 6</span></div></section><section class="page ledger "><div class="lh"><div class="lh-l"><span class="coin"></span>RETAINED</div><div class="lh-r">NEW ABN STARTER KIT · 2026–27<br><span>PAGE 5 · CALENDAR</span></div></div>
+  <div class="kick">ONE PAGE, ON THE FRIDGE</div>
+  <h2>Your first-year <em>calendar</em></h2>
+  <p class="lede">The 2026–27 income year runs 1 July 2026 to 30 June 2027, and its return is due in the months after.
+  BAS dates only apply once you're registered for GST (quarterly shown).</p>
+  <div class="legend"><span class="lg q">BAS due</span><span class="lg r">Tax return</span><span class="lg p">Plan before 30 June</span><span class="lg b">Year marker</span><span class="lg h">Monthly habit</span></div>
+  <div class="cal"><div class="mo"><div class="moh"><span>JUL</span><em>2026</em></div><div class="ev b"><b>1</b><span>New income year. New rates, $32,500 super cap, $20K write-off now permanent</span></div><div class="ev q"><b>28</b><span>BAS: Apr–Jun 2026 quarter</span></div></div><div class="mo"><div class="moh"><span>AUG</span><em>2026</em></div><div class="ev h"><span>Habit: reconcile the bank account and move this month's set-aside</span></div></div><div class="mo"><div class="moh"><span>SEP</span><em>2026</em></div><div class="ev h"><span>Check GST turnover against $75,000 (last 11 months + this one)</span></div></div><div class="mo"><div class="moh"><span>OCT</span><em>2026</em></div><div class="ev q"><b>28</b><span>BAS: Jul–Sep quarter</span></div><div class="ev r"><b>31</b><span>2025–26 return due if you lodge yourself</span></div></div><div class="mo"><div class="moh"><span>NOV</span><em>2026</em></div><div class="ev h"><span>Busy season ahead? Top up the set-aside account</span></div></div><div class="mo"><div class="moh"><span>DEC</span><em>2026</em></div><div class="ev h"><span>Half-year check: profit so far × 2 = rough full-year estimate</span></div></div><div class="mo"><div class="moh"><span>JAN</span><em>2027</em></div><div class="ev h"><span>Check GST turnover, projected over the next 11 months too</span></div></div><div class="mo"><div class="moh"><span>FEB</span><em>2027</em></div><div class="ev q"><b>28</b><span>BAS: Oct–Dec quarter. Falls on a Sunday, so next business day</span></div></div><div class="mo"><div class="moh"><span>MAR</span><em>2027</em></div><div class="ev h"><span>Reconcile; file receipts digitally</span></div></div><div class="mo"><div class="moh"><span>APR</span><em>2027</em></div><div class="ev q"><b>28</b><span>BAS: Jan–Mar quarter</span></div></div><div class="mo"><div class="moh"><span>MAY</span><em>2027</em></div><div class="ev p"><span>Plan: assets you need before year end? Personal super contributions?</span></div></div><div class="mo"><div class="moh"><span>JUN</span><em>2027</em></div><div class="ev p"><b>30</b><span>Year ends. To write off an asset in 2026–27 it must be first used or installed by now</span></div></div><div class="mo fy"><div class="moh"><span>JUL</span><em>2027</em></div><div class="ev b"><b>1</b><span>New income year</span></div><div class="ev q"><b>28</b><span>BAS: Apr–Jun 2027 quarter</span></div></div><div class="mo fy"><div class="moh"><span>AUG</span><em>2027</em></div><div class="ev p"><span>Deducting super? Send the notice of intent and get the acknowledgment before you lodge</span></div></div><div class="mo fy"><div class="moh"><span>SEP</span><em>2027</em></div><div class="ev h"><span>Gather records for your first full return</span></div></div><div class="mo fy"><div class="moh"><span>OCT</span><em>2027</em></div><div class="ev q"><b>28</b><span>BAS: Jul–Sep 2027 quarter</span></div><div class="ev r"><b>31</b><span>2026–27 return due if you lodge yourself</span></div></div></div>
+  <div class="every"><b>EVERY MONTH</b><span>Reconcile your bank account</span><span>Save receipts (photos OK)</span><span>Move the set-aside %</span><span>Check GST turnover</span></div>
+<div class="ft"><span>General information only, not personal advice. Rules as at 5 Dec 2026, 2026–27 income year. Check ato.gov.au or a registered tax agent for your situation.</span><span class="pn">5 / 6</span></div></section><section class="page ledger "><div class="lh"><div class="lh-l"><span class="coin"></span>RETAINED</div><div class="lh-r">NEW ABN STARTER KIT · 2026–27<br><span>PAGE 6 · REVIEW</span></div></div>
+  <div class="kick">BEFORE 30 JUNE 2027</div>
+  <h2>The year-end <em>review</em></h2>
+  <p class="lede">Ten minutes in May or June. These are the questions that change the bill, or stop a surprise one.</p>
+  <div class="rev">
+    <div class="rq"><span>01</span><div><b>Did GST turnover pass $75,000?</b>If so, you had 21 days to register. Income, not profit.</div></div>
+    <div class="rq"><span>02</span><div><b>Is the set-aside account on track?</b>Compare it with your row on page 4, plus any GST you've collected.</div></div>
+    <div class="rq"><span>03</span><div><b>Any assets to buy?</b>Under $20,000 each can be written off, but only once first used or installed ready for use by 30 June. Only buy what the business needs.</div></div>
+    <div class="rq"><span>04</span><div><b>Personal super contribution?</b>It can cut your taxable income, inside the $32,500 concessional cap. Notice of intent first, and the money is locked away.</div></div>
+    <div class="rq"><span>05</span><div><b>Records complete?</b>Every transaction, kept for 5 years, protected from changes.</div></div>
+    <div class="rq"><span>06</span><div><b>Outgrowing sole trader?</b>Companies and trusts change how profit is taxed, with real costs and rules. Worth paying a registered adviser to set up properly.</div></div>
+  </div>
+  <div class="close">
+    <div><div class="close-h">Keep more of what you make.</div>
+    <p>Plain-English tax strategy for business owners, a few times a week.</p>
+    <div class="handle">Follow @retained.au</div></div>
+    <div style="position:absolute;right:44px;top:-34px;transform:rotate(6deg)"><div class="mascot" data-wave="0" style="position:relative;width:150px;height:187.5px;">
+<svg viewBox="0 0 200 250" width="150" height="187.5">
+ <defs><radialGradient id="cg" cx="40%" cy="35%"><stop offset="0" stop-color="#F6D58E"/><stop offset=".65" stop-color="#C9A15F"/><stop offset="1" stop-color="#8E6A2E"/></radialGradient></defs>
+ <line x1="80" y1="185" x2="70" y2="232" stroke="#0F1B2D" stroke-width="9" stroke-linecap="round"/>
+ <line x1="120" y1="185" x2="130" y2="232" stroke="#0F1B2D" stroke-width="9" stroke-linecap="round"/>
+ <ellipse cx="66" cy="236" rx="16" ry="7" fill="#0F1B2D"/><ellipse cx="134" cy="236" rx="16" ry="7" fill="#0F1B2D"/>
+ <line x1="22" y1="112" x2="2" y2="150" stroke="#F4F0E8" stroke-width="9" stroke-linecap="round"/><circle cx="2" cy="152" r="9" fill="#F4F0E8"/>
+ <g class="arm" data-ox="178" data-oy="112"><line x1="178" y1="112" x2="198" y2="70" stroke="#F4F0E8" stroke-width="9" stroke-linecap="round"/><circle cx="198" cy="66" r="9" fill="#F4F0E8"/></g>
+ <circle cx="100" cy="110" r="84" fill="url(#cg)" stroke="#7A5C2E" stroke-width="6"/>
+ <circle cx="100" cy="110" r="66" fill="none" stroke="#E8C77D" stroke-width="3" stroke-dasharray="4 7"/>
+ <g class="eye" data-cy="92"><ellipse cx="76" cy="92" rx="11" ry="14" fill="#0F1B2D"/><circle cx="80" cy="87" r="4" fill="#fff"/></g>
+ <g class="eye" data-cy="92"><ellipse cx="124" cy="92" rx="11" ry="14" fill="#0F1B2D"/><circle cx="128" cy="87" r="4" fill="#fff"/></g>
+ <circle cx="76" cy="92" r="23" fill="none" stroke="#0F1B2D" stroke-width="5"/><circle cx="124" cy="92" r="23" fill="none" stroke="#0F1B2D" stroke-width="5"/>
+ <line x1="99" y1="92" x2="101" y2="92" stroke="#0F1B2D" stroke-width="5"/>
+ <path d="M70 66 q8 -8 18 -3" stroke="#0F1B2D" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M112 63 q10 -5 18 3" stroke="#0F1B2D" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <path d="M76 132 q24 22 48 0" stroke="#0F1B2D" stroke-width="6" fill="#7A2E2E" stroke-linecap="round"/>
+ <path d="M84 176 l16 10 l16 -10 l0 22 l-16 -10 l-16 10 z" fill="#0F1B2D"/><circle cx="100" cy="187" r="5" fill="#C9A15F"/>
+</svg></div></div>
+  </div>
+  <div class="src">Sources, all ato.gov.au, checked 5 Dec 2026: Tax rates for Australian residents; What is the Medicare levy;
+  Small business income tax offset; Registering for GST; Before you start a business; Overview of record-keeping rules for business;
+  Due dates for lodging and paying your BAS; Starting PAYG instalments; Super for sole traders and partnerships; Personal super contributions;
+  Contributions caps; $20,000 instant asset write-off here to stay; Preparing your tax return. Retained is an education account,
+  not a registered tax agent.</div>
+<div class="ft"><span>General information only, not personal advice. Rules as at 5 Dec 2026, 2026–27 income year. Check ato.gov.au or a registered tax agent for your situation.</span><span class="pn">6 / 6</span></div></section>
+</body></html>

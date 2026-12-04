@@ -1,0 +1,26 @@
+{
+  "id": "RT-45",
+  "account": "retained",
+  "type": "reel",
+  "series": "First-year ABN",
+  "pillar": "practical",
+  "publish_at": "2026-12-09T12:30:00+11:00",
+  "caption": "First year on an ABN? Do these 8 things.\n\n1. Open a separate business bank account\n2. Keep records for 5 years\n3. Set aside tax from every payment (nobody withholds it for you)\n4. Register for GST within 21 days of reaching $75,000 turnover\n5. Lodge your BAS on time once registered (Oct–Dec quarter is due 28 February 2027)\n6. Expect PAYG instalments after your first return if your income is high enough\n7. Personal super contributions can be deductible: give your fund a notice of intent first\n8. Assets under $20,000 can be written off in the year you start using them (turnover under $10M, 2026–27)\n\nComment ABN and we'll point you to the free New ABN Starter Kit.\n\n#retained #abn #soletrader #smallbusiness #tax",
+  "images": [],
+  "figures_checked": [
+    "GST registration threshold $75,000, 21 days (ato.gov.au, checked 5 Dec 2026)",
+    "records 5 years (ato.gov.au, checked 5 Dec 2026)",
+    "Oct-Dec BAS due 28 Feb 2027 (ato.gov.au, checked 5 Dec 2026)",
+    "PAYG instalment entry rules (ato.gov.au, checked 5 Dec 2026)",
+    "personal super deduction + notice of intent (ato.gov.au, checked 5 Dec 2026)",
+    "instant asset write-off <$20,000, turnover <$10M, 2026-27 (ato.gov.au, checked 5 Dec 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "2304550026744012",
+  "audio_note": "Pulse Del Sol - Neon Avenue",
+  "format": "looping list",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

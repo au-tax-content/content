@@ -1,0 +1,23 @@
+{
+  "id": "RT-42",
+  "account": "retained",
+  "type": "reel",
+  "series": "Set-aside",
+  "pillar": "practical",
+  "publish_at": "2026-12-07T12:30:00+11:00",
+  "caption": "How much to set aside for tax on an ABN (2026–27).\n\n$40K profit → about $3,547 (9%)\n$60K → about $8,720 (15%)\n$80K → about $15,120 (19%)\n$100K → about $21,520 (22%)\n$120K → about $27,920 (23%)\n$150K → about $38,570 (26%)\n\nHow it's worked out: a sole trader with no other income, 2026–27 resident rates, plus the 2% Medicare levy, less the small business income tax offset (up to $1,000). It ignores HELP, other income and the low-income offsets, so treat the low rows as a ceiling.\n\nComment ABN and we'll point you to the free New ABN Starter Kit: the full table, a first-year checklist and calendar.\n\n#retained #soletrader #abn #smallbusiness #tax",
+  "images": [],
+  "figures_checked": [
+    "2026-27 resident rates and 2% Medicare levy (ato.gov.au tax-rates-australian-residents, checked 5 Dec 2026)",
+    "small business income tax offset 16% capped $1,000 (ato.gov.au, checked 5 Dec 2026)",
+    "set-aside table computed two ways in leadmagnets/abn-starter-kit/make.py (5 Dec 2026)"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "943652184067967",
+  "audio_note": "City Of Gardens - Dhruv Goel",
+  "format": "looping list",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "RP-42",
+  "account": "returnpolicy",
+  "type": "reel",
+  "series": "Is it claimable?",
+  "pillar": "claims",
+  "publish_at": "2026-12-07T12:30:00+11:00",
+  "caption": "8 things you can't claim at tax time (2026–27).\n\n1. Normal trips between home and work\n2. Everyday clothes, even if your job requires them\n3. Haircuts, cosmetics and grooming\n4. Food and drink in normal work hours\n5. Childcare and fines\n6. Flu shots and vaccinations, even if your job requires them\n7. A phone you only use to check rosters\n8. Anything your employer paid for or paid you back\n\nWant the other side? Comment CLAIM and we'll point you to The Claim Sheet: what 20 jobs can usually claim in 2026–27. Free.\n\nSource: ATO occupation guides.\n\n#returnpolicy #taxtime #ato #australia #tax",
+  "images": [],
+  "figures_checked": [
+    "common non-claimable items from ATO occupation summary guides (nurse, retail, cleaner, hairdresser, miner, office worker), checked 5 Dec 2026"
+  ],
+  "status": "queued",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": "2304550026744012",
+  "audio_note": "Pulse Del Sol - Neon Avenue",
+  "format": "looping list",
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}
