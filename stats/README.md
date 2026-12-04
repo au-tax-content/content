@@ -1,6 +1,6 @@
 # Instagram stats
 
-Updated Thu 03 Dec 2026, 9:22 PM (Sydney). Refreshes about every 4 hours.
+Updated Fri 04 Dec 2026, 7:02 PM (Sydney). Refreshes about every 4 hours.
 
 ## Retained (@retained.au)
 
@@ -8,13 +8,13 @@ Updated Thu 03 Dec 2026, 9:22 PM (Sydney). Refreshes about every 4 hours.
 
 | Day | Reach | Profile visits |
 | --- | ---: | ---: |
-| 2026-11-26 | 13 | 0 |
 | 2026-11-27 | 85 | 0 |
 | 2026-11-28 | 105 | 0 |
 | 2026-11-29 | 31 | 0 |
 | 2026-11-30 | 11 | 0 |
 | 2026-12-01 | 1 | 0 |
 | 2026-12-02 | 6 | 0 |
+| 2026-12-03 | 43 | 0 |
 
 **Top posts by reach**
 
@@ -32,13 +32,13 @@ Updated Thu 03 Dec 2026, 9:22 PM (Sydney). Refreshes about every 4 hours.
 
 | Day | Reach | Profile visits |
 | --- | ---: | ---: |
-| 2026-11-26 | 7 | 0 |
 | 2026-11-27 | 53 | 0 |
 | 2026-11-28 | 14 | 0 |
 | 2026-11-29 | 104 | 1 |
 | 2026-11-30 | 72 | 0 |
 | 2026-12-01 | 4 | 0 |
 | 2026-12-02 | 142 | 0 |
+| 2026-12-03 | 18 | 0 |
 
 **Top posts by reach**
 
@@ -46,7 +46,7 @@ Updated Thu 03 Dec 2026, 9:22 PM (Sydney). Refreshes about every 4 hours.
 | --- | --- | ---: | ---: | ---: | ---: |
 | [RP-34](https://www.instagram.com/reel/DgbwfuBmQmi/) | Reels | 110 | 0 | 1 | 0 |
 | [RP-21](https://www.instagram.com/reel/Df6s7RDDsnJ/) | Reels | 108 | 1 | 1 | 0 |
-| [RP-36](https://www.instagram.com/reel/DgeUe8HClnt/) | Reels | 106 | 0 | 0 | 0 |
+| [RP-36](https://www.instagram.com/reel/DgeUe8HClnt/) | Reels | 108 | 0 | 0 | 0 |
 | [RP-06](https://www.instagram.com/reel/DfUDIQyjIVy/) | Reels | 105 | 1 | 0 | 0 |
 | [RP-26](https://www.instagram.com/reel/DgHnCIqAJ5d/) | Reels | 104 | 0 | 0 | 0 |
 
