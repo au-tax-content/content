@@ -1,5 +1,11 @@
 # Notes: what's working (newest first)
 
+## 5 Dec 2026: status check
+
+- All 32 posts 22 Nov–5 Dec published, none failed. Followers still 4 / 3; Reels stall at ~100 reach, 0 follows from posts.
+- Fixed before publishing: RT-48 said 21c for the $18K–$45K bracket (2026–27 rate is 15%, so 17c); RT-51 said carry-forward back to 2019–20 (it's 2021–22); wording tweaks on RP-46/RP-47.
+- The 7–13 Dec batch repeats many topics from the previous fortnight (receipts folder, side hustle, two jobs, co-contribution, company vs sole trader twice). Next run: check the last 3 weeks' topics before picking.
+
 ## 29 Nov 2026: weekly run (week of 7–13 Dec)
 
 **Scorecard (22–28 Nov):** No new stats available yet — all 22–28 Nov posts were queued last run, so they may be publishing now. Follower count not refreshed mid-week. Format direction from prior weeks still holds: list loops and tier lists outperform 5-card motion on reach and ss/1k.

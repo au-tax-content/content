@@ -12,10 +12,10 @@ scenes = [
         "Concessional contributions taxed at 15% inside the fund. Not your personal rate. 2026–27."), 4.5),
     (point(b, 2, "Sole trader: [[personal]] contribution",
         steps(b, ["CONTRIBUTE FROM YOUR BANK", "LODGE NOTICE OF INTENT TO CLAIM", "DEDUCT ON YOUR TAX RETURN"], start=0.8),
-        "Must lodge the notice before lodging your return. ATO form NAT 71121."), 4.5),
+        "Your fund must acknowledge the notice before you lodge your return."), 4.5),
     (point(b, 3, "[[Carry-forward]] unused cap",
         steps(b, ["BALANCE UNDER $500K AT 30 JUNE", "USE UP TO 5 PRIOR YEARS' UNUSED CAP"], start=0.8),
-        "Check your MyGov to see unused caps back to 2019–20. 2026–27."), 4.5),
+        "Check your MyGov to see unused caps back to 2021–22. 2026–27."), 4.5),
     (end(b, "Start checking in [[January]], not June.", "SAVE THIS"), 3.2),
 ]
 

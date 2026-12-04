@@ -15,7 +15,7 @@ scenes = [
         "If total income pushes you into a higher bracket, you may owe more than withheld."), 4.5),
     (point(b, 3, "How to [[fix it]]",
         steps(b, ["CLAIM THRESHOLD ON MAIN JOB ONLY", "ASK SECOND EMPLOYER FOR EXTRA WITHHOLDING", "OR SET ASIDE % YOURSELF"], start=0.8),
-        "A PAYG withholding variation (ATO form) can adjust how much is withheld. Avoid a surprise bill."), 4.5),
+        "A PAYG withholding variation (ATO form) can adjust how much is withheld. No surprise bill in July."), 4.5),
     (end(b, "Two jobs shouldn't mean a [[tax surprise]] in July.", "SAVE + SHARE"), 3.2),
 ]
 

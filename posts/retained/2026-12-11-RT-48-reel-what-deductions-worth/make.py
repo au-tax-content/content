@@ -9,7 +9,7 @@ scenes = [
         "What [[$1]] of deduction saves at each tax bracket",
         "SOLE TRADERS · 2026–27 · INC. MEDICARE LEVY",
         [
-            ("Income $18K–$45K",   21, "19c income tax + 2c Medicare levy"),
+            ("Income $18K–$45K",   17, "15c income tax + 2c Medicare levy"),
             ("Income $45K–$135K",  32, "30c income tax + 2c Medicare levy"),
             ("Income $135K–$190K", 39, "37c income tax + 2c Medicare levy"),
             ("Income over $190K",  47, "45c income tax + 2c Medicare levy"),

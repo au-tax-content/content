@@ -5,12 +5,12 @@
   "series": "Keep more",
   "pillar": "lead",
   "publish_at": "2026-12-11T12:30:00+11:00",
-  "caption": "What $1 of deduction saves at each tax bracket.\n\nEvery genuine business deduction reduces your taxable income. But how much it saves depends on your bracket.\n\n$18K–$45K → saves 21c per dollar\n$45K–$135K → saves 32c per dollar\n$135K–$190K → saves 39c per dollar\n$190K+ → saves 47c per dollar\n\nDeductions are worth more the higher your income. 2026–27, inc. Medicare levy.\n\n#retained #keepmore #tax #smallbusiness #australia",
+  "caption": "What $1 of deduction saves at each tax bracket.\n\nEvery genuine business deduction reduces your taxable income. But how much it saves depends on your bracket.\n\n$18K–$45K → saves 17c per dollar\n$45K–$135K → saves 32c per dollar\n$135K–$190K → saves 39c per dollar\n$190K+ → saves 47c per dollar\n\nDeductions are worth more the higher your income. 2026–27, inc. Medicare levy.\n\n#retained #keepmore #tax #smallbusiness #australia",
   "images": [],
   "figures_checked": [
-    "income tax rates 2026-27: 19/30/37/45% (ato.gov.au 15 Nov 2026)",
+    "income tax rates 2026-27: 15/30/37/45% (ato.gov.au 15 Nov 2026)",
     "Medicare levy 2% (ato.gov.au 15 Nov 2026)",
-    "combined marginal rates 21/32/39/47c per dollar (checked 29 Nov 2026)"
+    "combined marginal rates 17/32/39/47c per dollar (checked 29 Nov 2026)"
   ],
   "status": "queued",
   "trial": true,
