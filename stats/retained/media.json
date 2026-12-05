@@ -16,7 +16,7 @@
       "profile_visits": 0,
       "follows": 0
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18084046646709091": {
     "post_id": "RT-02",
@@ -35,7 +35,7 @@
       "profile_visits": 0,
       "follows": 0
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18066982166635605": {
     "post_id": "RT-03",
@@ -54,7 +54,7 @@
       "profile_visits": 0,
       "follows": 0
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17963070837000086": {
     "post_id": "RT-05R",
@@ -69,9 +69,11 @@
       "comments": 0,
       "saved": 1,
       "shares": 0,
-      "total_interactions": 2
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 3580,
+      "ig_reels_video_view_total_time": 161102
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17931097266423208": {
     "post_id": "RT-05",
@@ -90,7 +92,7 @@
       "profile_visits": 0,
       "follows": 0
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17973899649179936": {
     "post_id": "RT-02R",
@@ -105,9 +107,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 1
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 3234,
+      "ig_reels_video_view_total_time": 155232
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18133126996685618": {
     "post_id": "RT-04",
@@ -122,9 +126,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1984,
+      "ig_reels_video_view_total_time": 210387
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18118811162107793": {
     "post_id": "RT-03R",
@@ -139,9 +145,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2655,
+      "ig_reels_video_view_total_time": 42486
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18646932670007352": {
     "post_id": "RT-06",
@@ -156,9 +164,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2360,
+      "ig_reels_video_view_total_time": 217184
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18117369503106040": {
     "post_id": "RT-07",
@@ -173,9 +183,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 826,
+      "ig_reels_video_view_total_time": 10743
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17964983835259375": {
     "post_id": "RT-08",
@@ -190,9 +202,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1928,
+      "ig_reels_video_view_total_time": 34715
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18638620102057718": {
     "post_id": "RT-09",
@@ -207,9 +221,11 @@
       "comments": 0,
       "saved": 1,
       "shares": 0,
-      "total_interactions": 2
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 2593,
+      "ig_reels_video_view_total_time": 155636
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17976767658137843": {
     "post_id": "RT-10",
@@ -224,9 +240,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1552,
+      "ig_reels_video_view_total_time": 17072
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18653021884020625": {
     "post_id": "RT-14",
@@ -245,7 +263,7 @@
       "profile_visits": 0,
       "follows": 0
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18119476033815602": {
     "post_id": "RT-14R",
@@ -260,9 +278,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4793,
+      "ig_reels_video_view_total_time": 498520
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18133151749808719": {
     "post_id": "RT-13",
@@ -277,9 +297,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1360,
+      "ig_reels_video_view_total_time": 32654
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18484616368119017": {
     "post_id": "RT-12",
@@ -294,9 +316,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1345,
+      "ig_reels_video_view_total_time": 39017
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18132971644694425": {
     "post_id": "RT-18",
@@ -311,9 +335,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1852,
+      "ig_reels_video_view_total_time": 27788
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18133633639817518": {
     "post_id": "RT-11",
@@ -328,9 +354,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1614,
+      "ig_reels_video_view_total_time": 27441
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18006686094040141": {
     "post_id": "RT-19",
@@ -345,9 +373,11 @@
       "comments": 0,
       "saved": 1,
       "shares": 0,
-      "total_interactions": 1
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 6039,
+      "ig_reels_video_view_total_time": 760976
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18183087013432170": {
     "post_id": "RT-20",
@@ -362,9 +392,11 @@
       "comments": 0,
       "saved": 1,
       "shares": 0,
-      "total_interactions": 1
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 2292,
+      "ig_reels_video_view_total_time": 55012
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18118955549017449": {
     "post_id": "RT-16",
@@ -379,9 +411,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2836,
+      "ig_reels_video_view_total_time": 62400
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17874748719645320": {
     "post_id": "RT-21",
@@ -396,9 +430,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4217,
+      "ig_reels_video_view_total_time": 291036
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17986482855129087": {
     "post_id": "RT-22",
@@ -413,9 +449,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3612,
+      "ig_reels_video_view_total_time": 68637
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18059690816578215": {
     "post_id": "RT-17",
@@ -430,9 +468,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1494,
+      "ig_reels_video_view_total_time": 37367
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18414781138093078": {
     "post_id": "RT-23",
@@ -447,9 +487,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 5066,
+      "ig_reels_video_view_total_time": 50663
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18019443575980392": {
     "post_id": "RT-24",
@@ -464,9 +506,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 6202,
+      "ig_reels_video_view_total_time": 570675
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18118590845276221": {
     "post_id": "RT-25",
@@ -481,9 +525,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1439,
+      "ig_reels_video_view_total_time": 17274
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17891438502688469": {
     "post_id": "RT-26",
@@ -498,9 +544,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1585,
+      "ig_reels_video_view_total_time": 20616
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18118438709467073": {
     "post_id": "RT-27",
@@ -515,9 +563,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1984,
+      "ig_reels_video_view_total_time": 5953
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17903437545610269": {
     "post_id": "RT-28",
@@ -532,9 +582,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 5270,
+      "ig_reels_video_view_total_time": 115951
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18113598290233219": {
     "post_id": "RT-29",
@@ -549,9 +601,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3899,
+      "ig_reels_video_view_total_time": 374383
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18105561161639593": {
     "post_id": "RT-30",
@@ -566,9 +620,11 @@
       "comments": 0,
       "saved": 1,
       "shares": 0,
-      "total_interactions": 1
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 7689,
+      "ig_reels_video_view_total_time": 761282
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18118457753135797": {
     "post_id": "RT-31",
@@ -583,9 +639,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2714,
+      "ig_reels_video_view_total_time": 108597
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17951531175068794": {
     "post_id": "RT-32",
@@ -600,9 +658,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4225,
+      "ig_reels_video_view_total_time": 418357
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18137357047740246": {
     "post_id": "RT-33",
@@ -617,9 +677,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1696,
+      "ig_reels_video_view_total_time": 5090
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17928967452200612": {
     "post_id": "RT-35",
@@ -634,9 +696,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1296,
+      "ig_reels_video_view_total_time": 5185
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18083634434546313": {
     "post_id": "RT-34",
@@ -651,9 +715,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 11788,
+      "ig_reels_video_view_total_time": 23577
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "18105061424382743": {
     "post_id": "RT-36",
@@ -668,9 +734,11 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 808,
+      "ig_reels_video_view_total_time": 28287
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17982085329138003": {
     "post_id": "RT-38",
@@ -679,15 +747,17 @@
     "permalink": "https://www.instagram.com/reel/Dgg-iqAgnQq/",
     "caption_start": "New ABN? Set these 5 things up in year one.\n\nMost first-year ABN holders get the",
     "metrics": {
-      "reach": 69,
-      "views": 98,
+      "reach": 100,
+      "views": 138,
       "likes": 1,
       "comments": 0,
       "saved": 1,
       "shares": 0,
-      "total_interactions": 2
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 6325,
+      "ig_reels_video_view_total_time": 657877
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17957140524341992": {
     "post_id": "RT-37",
@@ -696,15 +766,17 @@
     "permalink": "https://www.instagram.com/reel/Dgg-duHoHCC/",
     "caption_start": "What a registered tax agent actually does for small businesses.\n\nIt's not just l",
     "metrics": {
-      "reach": 3,
-      "views": 3,
+      "reach": 4,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1153,
+      "ig_reels_video_view_total_time": 4612
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   },
   "17976056592175505": {
     "post_id": "RT-39",
@@ -719,8 +791,10 @@
       "comments": 0,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0
     },
-    "fetched_at": "2026-12-04T17:05+00:00"
+    "fetched_at": "2026-12-05T02:30+00:00"
   }
 }
