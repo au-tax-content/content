@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T02:31+00:00",
+  "fetched_at": "2026-12-05T13:29+00:00",
   "trending": [
     {
       "audio_id": "322565551554019",
@@ -14,142 +14,142 @@
       "duration_in_ms": 108959
     },
     {
-      "audio_id": "784171703102954",
-      "title": "Life 30s",
+      "audio_id": "1654540342871209",
+      "title": "Rise (Instrumental)",
+      "display_artist": "Beni Haze",
+      "duration_in_ms": 160046
+    },
+    {
+      "audio_id": "3290652221207685",
+      "title": "As We've Grown Apart",
+      "display_artist": "Trout Recording",
+      "duration_in_ms": 198879
+    },
+    {
+      "audio_id": "3554870838104474",
+      "title": "My Heart Is Full",
+      "display_artist": "Nick Gallant",
+      "duration_in_ms": 175250
+    },
+    {
+      "audio_id": "1016609443731395",
+      "title": "Funk It",
+      "display_artist": "Symphonic Planet",
+      "duration_in_ms": 195961
+    },
+    {
+      "audio_id": "1064828222698536",
+      "title": "Gentle Static",
+      "display_artist": "Fellow Travelers",
+      "duration_in_ms": 63020
+    },
+    {
+      "audio_id": "540299401885781",
+      "title": "Halloween Scene (feat. Sharkie J)",
+      "display_artist": "Neko Fuzz",
+      "duration_in_ms": 179900
+    },
+    {
+      "audio_id": "396038869855594",
+      "title": "Pool Party",
+      "display_artist": "half.cool",
+      "duration_in_ms": 103420
+    },
+    {
+      "audio_id": "819743797457783",
+      "title": "Redux (feat. My City Glory) (Instrumental)",
+      "display_artist": "Ross Lara",
+      "duration_in_ms": 243803
+    },
+    {
+      "audio_id": "311003088553436",
+      "title": "Dirty Dirty (Reels Sound - Photo Dump)",
+      "display_artist": "Mike Floss",
+      "duration_in_ms": 16402
+    },
+    {
+      "audio_id": "299842676116675",
+      "title": "Always Good",
+      "display_artist": "Giulio Cercato",
+      "duration_in_ms": 119191
+    },
+    {
+      "audio_id": "1247825625082203",
+      "title": "A Quiet Pulse",
+      "display_artist": "Auralux",
+      "duration_in_ms": 62053
+    },
+    {
+      "audio_id": "971842881229653",
+      "title": "Up Down",
+      "display_artist": "GEEZ",
+      "duration_in_ms": 144850
+    },
+    {
+      "audio_id": "1551163639747958",
+      "title": "Flying High",
+      "display_artist": "Dana Point",
+      "duration_in_ms": 60160
+    },
+    {
+      "audio_id": "4522593227961500",
+      "title": "El Momento",
+      "display_artist": "Karla W",
+      "duration_in_ms": 61925
+    },
+    {
+      "audio_id": "917804999240245",
+      "title": "Crystal Chamber",
+      "display_artist": "bbox",
+      "duration_in_ms": 161198
+    },
+    {
+      "audio_id": "358715223794798",
+      "title": "Work It Out",
+      "display_artist": "bbox",
+      "duration_in_ms": 182880
+    },
+    {
+      "audio_id": "1036422432422410",
+      "title": "Believe",
+      "display_artist": "LAVLO",
+      "duration_in_ms": 53590
+    },
+    {
+      "audio_id": "1347176186322399",
+      "title": "Do Ma Thing",
       "display_artist": "Tony Dark Eyes",
-      "duration_in_ms": 30292
+      "duration_in_ms": 126800
     },
     {
-      "audio_id": "1083883053472765",
-      "title": "Cinnamon",
-      "display_artist": "Sugartapes",
-      "duration_in_ms": 155373
+      "audio_id": "903649277798323",
+      "title": "It's An Honor",
+      "display_artist": "Mont Lee",
+      "duration_in_ms": 144697
     },
     {
-      "audio_id": "1549201939908190",
-      "title": "Orange Trees",
-      "display_artist": "Jesse Robitaille",
-      "duration_in_ms": 71750
+      "audio_id": "2510217289405271",
+      "title": "So Far Up",
+      "display_artist": "Bloom",
+      "duration_in_ms": 63377
     },
     {
-      "audio_id": "495487513167285",
-      "title": "Glow Up (Reels Sound - Before And After)",
+      "audio_id": "699728956173093",
+      "title": "I Rip My Heart Out",
+      "display_artist": "Alexander the IV",
+      "duration_in_ms": 188902
+    },
+    {
+      "audio_id": "676863858034953",
+      "title": "Wow, So Great! (Reels Sound - Before And After)",
       "display_artist": "POTG",
-      "duration_in_ms": 15250
+      "duration_in_ms": 15050
     },
     {
-      "audio_id": "980277265068708",
-      "title": "The Sun",
-      "display_artist": "cloud cover",
-      "duration_in_ms": 70050
-    },
-    {
-      "audio_id": "1779977479693416",
-      "title": "Marvin's Song",
-      "display_artist": "Lightbox Music",
-      "duration_in_ms": 68043
-    },
-    {
-      "audio_id": "1148530559156431",
-      "title": "Shirdara",
-      "display_artist": "Cizzy",
-      "duration_in_ms": 167520
-    },
-    {
-      "audio_id": "1573546933666129",
-      "title": "Got It From My Mama",
-      "display_artist": "Giulio Cercato",
-      "duration_in_ms": 22990
-    },
-    {
-      "audio_id": "4353868834866252",
-      "title": "Complete",
-      "display_artist": "Lightbox Music",
-      "duration_in_ms": 70150
-    },
-    {
-      "audio_id": "1803923983802801",
-      "title": "Om",
-      "display_artist": "stereogully",
-      "duration_in_ms": 131621
-    },
-    {
-      "audio_id": "1164731832066004",
-      "title": "Take The Bait (Instrumental)",
-      "display_artist": "Company Money",
-      "duration_in_ms": 144516
-    },
-    {
-      "audio_id": "830503101807041",
-      "title": "Cave Of Wonders",
-      "display_artist": "Kensun",
-      "duration_in_ms": 184760
-    },
-    {
-      "audio_id": "1970663646870798",
-      "title": "Side B",
-      "display_artist": "Danny Peter Wolf",
-      "duration_in_ms": 61560
-    },
-    {
-      "audio_id": "519333846851495",
-      "title": "Door Number Two",
-      "display_artist": "Mike Block",
-      "duration_in_ms": 158424
-    },
-    {
-      "audio_id": "1320276005280735",
-      "title": "Jelly Jelly (Instrumental)",
-      "display_artist": "Brent Bourgeois",
-      "duration_in_ms": 170914
-    },
-    {
-      "audio_id": "1782650879238781",
-      "title": "Ride On Santa (feat. Jonny Houlihan)",
-      "display_artist": "JoAnna Janét",
-      "duration_in_ms": 255160
-    },
-    {
-      "audio_id": "612275409123181",
-      "title": "Dance of the Golden Snake",
-      "display_artist": "Mike Block (Producer)",
-      "duration_in_ms": 213250
-    },
-    {
-      "audio_id": "2017559502014696",
-      "title": "Flow",
-      "display_artist": "Giulio Cercato",
-      "duration_in_ms": 116520
-    },
-    {
-      "audio_id": "908386840603046",
-      "title": "This Lie",
-      "display_artist": "Dawn Beyer",
-      "duration_in_ms": 318866
-    },
-    {
-      "audio_id": "1065109679372749",
-      "title": "Breakfast For Two",
-      "display_artist": "Lightbox Music",
-      "duration_in_ms": 67150
-    },
-    {
-      "audio_id": "2789439764759982",
-      "title": "Flight 100",
-      "display_artist": "Lightbox Music",
-      "duration_in_ms": 56970
-    },
-    {
-      "audio_id": "1056104227460200",
-      "title": "I Live For That (feat. Wardel) (Instrumental)",
-      "display_artist": "ill Think in ink",
-      "duration_in_ms": 198866
-    },
-    {
-      "audio_id": "872948401700821",
-      "title": "Crushin On U",
-      "display_artist": "PiNKSHGRFNGR",
-      "duration_in_ms": 184290
+      "audio_id": "511906461551484",
+      "title": "Ya No Te Quiero Mas",
+      "display_artist": "Pony Panda",
+      "duration_in_ms": 162050
     }
   ],
   "searches": {
