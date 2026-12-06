@@ -1,0 +1,21 @@
+{
+  "id": "RT-52",
+  "account": "retained",
+  "type": "reel",
+  "format": "looping list",
+  "series": "looping list",
+  "pillar": "lead",
+  "publish_at": "2026-12-14T12:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 943652184067967,
+  "audio_note": "City Of Gardens",
+  "caption": "2 ways to claim your car on an ABN.\n\nLOGBOOK METHOD\n→ Keep a 12-week logbook (represents the full year)\n→ Claim: fuel, rego, loan interest, insurance, depreciation\n→ Work ÷ total km × all car costs\n\nCENTS PER KM\n→ 91¢/km up to 5,000 km\n→ No logbook needed\n→ Not claimable: home-to-work commute\n\nComment ABN for the free Starter Kit.\n\n#abn #soletrader #australianbusiness #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "91c/km car expenses 2026-27 | ato.gov.au/individuals/income-deductions-offsets-and-records/deductions-you-can-claim/vehicles-and-travel/motor-vehicle-and-car-expenses"
+  ],
+  "status": "queued"
+}

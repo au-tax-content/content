@@ -1,5 +1,20 @@
 # Notes: what's working (newest first)
 
+## 6 Dec 2026: weekly run (week of 14–20 Dec)
+
+**Scorecard (7–13 Dec):** Followers still 4 / 3 — no change. Dec 7–13 posts were queued last run; they will be publishing during this week. No new watch-time or ss/1k data yet — insights will collect next 4h cycle.
+
+**Topic check (last 28 days, Nov 8–Dec 13):** Excluded set-aside table, ATO data/credit card, tax comparison, new ABN (×3), tier lists, structure/company, BAS Feb, super/new year, can't-claims, Christmas moves, HELP, work claims, CGT news, co-contribution, salary sacrifice, new-year habits from repeat.
+
+**Built this run:** RT-52–RT-61 and RP-52–RP-61 (Mon 14 Dec–Sun 20 Dec). 20 Reels total.
+- 6 looping lists (12:30pm Mon/Wed/Fri): car/ABN, January checklist, super before June (RT); car/employee, landlord deductions, FHSS (RP)
+- 14 motion Reels (7:30pm): sole trader tax reduction, MLS surcharge, PSI rules, self-education, small business pool, franking credits (RP), franking credits (RT), income protection, what an accountant does, WFH actual cost, partnership basics, shares at tax time, bad debt, Medicare levy
+- All figures verified 6 Dec 2026 (new: 91c/km, FHSS $15K/$50K, WFH actual cost method, income protection, CGT 50%/2027 reform, PSI, self-education, partnership flow-through, bad debt, rental deductions); reused from 5 Dec: super cap $32,500, BAS due 28 Feb, company tax 25%, MLS thresholds $105K/$210K, Medicare levy 2%, instant write-off $20K, pool 15%/30%, franking refundable
+
+**Experiments this week:** No change — not enough data yet from Dec 7–13 posts to judge experiments. Hold on voiceover (credits used earlier; re-assess next run).
+
+**Next run (13 Dec):** Score Dec 7–13 Reels on reach/holds/ss/1k. Plan 21–27 Dec. Topics available: year-end checklist wrap-up, depreciation myths, trust basics intro, super co-contribution, ATO pre-fill, side hustle vs business, negative gearing basics, offset accounts (RP), PAYG instalments (RT), invoice late-payment interest (RT).
+
 ## 5 Dec 2026 (afternoon): growth reset (Daniel gave full control)
 
 - Diagnosis and the new plan are in CLAUDE.md "Growth reset". Short version: posts look like ads, too many repeats, no funnel, Instagram only, no watch-time data.

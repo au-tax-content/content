@@ -1,0 +1,22 @@
+{
+  "id": "RP-61",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "motion reel",
+  "series": "pay less legally",
+  "pillar": "lead",
+  "publish_at": "2026-12-20T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 954927908841432,
+  "audio_note": "Sleep Easy",
+  "caption": "Medicare levy: the 2% that sits on top of income tax.\n\n1/ 2% of taxable income for most people\nIf your taxable income is above the low-income threshold, you pay 2% on top of your regular income tax. It's collected with your tax — no separate payment. 2026–27.\n\n2/ Some pay extra — the Medicare Levy Surcharge\nSingles earning over $105,000 without private hospital cover pay an extra 1%–1.5% on top of the 2%.\n$105K–$140K: +1% | $140K–$180K: +1.25% | Over $180K: +1.5%\nFix: private hospital cover. 2026–27.\n\n3/ Some pay less or nothing\n→ Under the low-income threshold: reduced or nil\n→ Seniors and pensioners: higher phase-in threshold\n→ Certain exemptions: some veterans, some foreign residents\n\n2% Medicare, plus up to 1.5% more if you skip hospital cover.\n\nComment CLAIM for the free Claim Sheet.\n\n#taxaustralia #australiantax #taxreturn #atoaustralia #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "Medicare levy 2% | ato.gov.au/individuals/medicare-levy",
+    "MLS thresholds 2026-27 | ato.gov.au/individuals/medicare-levy/medicare-levy-surcharge"
+  ],
+  "status": "queued"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RP-56",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "motion reel",
+  "series": "pay less legally",
+  "pillar": "lead",
+  "publish_at": "2026-12-16T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 25895215883408738,
+  "audio_note": "Nowhere Fast",
+  "caption": "Dividends that can literally pay your tax bill.\n\n1/ What franking means\nWhen an Australian company pays a dividend from after-tax profit, it attaches a franking credit — the tax it already paid. The company pays 25% or 30% before dividends leave. 2026–27.\n\n2/ How it works for you\n$750 dividend from a 25%-taxed company → $1,000 gross income → $250 franking credit.\nAt 32.5% bracket: $325 tax minus $250 credit = $75 to pay.\n\n3/ In a low bracket: refundable\nIf the franking credit exceeds your tax liability, the ATO sends back the difference. Fully franked dividends are refundable. 2026–27.\n\nFranking credits are company tax already paid, flowing back to you.\n\nComment CLAIM for the free Claim Sheet.\n\n#taxaustralia #australiantax #taxreturn #atoaustralia #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "Franking credits refundable | ato.gov.au/individuals/investments-and-assets/dividends-and-franking-credits/franking-credits",
+    "Company tax rate 25% base rate 2026-27 | ato.gov.au"
+  ],
+  "status": "queued"
+}

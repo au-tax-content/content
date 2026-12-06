@@ -1,0 +1,22 @@
+{
+  "id": "RP-59",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "motion reel",
+  "series": "pay less legally",
+  "pillar": "lead",
+  "publish_at": "2026-12-18T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 544745587104090,
+  "audio_note": "Clack",
+  "caption": "The other way to claim working from home — and when it wins.\n\n1/ Two methods, most people use the wrong one\nFixed rate (70¢/hr, 2026–27) is simple but can undercount. The actual cost method covers every real expense and wins when your home costs are high or you have a dedicated work room.\n\n2/ What actual cost covers\n✓ Electricity and gas (work portion)\n✓ Internet (work proportion)\n✓ Decline in value of furniture and equipment\n✓ Repairs and stationery\nYou need records for every item.\n\n3/ When it wins\nIf you use a room exclusively and regularly for work, you can also claim occupancy costs (a portion of rent or mortgage interest). The fixed rate cannot do this. 2026–27.\n\n70¢/hr is easier. Actual cost is bigger when you have the records.\n\nComment CLAIM for the free Claim Sheet.\n\n#taxaustralia #australiantax #taxreturn #atoaustralia #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "WFH actual cost method | ato.gov.au/individuals/income-deductions-offsets-and-records/deductions-you-can-claim/working-from-home-expenses",
+    "WFH fixed rate 70c/hr 2026-27 | ato.gov.au"
+  ],
+  "status": "queued"
+}

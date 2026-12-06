@@ -1,0 +1,21 @@
+{
+  "id": "RP-58",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "looping list",
+  "series": "looping list",
+  "pillar": "lead",
+  "publish_at": "2026-12-18T12:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 1360982774680648,
+  "audio_note": "Love Roulette",
+  "caption": "FHSS: use super to save for your first home.\n\n→ Save up to $15,000/year into super for your deposit\n→ $50,000 total maximum across all years\n→ Taxed at 15% inside super vs your marginal rate — real saving\n→ Apply to the ATO before you sign a contract\n→ Eligibility: never owned a home in Australia\n→ Must intend to live in the property for at least 6 months\n\nComment CLAIM for the free Claim Sheet.\n\n#taxaustralia #australiantax #taxreturn #atoaustralia #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "FHSS $15K/year $50K total | ato.gov.au/individuals/super/withdrawing-and-using-your-super/first-home-super-saver-scheme"
+  ],
+  "status": "queued"
+}

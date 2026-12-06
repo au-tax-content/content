@@ -1,0 +1,21 @@
+{
+  "id": "RT-54",
+  "account": "retained",
+  "type": "reel",
+  "format": "motion reel",
+  "series": "keep more",
+  "pillar": "lead",
+  "publish_at": "2026-12-15T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 1193669708500085,
+  "audio_note": "The Sweetest",
+  "caption": "Personal services income — when the ATO treats your business like a job.\n\n1/ What is PSI?\nIf 50%+ of your business income comes from your personal labour, skills or expertise (not goods, equipment or a team), the ATO may classify it as personal services income. 2026–27.\n\n2/ The 80% rule\nIf 80%+ of your income comes from one client, you're almost certainly caught. You then can't split income to associates, and many business deductions are limited to the same ones an employee gets.\n\n3/ The tests to get out\nPass any one of: results test, unrelated clients test, employment test, or business premises test. The results test is usually the most accessible: paid for a result, supply your own tools, bear the risk of defects.\n\nIf PSI rules apply, your business structure won't help. Worth checking with an adviser if you're contracting. 2026–27.\n\nComment ABN for the free Starter Kit.\n\n#abn #soletrader #australianbusiness #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "PSI rules | ato.gov.au/individuals/working/working-as-a-contractor/personal-services-income"
+  ],
+  "status": "queued"
+}

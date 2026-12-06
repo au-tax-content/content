@@ -1,0 +1,21 @@
+{
+  "id": "RP-57",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "motion reel",
+  "series": "pay less legally",
+  "pillar": "lead",
+  "publish_at": "2026-12-17T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 216435404207653,
+  "audio_note": "Dark Crystals",
+  "caption": "Income protection insurance — deductible or not?\n\n1/ Outside super: yes, deductible\nPremiums for income protection held personally — outside super — are deductible if the policy replaces income, not capital. You must be paying the premiums yourself. 2026–27.\n\n2/ Inside super: not personally deductible\nSuper funds can hold income protection for you. Premiums come from your super balance — not personally deductible. The benefit you receive may still be taxed as income. 2026–27.\n\n3/ What to check\n✓ Policy is income replacement (not lump sum TPD)\n✓ Held in your personal name, not via super\n✓ Benefit is taxable income when received\n\nOne of the few personal insurance premiums you can actually deduct.\n\nComment CLAIM for the free Claim Sheet.\n\n#taxaustralia #australiantax #taxreturn #atoaustralia #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "Income protection deductibility outside super | ato.gov.au/individuals/income-deductions-offsets-and-records/deductions-you-can-claim/income-protection-insurance"
+  ],
+  "status": "queued"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RT-55",
+  "account": "retained",
+  "type": "reel",
+  "format": "looping list",
+  "series": "looping list",
+  "pillar": "lead",
+  "publish_at": "2026-12-16T12:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 1361915537947793,
+  "audio_note": "Smooth Like Silk",
+  "caption": "What to do in January as a business owner.\n\n→ Super check: $32,500 concessional cap 2026–27\n→ P&L review: compare Dec quarter to prior year\n→ BAS: Q2 (Oct–Dec) due 28 Feb — reconcile now\n→ Receipts: scan and tag before you forget\n→ Payday super: within 7 business days of payday from 1 Jul 2026\n\nA quiet month to get ahead before EOFY pressure starts.\n\nComment ABN for the free Starter Kit.\n\n#abn #soletrader #australianbusiness #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "$32,500 concessional super cap 2026-27 | ato.gov.au",
+    "BAS Q2 due 28 Feb | ato.gov.au/businesses-and-organisations/prepare-lodge-and-pay/business-activity-statements-bas/due-dates-for-lodging-and-paying-your-bas",
+    "Payday super 7 business days from 1 Jul 2026 | ato.gov.au/individuals/super/growing-and-keeping-track-of-your-super/payday-super"
+  ],
+  "status": "queued"
+}

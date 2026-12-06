@@ -1,0 +1,22 @@
+{
+  "id": "RT-57",
+  "account": "retained",
+  "type": "reel",
+  "format": "motion reel",
+  "series": "keep more",
+  "pillar": "lead",
+  "publish_at": "2026-12-17T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 1586718512974456,
+  "audio_note": "Space Dance",
+  "caption": "How franking credits flow from your company back to you.\n\n1/ Company pays 25% tax first\nA base rate entity (turnover under $50M, passive income at most 80%) pays 25% company tax and can attach franking credits to dividends it pays shareholders. 2026–27.\n\n2/ You include the grossed-up amount\n$750 dividend → $1,000 gross income → $250 franking credit → offset your personal tax.\nAt 37% bracket: $370 minus $250 = $120 net. At 45%: $450 minus $250 = $200.\n\n3/ If credits exceed your tax: refundable\nIf your personal tax on the grossed-up dividend is less than the credit, you get the difference back from the ATO. Franking credits are refundable. 2026–27.\n\nFranking makes company tax flow through to you as a credit.\n\nComment ABN for the free Starter Kit.\n\n#abn #soletrader #australianbusiness #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "Franking credits | ato.gov.au/individuals/investments-and-assets/dividends-and-franking-credits/franking-credits",
+    "Company tax rate 25% base rate 2026-27 | ato.gov.au"
+  ],
+  "status": "queued"
+}

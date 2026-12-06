@@ -1,0 +1,21 @@
+{
+  "id": "RP-52",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "looping list",
+  "series": "looping list",
+  "pillar": "lead",
+  "publish_at": "2026-12-14T12:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 937887510965305,
+  "audio_note": "Hand Made",
+  "caption": "2 ways to claim your car as an employee.\n\nCENTS PER KM\n→ 91¢/km up to 5,000 km\n→ No logbook needed\n→ Covers: client visits, different workplaces, collecting supplies\n\nLOGBOOK METHOD\n→ 12-week logbook → actual % of all car costs\n→ Fuel, rego, insurance, loan interest, depreciation\n\n✕ Home-to-work commute: not claimable either way.\n\nComment CLAIM for the free Claim Sheet.\n\n#taxaustralia #australiantax #taxreturn #atoaustralia #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "91c/km car expenses 2026-27 | ato.gov.au/individuals/income-deductions-offsets-and-records/deductions-you-can-claim/vehicles-and-travel/motor-vehicle-and-car-expenses"
+  ],
+  "status": "queued"
+}

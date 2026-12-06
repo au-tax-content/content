@@ -1,0 +1,21 @@
+{
+  "id": "RT-61",
+  "account": "retained",
+  "type": "reel",
+  "format": "motion reel",
+  "series": "keep more",
+  "pillar": "lead",
+  "publish_at": "2026-12-20T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 473593418286514,
+  "audio_note": "Wolf Party",
+  "caption": "Someone owes you money and won't pay. Can you deduct it?\n\n1/ Only if you're on accrual accounting\nCash-basis businesses only recognise income when received — so there's no income to reverse. Accrual-basis businesses recognised the invoice as income when issued, so writing it off creates a deduction. 2026–27.\n\n2/ The debt must be genuinely bad\nIt must be truly irrecoverable — not just slow. The ATO expects you to have taken reasonable steps to recover it. Document: the invoice, your chase attempts, and why you believe it's uncollectable. 2026–27.\n\n3/ How to claim it\n→ Write it off in your accounting software\n→ Claim in the year you write it off\n→ Keep all records (invoices, emails, chasing)\nYou must write it off before 30 June in the income year you're claiming.\n\nAccrual + genuinely bad + written off = deductible.\n\nComment ABN for the free Starter Kit.\n\n#abn #soletrader #australianbusiness #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "Bad debt deduction | ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/deductions/bad-debts"
+  ],
+  "status": "queued"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "RT-58",
+  "account": "retained",
+  "type": "reel",
+  "format": "looping list",
+  "series": "looping list",
+  "pillar": "lead",
+  "publish_at": "2026-12-18T12:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 2025048481346957,
+  "audio_note": "If You Wanna Know",
+  "caption": "Super moves to make before 30 June.\n\n→ Concessional cap: $32,500 (2026–27) — includes employer contributions\n→ Carry-forward: use unused cap from last 5 years if super balance under $500K\n→ Employer must pay to fund by 30 June to be deductible this year\n→ Check carry-forward in myGov (super tab)\n→ Review salary sacrifice — changes need time to process\n\nDon't leave it until June. Super moves need 2–4 weeks to process.\n\nComment ABN for the free Starter Kit.\n\n#abn #soletrader #australianbusiness #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "$32,500 concessional super cap 2026-27 | ato.gov.au/individuals/super/growing-and-keeping-track-of-your-super/caps-on-super-contributions/concessional-contributions-cap",
+    "Carry-forward super | ato.gov.au/individuals/super/growing-and-keeping-track-of-your-super/caps-on-super-contributions/carry-forward-concessional-contributions"
+  ],
+  "status": "queued"
+}

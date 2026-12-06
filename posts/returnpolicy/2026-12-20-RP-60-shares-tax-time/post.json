@@ -1,0 +1,23 @@
+{
+  "id": "RP-60",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "motion reel",
+  "series": "pay less legally",
+  "pillar": "lead",
+  "publish_at": "2026-12-19T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 881039403273388,
+  "audio_note": "Show Me Cape Town",
+  "caption": "What happens to shares at tax time.\n\n1/ Dividends = income (include the franking)\nDividends are assessable income. If the company already paid tax (franking), include the grossed-up amount and claim the credit against your own tax. The credit can be refunded. 2026–27.\n\n2/ Selling = CGT\nCapital gain = proceeds minus cost base. Hold shares for 12+ months as an individual or trust: 50% discount applies, so only half the gain is taxed at your marginal rate. Under 12 months: full gain. 2026–27.\n\n3/ Law change coming: 1 July 2027\nFrom 1 July 2027, individuals can choose to index the cost base by CPI instead of the 50% discount — whichever gives the lower gain. For long-held assets in a high-inflation period, indexation may win.\n\nHold over 12 months. Include the franking. Know the 2027 change.\n\nComment CLAIM for the free Claim Sheet.\n\n#taxaustralia #australiantax #taxreturn #atoaustralia #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "CGT 50% discount 12 months | ato.gov.au/individuals/investments-and-assets/capital-gains-tax",
+    "Franking credits | ato.gov.au",
+    "CGT reform cost-base indexation from 1 July 2027 | treasury.gov.au"
+  ],
+  "status": "queued"
+}

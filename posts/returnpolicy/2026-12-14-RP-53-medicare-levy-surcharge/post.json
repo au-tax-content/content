@@ -1,0 +1,21 @@
+{
+  "id": "RP-53",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "motion reel",
+  "series": "pay less legally",
+  "pillar": "lead",
+  "publish_at": "2026-12-14T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 183646644341732,
+  "audio_note": "Turbulence",
+  "caption": "The extra 1% on your tax bill most people don't see coming.\n\n1/ The Medicare Levy Surcharge threshold\nSingles earning over $105,000 without private hospital cover pay the MLS on top of the standard 2% Medicare levy. Families: $210,000 combined. 2026–27.\n\n2/ Three rates\n$105K–$140K: +1% | $140K–$180K: +1.25% | Over $180K: +1.5%\nThat's on top of your regular income tax and 2% Medicare levy.\n\n3/ The fix\nAppropriate private hospital cover removes the MLS entirely. The annual premium may be less than the surcharge. Check your options before 30 June.\n\nAt $110,000, the MLS costs you at least an extra $1,100.\n\nComment CLAIM for the free Claim Sheet.\n\n#taxaustralia #australiantax #taxreturn #atoaustralia #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "MLS thresholds 2026-27 $105K singles $210K families | ato.gov.au/individuals/medicare-levy/medicare-levy-surcharge"
+  ],
+  "status": "queued"
+}

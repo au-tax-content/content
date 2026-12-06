@@ -1,0 +1,21 @@
+{
+  "id": "RT-59",
+  "account": "retained",
+  "type": "reel",
+  "format": "motion reel",
+  "series": "keep more",
+  "pillar": "lead",
+  "publish_at": "2026-12-18T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 2022652068369715,
+  "audio_note": "With Me",
+  "caption": "What your accountant actually does at tax time.\n\n1/ Reconciles your numbers\nThey match what you invoiced, spent and received against your bank statements and BAS lodgements. Gaps become questions. Errors become adjustments. This takes most of the time.\n\n2/ Finds deductions you missed\nHome office, super, prepaid expenses, depreciation on assets you forgot — an accountant reviews your activity against what the law allows. They ask questions you didn't think to ask.\n\n3/ Manages timing across years\n→ Defer income into next year if near a bracket\n→ Bring forward deductions before 30 June\n→ Match asset write-offs to your best year\n\nAn accountant doesn't just lodge — they minimise.\n\nComment ABN for the free Starter Kit.\n\n#abn #soletrader #australianbusiness #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "Tax planning general | ato.gov.au"
+  ],
+  "status": "queued"
+}

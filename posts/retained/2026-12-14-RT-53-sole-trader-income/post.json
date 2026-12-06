@@ -1,0 +1,22 @@
+{
+  "id": "RT-53",
+  "account": "retained",
+  "type": "reel",
+  "format": "motion reel",
+  "series": "keep more",
+  "pillar": "lead",
+  "publish_at": "2026-12-14T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 1079804733181849,
+  "audio_note": "Above Them All",
+  "caption": "What actually reduces your tax as a sole trader.\n\n1/ You can't pay yourself a wage\nYour drawings are not deductible. Sole traders pay tax on the whole business profit, then take what's left. You need to plan tax before you take drawings, not after.\n\n2/ Max your super first\nPersonal contributions are deductible at your marginal rate — up to $32,500 concessional cap (2026–27). Tax saving at 32.5% bracket: ~$10,562 on a full contribution.\n\n3/ Prepay expenses before 30 June\nPay next year's insurance, subscriptions or rent before 30 June and claim it this year — if the service ends within 12 months. Turnover under $10M. 2026–27.\n\nSole trader tax planning starts months before June, not on 30 June.\n\nComment ABN for the free Starter Kit.\n\n#abn #soletrader #australianbusiness #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "$32,500 concessional super cap 2026-27 | ato.gov.au/individuals/super/growing-and-keeping-track-of-your-super/caps-on-super-contributions/concessional-contributions-cap",
+    "12-month prepayment rule | ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/deductions/timing-of-deductions/prepaid-expenses"
+  ],
+  "status": "queued"
+}

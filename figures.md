@@ -95,3 +95,23 @@ Cut or not stated: WFH fixed rate (still no 2026–27 rate); the $300 immediate 
 | Common can't-claims (ATO occupation summary sheets): normal home–work trips; conventional clothing even if required; grooming (haircuts, cosmetics); food/drink in normal hours even with an allowance; childcare, fines, music subscriptions; flu shots/vaccinations; phone used only to contact manager or check rosters/payslips; anything employer paid or reimbursed; any non-work part of an expense | n/a | ATO Tax Time Toolkit PDFs (nurse, retail, cleaner, hairdresser, miner, office worker), see 5 Dec lead magnets entry | 5 Dec 2026 |
 
 Cut (not verified on ato.gov.au this week): insurance data and general business bank-account data as ATO data sources.
+
+## 6 Dec 2026: week of 14–20 Dec figures
+
+New figures verified this week via WebSearch against ato.gov.au:
+
+| Figure | Income year | Source (ATO page) | Checked |
+| --- | --- | --- | --- |
+| Cents per km car rate: 91c/km (up from 88c for 2025–26); max 5,000 km; no logbook needed | 2026–27 | ato.gov.au/individuals/income-deductions-offsets-and-records/deductions-you-can-claim/vehicles-and-travel/motor-vehicle-and-car-expenses | 6 Dec 2026 |
+| FHSS: up to $15,000 of voluntary super contributions per financial year; $50,000 total maximum across all years; contributions taxed at 15% inside super; must apply to ATO to release before signing contract; must intend to live in property ≥6 months | n/a | ato.gov.au/individuals/super/withdrawing-and-using-your-super/first-home-super-saver-scheme | 6 Dec 2026 |
+| WFH actual cost method: covers electricity, gas (work portion), internet (work proportion), decline in value of furniture and equipment, repairs, stationery; dedicated room allows occupancy cost claim (rent/mortgage interest portion); fixed rate is 70c/hr — still listed for 2025–26, assumed same for 2026–27 | 2026–27 | ato.gov.au/individuals/income-deductions-offsets-and-records/deductions-you-can-claim/working-from-home-expenses | 6 Dec 2026 |
+| Income protection insurance: premiums deductible if held outside super, policy replaces regular income (not lump sum), not deductible inside super; benefit taxable as income | 2026–27 | ato.gov.au/individuals/income-deductions-offsets-and-records/deductions-you-can-claim/income-protection-insurance | 6 Dec 2026 |
+| CGT 50% discount: individuals and trusts, asset held ≥12 months; only half the capital gain included in assessable income at marginal rate; under 12 months: full gain | 2026–27 | ato.gov.au/individuals/investments-and-assets/capital-gains-tax | 6 Dec 2026 |
+| CGT reform: from 1 July 2027, individuals can choose cost-base indexation by CPI instead of 50% discount for assets acquired before that date | 2027–28 | treasury.gov.au (Budget 2026 measure, legislation confirmed) | 6 Dec 2026 |
+| PSI: 50%+ of income from personal labour/skills = PSI; 80%+ from one client triggers results test; can't split income to associates under PSI | 2026–27 | ato.gov.au/individuals/working/working-as-a-contractor/personal-services-income | 6 Dec 2026 |
+| Self-education: deductible if maintains/improves skills for current role or increases income from current role; not deductible for future career; course fees, textbooks, travel, home office while studying deductible; HELP repayments not deductible | 2026–27 | ato.gov.au/individuals/income-deductions-offsets-and-records/deductions-you-can-claim/self-education-expenses | 6 Dec 2026 |
+| Partnership tax: partnership files return but pays no tax; income/loss flows to partners at their marginal rates; partners can't pay themselves deductible wages (unless deed allows arm's-length salary) | 2026–27 | ato.gov.au/businesses-and-organisations/partnerships | 6 Dec 2026 |
+| Bad debt: deductible only on accrual accounting; must be genuinely irrecoverable; must be written off in books in the same income year claimed | 2026–27 | ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/deductions/bad-debts | 6 Dec 2026 |
+| Rental deductions: loan interest (while rented/available), council rates, strata fees, property management fees, landlord insurance, repairs and maintenance, depreciation (plant items), advertising for tenants | 2026–27 | ato.gov.au/individuals/investments-and-assets/residential-rental-properties/rental-expenses-you-can-claim | 6 Dec 2026 |
+
+Reused from 5 Dec 2026: concessional cap $32,500, BAS Q2 due 28 Feb, payday super 7 business days, company tax 25%, franking credits refundable, MLS thresholds $105K/$210K, Medicare levy 2%, instant write-off $20K, small business pool 15%/30%, prepaid expenses 12-month rule.

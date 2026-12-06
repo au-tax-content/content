@@ -1,0 +1,21 @@
+{
+  "id": "RP-55",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "looping list",
+  "series": "looping list",
+  "pillar": "lead",
+  "publish_at": "2026-12-16T12:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 1175643387436804,
+  "audio_note": "Our Story",
+  "caption": "What landlords can deduct on a rental property.\n\n→ Loan interest: deductible while property is rented or available to rent\n→ Council rates and strata fees\n→ Property management fees\n→ Landlord insurance\n→ Repairs and maintenance (not capital improvements)\n→ Depreciation: plant items via quantity surveyor\n→ Advertising for tenants\n\nSave this for tax time.\n\nComment CLAIM for the free Claim Sheet.\n\n#taxaustralia #australiantax #taxreturn #atoaustralia #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "Rental deductions | ato.gov.au/individuals/investments-and-assets/residential-rental-properties/rental-expenses-you-can-claim"
+  ],
+  "status": "queued"
+}

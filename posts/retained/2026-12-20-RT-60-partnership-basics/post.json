@@ -1,0 +1,21 @@
+{
+  "id": "RT-60",
+  "account": "retained",
+  "type": "reel",
+  "format": "motion reel",
+  "series": "keep more",
+  "pillar": "lead",
+  "publish_at": "2026-12-19T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 960890649162903,
+  "audio_note": "The Healing",
+  "caption": "Going into business with someone else? Here's how the tax works.\n\n1/ The partnership doesn't pay tax\nA partnership lodges its own return but pays no tax. Profit and loss flow through to each partner in proportion to their share, and each partner pays tax at their own marginal rate. 2026–27.\n\n2/ Partners can't pay themselves a wage\nYour share of partnership profit is not reduced by paying yourself drawings. Partner salaries are deductible only if specifically allowed in your deed and arm's length. 2026–27.\n\n3/ What you need\n→ Partnership deed (who gets what, decisions, exit)\n→ Joint ABN and business bank account\n→ Separate partnership tax return each year\n\nWithout a deed, state law decides disputes — often 50/50 regardless of contribution. Worth paying an adviser to set up properly before you start.\n\nPartnerships are simple to start, complex if you skip the paperwork.\n\nComment ABN for the free Starter Kit.\n\n#abn #australianbusiness #taxaustralia #keepmore #structure",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "Partnership tax flow-through | ato.gov.au/businesses-and-organisations/partnerships"
+  ],
+  "status": "queued"
+}
