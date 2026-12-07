@@ -10,12 +10,17 @@
   "figures_checked": [
     "common non-claimable items from ATO occupation summary guides (nurse, retail, cleaner, hairdresser, miner, office worker), checked 5 Dec 2026"
   ],
-  "status": "queued",
+  "status": "published",
   "trial": true,
   "graduation": "SS_PERFORMANCE",
   "audio_id": "2304550026744012",
   "audio_note": "Pulse Del Sol - Neon Avenue",
   "format": "looping list",
   "video": "reel.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18457877518134704",
+  "published_at": "2026-12-07T08:56:19.371322+00:00",
+  "permalink": "https://www.instagram.com/reel/DgpDe8Tijsv/"
 }
