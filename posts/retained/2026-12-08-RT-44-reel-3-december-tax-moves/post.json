@@ -16,12 +16,17 @@
     "Owner A arithmetic: $4,020 + 30%x$55,000 = $20,520 + $2,000 Medicare - $1,000 SBIO = $21,520 (checked 29 Nov 2026)",
     "Owner B arithmetic: taxable $67,500 -> $4,020 + 30%x$22,500 = $10,770 + $1,350 Medicare - $1,000 SBIO + $4,875 fund tax = $15,995 (checked 29 Nov 2026)"
   ],
-  "status": "queued",
+  "status": "published",
   "trial": true,
   "graduation": "SS_PERFORMANCE",
   "audio_id": "473593418286514",
   "audio_note": "Wolf Party",
   "format": "motion reel",
   "video": "reel.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18120864634821227",
+  "published_at": "2026-12-08T19:55:20.744258+00:00",
+  "permalink": "https://www.instagram.com/reel/DgszcoUjeiA/"
 }
