@@ -10,12 +10,17 @@
   "figures_checked": [
     "union fees, income protection, sun protection claimable 2026-27 (ato.gov.au 15 Nov 2026)"
   ],
-  "status": "queued",
+  "status": "published",
   "trial": true,
   "graduation": "SS_PERFORMANCE",
   "audio_id": "231239336414259",
   "audio_note": "Right Here Right Now - Jumbo",
   "format": "looping list",
   "video": "reel.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18172640749470193",
+  "published_at": "2026-12-09T04:29:03.167402+00:00",
+  "permalink": "https://www.instagram.com/reel/DgtuUpIjSe1/"
 }
