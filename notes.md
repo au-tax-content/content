@@ -13,7 +13,7 @@
 
 **Experiments this week:** No change — not enough data yet from Dec 7–13 posts to judge experiments. Hold on voiceover (credits used earlier; re-assess next run).
 
-**Next run (13 Dec):** Score Dec 7–13 Reels on reach/holds/ss/1k. Plan 21–27 Dec. Topics available: year-end checklist wrap-up, depreciation myths, trust basics intro, super co-contribution, ATO pre-fill, side hustle vs business, negative gearing basics, offset accounts (RP), PAYG instalments (RT), invoice late-payment interest (RT).
+**Next run (13 Dec):** Score Dec 7–13 Reels on reach/holds/ss/1k. Plan 21–27 Dec. **Usage note (Daniel, 10 Dec): keep this run light until Thu 17 Dec — build minimum only: Mon/Wed/Fri 7:30 pm (3 Reels per account, 6 total). Fill remaining slots from Sun 20 Dec run onwards.** Topics available: year-end checklist wrap-up, depreciation myths, trust basics intro, super co-contribution, ATO pre-fill, side hustle vs business, negative gearing basics, offset accounts (RP), PAYG instalments (RT), invoice late-payment interest (RT).
 
 ## 5 Dec 2026 (afternoon): growth reset (Daniel gave full control)
 
