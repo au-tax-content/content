@@ -10,12 +10,17 @@
   "figures_checked": [
     "super co-contribution max $500, lower threshold $49,293, higher $64,293 2026-27 (ato.gov.au 15 Nov 2026)"
   ],
-  "status": "queued",
+  "status": "published",
   "trial": true,
   "graduation": "SS_PERFORMANCE",
   "audio_id": "2662790980841451",
   "audio_note": "Make Me - Giulio Cercato",
   "format": "motion reel",
   "video": "reel.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18105054986544870",
+  "published_at": "2026-12-11T15:58:31.668244+00:00",
+  "permalink": "https://www.instagram.com/reel/Dg0HGgvTEeE/"
 }
