@@ -10,12 +10,17 @@
   "figures_checked": [
     "ATO data matching for individuals: STP wages, interest, share registries, crypto exchanges, sharing economy (SERR), land titles, government payments, rental bonds (ato.gov.au data-matching pages, checked 5 Dec 2026)"
   ],
-  "status": "queued",
+  "status": "published",
   "trial": true,
   "graduation": "SS_PERFORMANCE",
   "audio_id": "1717052108678607",
   "audio_note": "Thorough",
   "format": "looping list",
   "video": "reel.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18120873344029059",
+  "published_at": "2026-12-11T00:55:26.894480+00:00",
+  "permalink": "https://www.instagram.com/reel/DgyfcqtChy1/"
 }
