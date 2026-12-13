@@ -1,6 +1,6 @@
 # Instagram stats
 
-Updated Sat 12 Dec 2026, 4:58 PM (Sydney). Refreshes about every 4 hours.
+Updated Sun 13 Dec 2026, 11:15 AM (Sydney). Refreshes about every 4 hours.
 
 ## Retained (@retained.au)
 
@@ -8,13 +8,13 @@ Updated Sat 12 Dec 2026, 4:58 PM (Sydney). Refreshes about every 4 hours.
 
 | Day | Reach | Profile visits |
 | --- | ---: | ---: |
-| 2026-12-05 | 5 | 0 |
 | 2026-12-06 | 3 | 0 |
 | 2026-12-07 | 105 | 0 |
 | 2026-12-08 | 37 | 0 |
 | 2026-12-09 | 40 | 1 |
 | 2026-12-10 | 1 | 0 |
 | 2026-12-11 | 92 | 0 |
+| 2026-12-12 | 2 | 0 |
 
 **Top posts by reach**
 
@@ -24,7 +24,7 @@ Updated Sat 12 Dec 2026, 4:58 PM (Sydney). Refreshes about every 4 hours.
 | [RT-04](https://www.instagram.com/reel/DfOqmDajkQk/) | Reels | 105 | 0 | 0 | 0 |
 | [RT-30](https://www.instagram.com/reel/DgR2Y2xgCEc/) | Reels | 103 | 0 | 1 | 0 |
 | [RT-14R](https://www.instagram.com/reel/Dfoqe3NILfO/) | Reels | 102 | 0 | 0 | 0 |
-| [RT-42](https://www.instagram.com/reel/DgpDPRUAXnC/) | Reels | 101 | 0 | 1 | 0 |
+| [RT-48](https://www.instagram.com/reel/Dg0GxDOhs_D/) | Reels | 102 | 0 | 0 | 0 |
 
 ## Return Policy (@returnpolicy.au)
 
@@ -32,13 +32,13 @@ Updated Sat 12 Dec 2026, 4:58 PM (Sydney). Refreshes about every 4 hours.
 
 | Day | Reach | Profile visits |
 | --- | ---: | ---: |
-| 2026-12-05 | 5 | 0 |
 | 2026-12-06 | 7 | 0 |
 | 2026-12-07 | 112 | 0 |
 | 2026-12-08 | 8 | 0 |
 | 2026-12-09 | 16 | 0 |
 | 2026-12-10 | 7 | 0 |
 | 2026-12-11 | 218 | 0 |
+| 2026-12-12 | 5 | 0 |
 
 **Top posts by reach**
 
