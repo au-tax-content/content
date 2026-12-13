@@ -1,0 +1,22 @@
+{
+  "id": "RT-62",
+  "account": "retained",
+  "type": "reel",
+  "format": "looping list",
+  "series": "looping list",
+  "pillar": "lead",
+  "publish_at": "2026-12-21T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 4210222392600340,
+  "audio_note": "Sidewinder (Instrumental)",
+  "caption": "Working from home on an ABN: what you can claim.\n\nRUNNING EXPENSES\n→ Extra costs you incur because you work from home: electricity, phone, decline in value of equipment, cleaning\n→ Claim the business portion only. Private living costs are out\n→ Works even if it's just a desk in the lounge room\n\nOCCUPANCY (rent or mortgage interest, council rates, house insurance)\n→ Only if the area has the character of a place of business: identifiable, not easily used as a living area, used exclusively or almost exclusively for business, regular client visits\n\nTHE CATCH\n→ Claiming occupancy costs can mean part of your home loses the CGT main residence exemption when you sell\n→ Keep records for at least 5 years\n\nSet it up properly with a registered adviser.\n\nComment ABN for the free Starter Kit.\n\n#abn #soletrader #homebasedbusiness #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "Home-based business: running vs occupancy expenses, place-of-business indicators, 5-year records | ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/income-and-deductions-for-business/deductions/deductions-for-home-based-business-expenses (updated 18 Jun 2026), checked 13 Dec 2026",
+    "CGT main residence exemption partly lost when area used exclusively as place of business and occupancy expenses claimable | same section /home-based-business-and-cgt-implications (updated 3 Nov 2026), checked 13 Dec 2026"
+  ],
+  "status": "queued"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "RT-63",
+  "account": "retained",
+  "type": "reel",
+  "format": "looping list",
+  "series": "looping list",
+  "pillar": "lead",
+  "publish_at": "2026-12-23T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 933983245372665,
+  "audio_note": "Physical (Instrumental)",
+  "caption": "Do you need to lodge a TPAR?\n\nA taxable payments annual report is for businesses that pay contractors for certain services.\n\n→ The five services: building and construction, cleaning, courier and road freight, IT, and security, investigation or surveillance\n→ Services only part of what you do? The ATO's test: if 10% or more of your business income is from the service and you paid contractors for it, you lodge\n→ Report each contractor's name, ABN, address and the year's totals: gross paid, GST and tax withheld (whole dollars)\n→ Due 28 August each year\n→ During the year, keep each contractor's name, address, ABN and amount paid including GST\n\nBuilding and construction: check the ATO page for your situation.\n\nComment ABN for the free Starter Kit.\n\n#abn #tpar #smallbusiness #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "TPAR: five TPRS services; 10% of business income test for mixed businesses; due 28 August; payee details and records | ato.gov.au/businesses-and-organisations/preparing-lodging-and-paying/reports-and-returns/taxable-payments-annual-report/work-out-if-you-need-to-lodge-a-tpar (updated 20 Oct 2026) and /lodge-your-tpar (updated 29 Aug 2025) and /lodge-your-tpar/tpar-contractor-details-to-report (updated 20 Oct 2026), checked 13 Dec 2026"
+  ],
+  "status": "queued"
+}

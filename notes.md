@@ -1,5 +1,13 @@
 # Notes: what's working (newest first)
 
+## 13 Dec 2026: weekly run (week of 21–27 Dec, minimum build)
+
+**Scorecard (7–13 Dec):** Followers Retained 4 (0 change), Return Policy 2 (down 1). Reach splits sharply: the list loops that Instagram pushed got 101–120 (RT-42, RT-48, RP-42, RP-47, RP-48), but most Reels got 2–23. Saves 1 in total (RT-42); 0 follows; profile visits ~0. Hold (avg watch ÷ 12 s): best RP-48 5.8 s and RP-47 5.6 s (~47%), RP-42 4.3 s; motion Reels with reach 2 held 0.4–4 s. Keyword-CTA test (RT-42/45, RP-42 vs save CTAs): no comments, no difference yet. Reach on the 100 tier appears to be luck of the initial test audience, not format alone.
+
+**Built:** RT/RP-62–64 (Mon 21, Wed 23, Fri 25 Dec, 7:30 pm), all looping lists. Topics: negative gearing 2027 change (news, RP), donations (RP), bonus withholding (RP), home-based business claims (RT), TPAR (RT), trust 30 June (RT). Figures verified 13 Dec (figures.md). Minimum build per Daniel's 10 Dec note; empty slots 21–27 Dec (12:30 pm and Tue/Thu/Sat/Sun) are open for the 20 Dec run.
+
+**Next run (20 Dec):** fill the remaining 21–27 Dec slots, then plan 28 Dec–3 Jan. Daniel's "light until Thu 17 Dec" note ends then. Negative gearing is real news: a follow-up when the legislation passes.
+
 ## 6 Dec 2026: weekly run (week of 14–20 Dec)
 
 **Scorecard (7–13 Dec):** Followers still 4 / 3 — no change. Dec 7–13 posts were queued last run; they will be publishing during this week. No new watch-time or ss/1k data yet — insights will collect next 4h cycle.

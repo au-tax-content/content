@@ -1,0 +1,21 @@
+{
+  "id": "RT-64",
+  "account": "retained",
+  "type": "reel",
+  "format": "looping list",
+  "series": "looping list",
+  "pillar": "lead",
+  "publish_at": "2026-12-25T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 2269336780480551,
+  "audio_note": "Diamond",
+  "caption": "Own a trust? One date matters: 30 June.\n\n→ The trustee needs a resolution by 30 June (earlier if the trust deed says so) making one or more beneficiaries presently entitled to the trust income\n→ If no beneficiary is entitled by then, the trustee is assessed on the net income, and the ATO says that may be at the top rate of tax\n→ Capital gains: appointments to make beneficiaries specifically entitled are due within 2 months of year end (31 August)\n→ Check the trust deed first: it sets the rules and can set an earlier date\n→ New: the first stage of the minimum tax on discretionary trusts is now law, but doesn't apply to 2026–27\n\nTrusts are complex. Worth paying a registered adviser to set one up and run it properly. General info only.\n\nSave this for 30 June.\n\n#trusts #smallbusiness #australianbusiness #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "Trustee resolutions: by 30 June (or earlier per deed); trustee assessed if no beneficiary entitled, may be top rate; capital gains appointments within 2 months (31 Aug); trust reform stage one law, not 2026-27 | ato.gov.au/businesses-and-organisations/trusts/trust-income-losses-and-capital-gains/resolutions-checklist (updated 11 Dec 2026), checked 13 Dec 2026"
+  ],
+  "status": "queued"
+}

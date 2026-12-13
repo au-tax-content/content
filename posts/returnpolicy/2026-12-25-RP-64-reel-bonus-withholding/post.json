@@ -1,0 +1,21 @@
+{
+  "id": "RP-64",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "looping list",
+  "series": "looping list",
+  "pillar": "lead",
+  "publish_at": "2026-12-25T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 2167710890463270,
+  "audio_note": "Jump",
+  "caption": "How tax is withheld from your bonus (2026–27).\n\n→ Bonuses have their own ATO withholding table (Schedule 5)\n→ A bonus for work in one pay period is withheld using the regular tax table\n→ Otherwise, Method A spreads the bonus over the year's pay periods, adds it to your normal pay and re-runs the table\n→ ATO example: a $900 bonus on $1,400 a week has $260 withheld, plus $104 if you have a HELP debt\n→ Withholding is capped at 47% of the bonus\n\nThe catch: withholding is an estimate. The ATO says it can fall short of what you actually owe at the end of the year.\n\nComment CLAIM for the free Claim Sheet.\n\n#bonus #australiantax #taxreturn #atoaustralia #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "Bonus withholding: Schedule 5 Method A; single pay period uses regular table; limit 47% of additional payment; ATO Example 1 ($900 bonus, $1,400/wk: PAYG $260, HELP $104); withholding may be insufficient for end-of-year liability | ato.gov.au/tax-rates-and-codes/schedule-5-tax-table-for-back-payments-commissions-bonuses-and-similar-payments/withholding-amounts-examples (published 17 Jun 2026, 2026-27 tables), checked 13 Dec 2026"
+  ],
+  "status": "queued"
+}

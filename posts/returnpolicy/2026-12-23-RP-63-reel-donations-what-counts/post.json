@@ -1,0 +1,21 @@
+{
+  "id": "RP-63",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "looping list",
+  "series": "looping list",
+  "pillar": "lead",
+  "publish_at": "2026-12-23T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 1072394718684313,
+  "audio_note": "Drive",
+  "caption": "Donations: what you can claim at tax time.\n\n→ A voluntary gift of money to a deductible gift recipient (DGR) can be claimed. You need a receipt\n→ Not sure? Check the organisation on ABN Lookup\n→ Bucket collections: up to $10 a year without a receipt\n→ Fundraising events: only the net contribution over $150 can count\n\n✕ Raffle tickets or a dinner: you got something back\n✕ Crowdfunding pages, unless the recipient is a registered DGR\n✕ Donations made through salary sacrifice\n\nBased on the ATO's guide for 2025–26. Rules for other years can differ.\n\nComment CLAIM for the free Claim Sheet.\n\n#taxaustralia #australiantax #taxreturn #donations #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "figures_checked": [
+    "Gifts and donations: DGR receipt; bucket collections up to $10 without receipt; fund-raising event net contribution over $150; raffle/dinner and crowdfunding (unless DGR) and salary-sacrificed gifts not deductible | ato.gov.au myTax 2026 gifts-or-donations (applies 1 Jul 2025 to 30 Jun 2026, updated 2 Jul 2026), checked 13 Dec 2026"
+  ],
+  "status": "queued"
+}
