@@ -11,12 +11,17 @@
     "concessional super cap $32,500 2026-27 (ato.gov.au 15 Nov 2026)",
     "carry-forward: balance under $500,000 at prior 30 June, up to 5 prior years (ato.gov.au 15 Nov 2026)"
   ],
-  "status": "queued",
+  "status": "published",
   "trial": true,
   "graduation": "SS_PERFORMANCE",
   "audio_id": "231239336414259",
   "audio_note": "Right Here Right Now - Jumbo",
   "format": "motion reel",
   "video": "reel.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18119531084025996",
+  "published_at": "2026-12-13T12:45:15.459582+00:00",
+  "permalink": "https://www.instagram.com/reel/Dg46M_rBqIg/"
 }
