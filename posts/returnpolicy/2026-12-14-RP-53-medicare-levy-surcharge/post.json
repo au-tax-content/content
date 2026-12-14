@@ -17,5 +17,10 @@
   "figures_checked": [
     "MLS thresholds 2026-27 $105K singles $210K families | ato.gov.au/individuals/medicare-levy/medicare-levy-surcharge"
   ],
-  "status": "queued"
+  "status": "published",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "17955544605057752",
+  "published_at": "2026-12-14T20:34:30.358318+00:00",
+  "permalink": "https://www.instagram.com/reel/Dg8U2FAO7M3/"
 }
