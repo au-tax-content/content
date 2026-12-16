@@ -17,5 +17,10 @@
   "figures_checked": [
     "Rental deductions | ato.gov.au/individuals/investments-and-assets/residential-rental-properties/rental-expenses-you-can-claim"
   ],
-  "status": "queued"
+  "status": "published",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18622422316064782",
+  "published_at": "2026-12-16T07:22:24.220921+00:00",
+  "permalink": "https://www.instagram.com/reel/DhADuoUqEgY/"
 }
