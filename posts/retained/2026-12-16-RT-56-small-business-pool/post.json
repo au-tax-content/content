@@ -18,5 +18,10 @@
     "Instant write-off $20K 2026-27 permanent | ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/depreciation-and-capital-expenses-and-allowances/simpler-depreciation-for-small-business",
     "Small business pool 15%/30% | ato.gov.au"
   ],
-  "status": "queued"
+  "status": "published",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18089110544356348",
+  "published_at": "2026-12-16T18:10:51.676044+00:00",
+  "permalink": "https://www.instagram.com/reel/DhBN26TKhdj/"
 }
