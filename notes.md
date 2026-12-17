@@ -1,5 +1,11 @@
 # Notes: what's working (newest first)
 
+## 17 Dec 2026: cadence cut (Daniel agreed)
+
+- 3 list Reels a week per account (Mon/Wed/Fri 7:30 pm), Retained first. Full rule at the top of CLAUDE.md.
+- **This cancels the 13 Dec "fill the remaining 21-27 Dec slots" instruction.** That week is complete; the 20 Dec run builds 28 Dec - 3 Jan.
+- Posts already queued for 17-20 Dec left to run. Daniel confirmed no followers were bought.
+
 ## 13 Dec 2026: weekly run (week of 21–27 Dec, minimum build)
 
 **Scorecard (7–13 Dec):** Followers Retained 4 (0 change), Return Policy 2 (down 1). Reach splits sharply: the list loops that Instagram pushed got 101–120 (RT-42, RT-48, RP-42, RP-47, RP-48), but most Reels got 2–23. Saves 1 in total (RT-42); 0 follows; profile visits ~0. Hold (avg watch ÷ 12 s): best RP-48 5.8 s and RP-47 5.6 s (~47%), RP-42 4.3 s; motion Reels with reach 2 held 0.4–4 s. Keyword-CTA test (RT-42/45, RP-42 vs save CTAs): no comments, no difference yet. Reach on the 100 tier appears to be luck of the initial test audience, not format alone.

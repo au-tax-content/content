@@ -2,6 +2,15 @@
 
 This repo runs two anonymous Australian tax-education Instagram accounts end to end. Claude writes, checks, designs and schedules every post; GitHub Actions publish them and collect stats. Daniel (the owner) does no routine work. Read this whole file before doing anything.
 
+## Cadence and focus (Daniel agreed, 17 Dec 2026): overrides every cadence, volume and format-mix line below
+
+- **3 Reels a week per account, no more:** Mon, Wed, Fri at 7:30 pm. No 12:30 pm slot, no daily Reels, carousels or stories. Empty days are intended: don't fill them, even if an older notes.md entry says to.
+- **List formats only** (`listloop()`, or `native_list()` once stock-clip downloads are allowed). No 5-card motion Reels, ladders or tier lists.
+- **Retained is the main account.** Build its 3 Reels first, with the strongest hooks, the most design time and the week's experiment. Return Policy gets 3 simple lists.
+- **Put the saved time into hooks and visuals.** Draft at least 5 hooks per Reel and keep the best. It must not look like an ad.
+- **21-27 Dec is already complete** (RT/RP-62 to 64). The 20 Dec run builds 28 Dec - 3 Jan.
+- Why: 118 posts, median Reel reach 15 (Retained) and about 22 (Return Policy), best 124, no follows from posts. Daniel has not bought followers, so that isn't the cause. Instagram is proof of credibility for launch, not the main source of first clients.
+
 ## Growth reset (5 Dec 2026): read first, it overrides older sections where they clash
 
 Daniel (5 Dec): "take full control … figure out what we need to do to really grow these brands". The rules that never bend still apply; everything else below is Claude's call.
@@ -12,7 +21,7 @@ Daniel (5 Dec): "take full control … figure out what we need to do to really g
 1. **Native format first.** `brand/native.py` (`native_list()`): a real portrait stock clip from vidIQ `vidiq_find_broll`, darkened, the WHOLE list on screen from frame one (white hook box, outlined list, accent CTA), 10–13 s, music only. Breakout evidence: 1M views "money HMRC owes you" over an escalator (6K account), 490K "15 days leave = 37 days off" over a vineyard (AU, 1.2K account), 430K "why you feel broke in Australia" over a skyline (AU, 666 followers). Blocked right now: the sandbox can't download from videos.pexels.com or storage.googleapis.com, and Daniel has to allow those hosts (Settings > Capabilities). **Don't route around the block (no workflow that fetches clips): the denial is deliberate.** Until it's allowed, use `listloop()` (the best format so far) with the same topics and CTAs. Mascots are optional in native Reels; keep them in the branded formats.
 2. **Topics: no repeats.** Before choosing topics, list every topic from the last 28 days on both accounts (folder slugs + captions). Don't repeat one within 4 weeks unless it's a deliberate new-format re-cut of a post that beat the median by 2x. Hooks that travel: what the ATO already knows, things you can't claim, money you might be missing, equation hooks ("15c → 14c"), set-aside numbers, "already law" news. Still: never "loophole/hack/avoid".
 3. **Every post has one job.** Default CTA is the comment keyword (CLAIM / ABN) now that the lead magnets exist; otherwise "save this". Captions carry the full list (people save captions).
-4. **Volume:** keep 1 Reel a day at 7:30 pm + a list at 12:30 pm Mon/Wed/Fri, but an empty slot beats a filler post.
+4. **Volume:** 3 list Reels a week per account (see Cadence and focus, 17 Dec). An empty slot beats a filler post.
 5. **Distribution (needs Daniel once):** when TikTok, YouTube and a Facebook Page are connected in vidIQ (`vidiq_social_account_list`, canPublish true) and Daniel has given a standing OK, the Sunday run uploads each week's Reels (`vidiq_video_upload` from the raw.githubusercontent URL) and schedules them with `vidiq_social_post_draft_create` + `vidiq_social_post_publish`, publishAt = the Instagram time, using the TikTok privacy/comment/music settings Daniel chose. X posts cost credits: skip X. The Windsor.ai TikTok connection (retained_au) can only make private posts until Windsor's app is approved, so don't use it for posting.
 6. **Measure holds, not just reach.** insights.py now collects `ig_reels_avg_watch_time` and `ig_reels_video_view_total_time` (ms). Each Sunday rank last week's Reels by hold ratio (avg watch time ÷ length), shares per 1,000 reached and follows. Make more of the top 3, drop the bottom format.
 7. **Lead magnets are live (5 Dec).** PDFs: `leadmagnets/claim-sheet/claim-sheet.pdf` (9 pp) and `leadmagnets/abn-starter-kit/abn-starter-kit.pdf` (6 pp), figures checked 5 Dec (figures.md). Signup pages (Tally, workspace "My workspace"): Return Policy https://tally.so/r/EqQ2Pl (form EqQ2Pl), Retained https://tally.so/r/rDAelo (form rDAelo); the thank-you page links the PDF. `accounts.json` has `signup_url` and "link in bio" replies. Emails stay in Tally (Kit's MCP needs a paid plan): count new submissions weekly with the Tally tools, never copy emails into the repo. Add `?src=ig` style tags if Daniel's bio link uses them. Re-check every figure in the PDFs each July.
@@ -78,7 +87,7 @@ With almost no followers, carousels reach almost nobody. Reels are the only form
 - **Every Reel is a trial Reel by default:** `"trial": true, "graduation": "SS_PERFORMANCE"` in post.json. The publisher sends `trial_params` and Instagram shares it with followers automatically if it performs. If Meta rejects trial_params, the publisher falls back to a normal Reel and records `trial_used: false` + `trial_error` (check this in the weekly run; if it keeps failing, drop `trial`).
 - **Every carousel gets a trial Reel re-cut** 1 day later at 12:30 pm AEDT: `brand/carousel_reel.py` (`render(src, out, top="hook line", hl=...)`). It puts the slides on a 9:16 canvas with a push-in, swipe transitions and a hook line in the top band (Return Policy `hl=(255,226,77)`, Retained `hl=(201,161,95)`). ID = carousel ID + `R` (e.g. `RP-02R`), folder `<date>-<ID>-trial-reel-<slug>`, `"format": "carousel re-cut"`, `"source_post"`, same caption and figures, its own trending `audio_id`. The top line must be a hook, not the title: a question, a number, or "Pause and guess".
 - **Scoring:** judge Reels on reach, follows and saves + shares per 1,000 reached. Compare trial to trial. Carousel re-cuts vs motion Reels is a standing comparison: whichever wins on follows per 1,000 gets more of the weekly effort.
-- **Posting schedule (Daniel, 15 Nov 2026: "generate as much content as you can", modelled on what gets views on high-profile accounts).** Per account, AEDT (+11:00; +10:00 from April):
+- **Posting schedule (SUPERSEDED 17 Dec 2026 by Cadence and focus at the top; only the check-slots-first rule still applies) (Daniel, 15 Nov 2026: "generate as much content as you can", modelled on what gets views on high-profile accounts).** Per account, AEDT (+11:00; +10:00 from April):
   - **A Reel every day at 7:30 pm, plus a short looping Reel at 12:30 pm on Mon, Wed and Fri** (10 a week). Built with `brand/reel_formats.py` (see Reels). This replaces the 6 Nov "3 a week" schedule. The queue is full to Sun 29 Nov 2026.
   - **Format mix per week:** 3 looping lists (the 12:30 pm slots or any evening), 1 tier list, 1 news/rule-change Reel when there's something real, 1 number ladder or comparison, the rest 5-card motion Reels with a full-colour hook cover. No two neighbouring covers the same colour.
   - **No new carousels or stories** for now. A crayon/Canva post can replace one Reel slot at most once a fortnight.
@@ -155,7 +164,7 @@ Reels are set up (see Reels above). Make the weekly Reel(s) as video, not carous
 
 ## Usage budget (Daniel, 5 Nov 2026: "don't use too much usage, lower it a bit")
 
-**15 Nov 2026 update:** Daniel asked for as much content as possible on the stronger model, so volume is no longer capped at 3 Reels a week (see Posting schedule). The habits below still apply: verify once and reuse, one sheet per check, short notes.
+**Superseded 17 Dec 2026: back to 3 a week per account.** 15 Nov 2026 update: Daniel asked for as much content as possible on the stronger model, so volume is no longer capped at 3 Reels a week (see Posting schedule). The habits below still apply: verify once and reuse, one sheet per check, short notes.
 
 Keep every run lean. Same output, fewer steps:
 - **One weekly run does everything.** No mid-week work unless Daniel asks. Status questions get one stats read and a short answer.
