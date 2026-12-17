@@ -17,5 +17,10 @@
   "figures_checked": [
     "Income protection deductibility outside super | ato.gov.au/individuals/income-deductions-offsets-and-records/deductions-you-can-claim/income-protection-insurance"
   ],
-  "status": "queued"
+  "status": "published",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "17941420968413278",
+  "published_at": "2026-12-17T11:50:10.429133+00:00",
+  "permalink": "https://www.instagram.com/reel/DhDHQ2ZBGxz/"
 }
