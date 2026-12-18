@@ -1,10 +1,10 @@
 # Instagram stats
 
-Updated Fri 18 Dec 2026, 4:36 PM (Sydney). Refreshes about every 4 hours.
+Updated Sat 19 Dec 2026, 2:07 AM (Sydney). Refreshes about every 4 hours.
 
 ## Retained (@retained.au)
 
-**Followers: 4** (+0 in the last 7 days)
+**Followers: 3** (-1 in the last 7 days)
 
 | Day | Reach | Profile visits |
 | --- | ---: | ---: |
@@ -21,10 +21,10 @@ Updated Fri 18 Dec 2026, 4:36 PM (Sydney). Refreshes about every 4 hours.
 | Post | Type | Reach | Likes | Saves | Shares |
 | --- | --- | ---: | ---: | ---: | ---: |
 | [RT-19](https://www.instagram.com/reel/Df1ia8Pj0aA/) | Reels | 124 | 0 | 1 | 0 |
+| [RT-58](https://www.instagram.com/reel/DhFEVwCti2W/) | Reels | 113 | 0 | 0 | 0 |
 | [RT-04](https://www.instagram.com/reel/DfOqmDajkQk/) | Reels | 105 | 0 | 0 | 0 |
 | [RT-30](https://www.instagram.com/reel/DgR2Y2xgCEc/) | Reels | 103 | 0 | 1 | 0 |
 | [RT-14R](https://www.instagram.com/reel/Dfoqe3NILfO/) | Reels | 102 | 0 | 0 | 0 |
-| [RT-48](https://www.instagram.com/reel/Dg0GxDOhs_D/) | Reels | 102 | 0 | 0 | 0 |
 
 ## Return Policy (@returnpolicy.au)
 
