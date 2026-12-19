@@ -1,54 +1,6 @@
 {
-  "fetched_at": "2026-12-19T14:20+00:00",
+  "fetched_at": "2026-12-19T19:54+00:00",
   "trending": [
-    {
-      "audio_id": "1309084214093658",
-      "title": "Smaranam",
-      "display_artist": "Satish Raghunathan",
-      "duration_in_ms": 171376
-    },
-    {
-      "audio_id": "1133910824559071",
-      "title": "Shake The Floor (Reels Sound - Listicle)",
-      "display_artist": "half.cool",
-      "duration_in_ms": 14630
-    },
-    {
-      "audio_id": "641423628526200",
-      "title": "Sparkle Phantom",
-      "display_artist": "Global Genius",
-      "duration_in_ms": 189407
-    },
-    {
-      "audio_id": "1378056307097083",
-      "title": "Disco Matrix",
-      "display_artist": "Global Genius",
-      "duration_in_ms": 149685
-    },
-    {
-      "audio_id": "1196773409254567",
-      "title": "Holy (feat. Luke Lasso) (Instrumental)",
-      "display_artist": "Bryan Todd",
-      "duration_in_ms": 189813
-    },
-    {
-      "audio_id": "1973927099636764",
-      "title": "Hide & Seek",
-      "display_artist": "Alexa Aronson",
-      "duration_in_ms": 211764
-    },
-    {
-      "audio_id": "3695293557352976",
-      "title": "Daily Greetings (Reels Sound - Listicle)",
-      "display_artist": "Reels Studio",
-      "duration_in_ms": 8270
-    },
-    {
-      "audio_id": "679332618578990",
-      "title": "We Three Kings",
-      "display_artist": "Julia Gartha",
-      "duration_in_ms": 153298
-    },
     {
       "audio_id": "1000513156346444",
       "title": "A Bit Of Fun",
@@ -56,100 +8,148 @@
       "duration_in_ms": 66040
     },
     {
-      "audio_id": "389517863847212",
-      "title": "Oneness Vibration (feat. Kamau Imhotep)",
-      "display_artist": "Tribal Global",
-      "duration_in_ms": 246330
+      "audio_id": "28109993301944958",
+      "title": "Music Box",
+      "display_artist": "Sunday Scary",
+      "duration_in_ms": 66050
     },
     {
-      "audio_id": "1200542577286703",
-      "title": "Samba Bom 30s",
+      "audio_id": "1524102692781705",
+      "title": "Fragments Of Dawn",
+      "display_artist": "Auralux",
+      "duration_in_ms": 61685
+    },
+    {
+      "audio_id": "24179456451667546",
+      "title": "Bowling Shoes",
+      "display_artist": "EK",
+      "duration_in_ms": 177383
+    },
+    {
+      "audio_id": "2137308416907290",
+      "title": "Shake Up The Room (feat. Larry DeJuan Jr)",
+      "display_artist": "Mike Owunnah",
+      "duration_in_ms": 137407
+    },
+    {
+      "audio_id": "1274728051042052",
+      "title": "Harsham",
+      "display_artist": "Satish Raghunathan",
+      "duration_in_ms": 167166
+    },
+    {
+      "audio_id": "1454600568989365",
+      "title": "Don't Let Me Go (Instrumental)",
+      "display_artist": "Company Money",
+      "duration_in_ms": 197770
+    },
+    {
+      "audio_id": "1611244716473942",
+      "title": "Meditation From Thaïs",
       "display_artist": "Mike Block",
-      "duration_in_ms": 28900
+      "duration_in_ms": 220420
     },
     {
-      "audio_id": "7380918362022650",
-      "title": "Robot Weekend",
-      "display_artist": "Sam Marshall",
-      "duration_in_ms": 196390
+      "audio_id": "423124700418880",
+      "title": "Good Vibes",
+      "display_artist": "Giulio Cercato",
+      "duration_in_ms": 126580
     },
     {
-      "audio_id": "760532889509893",
-      "title": "Curry Favor",
-      "display_artist": "Cy Curnin",
-      "duration_in_ms": 180220
+      "audio_id": "1359530092823929",
+      "title": "You",
+      "display_artist": "Jordan Olmos",
+      "duration_in_ms": 60890
     },
     {
-      "audio_id": "1022347212503576",
-      "title": "Love On Me (Instrumental)",
-      "display_artist": "Mike Floss",
-      "duration_in_ms": 121716
+      "audio_id": "913661403570233",
+      "title": "Fall For It (feat. Plum Soul)",
+      "display_artist": "Jumbo",
+      "duration_in_ms": 66410
     },
     {
-      "audio_id": "1304150494131412",
-      "title": "Crazy Love (feat. Alan Avry)",
+      "audio_id": "1055642656881965",
+      "title": "Jasmine Moon",
       "display_artist": "Company Money",
-      "duration_in_ms": 273440
+      "duration_in_ms": 38450
     },
     {
-      "audio_id": "828702119351016",
-      "title": "Punch Drunk",
-      "display_artist": "TrackTribe",
-      "duration_in_ms": 134450
+      "audio_id": "1459143775629077",
+      "title": "Skin Boost",
+      "display_artist": "Giulio Cercato",
+      "duration_in_ms": 18904
     },
     {
-      "audio_id": "444912368442785",
-      "title": "Long Game (Spanish) (Reels Sound - Photo Dump)",
-      "display_artist": "Company Money",
-      "duration_in_ms": 22860
+      "audio_id": "1526730441253666",
+      "title": "Bouncy Fun",
+      "display_artist": "bbox",
+      "duration_in_ms": 170410
     },
     {
-      "audio_id": "1227824005379160",
-      "title": "Bed Time",
+      "audio_id": "1156825003131822",
+      "title": "Bed Time (Instrumental)",
       "display_artist": "Danie",
       "duration_in_ms": 181690
     },
     {
-      "audio_id": "7935044723212099",
-      "title": "Can't Forget Me (feat. Danelle Sandoval)",
-      "display_artist": "Giulio Cercato",
-      "duration_in_ms": 167820
+      "audio_id": "1093123630039874",
+      "title": "Old Sneakers",
+      "display_artist": "cloud cover",
+      "duration_in_ms": 63050
     },
     {
-      "audio_id": "477397611328081",
-      "title": "Tetrahedron (Reels Sound - Before and After)",
-      "display_artist": "Neko Fuzz",
-      "duration_in_ms": 19070
+      "audio_id": "363436189937373",
+      "title": "Sin Titulo",
+      "display_artist": "Sara Jaramillo",
+      "duration_in_ms": 156598
     },
     {
-      "audio_id": "948807320625767",
-      "title": "Hypnotic Dark Mood",
+      "audio_id": "1339881721204237",
+      "title": "We Three Kings (Instrumental)",
+      "display_artist": "Julia Gartha",
+      "duration_in_ms": 153298
+    },
+    {
+      "audio_id": "2289970881812379",
+      "title": "Our New York Night",
       "display_artist": "bbox",
-      "duration_in_ms": 186810
+      "duration_in_ms": 65191
     },
     {
-      "audio_id": "1096817922668318",
-      "title": "Unfortunately",
-      "display_artist": "Lightbox Music",
-      "duration_in_ms": 70950
+      "audio_id": "1652630752234163",
+      "title": "My Game (feat. Shelly Alma)",
+      "display_artist": "Last Jerónimo",
+      "duration_in_ms": 183004
     },
     {
-      "audio_id": "882815996323280",
-      "title": "Kire Bhujli",
-      "display_artist": "Cizzy",
-      "duration_in_ms": 176928
+      "audio_id": "707271184223194",
+      "title": "All Nighter",
+      "display_artist": "Mike Floss",
+      "duration_in_ms": 147740
     },
     {
-      "audio_id": "1179765612975342",
-      "title": "Hiking",
-      "display_artist": "Sleeping Lion",
-      "duration_in_ms": 179419
+      "audio_id": "887314389758766",
+      "title": "La La La",
+      "display_artist": "Julia Gartha",
+      "duration_in_ms": 142663
     },
     {
-      "audio_id": "225031524000321",
-      "title": "Satiated Dragon",
-      "display_artist": "Makana",
-      "duration_in_ms": 173714
+      "audio_id": "1778691773074388",
+      "title": "Beautiful (feat. Trent Monroe)",
+      "display_artist": "ill Think in ink",
+      "duration_in_ms": 111140
+    },
+    {
+      "audio_id": "804841438324826",
+      "title": "Keep The Fire Alive",
+      "display_artist": "Horsenecks",
+      "duration_in_ms": 193726
+    },
+    {
+      "audio_id": "972515691688023",
+      "title": "Grace (feat. Presh P)",
+      "display_artist": "Afro Sound Machine",
+      "duration_in_ms": 233219
     }
   ],
   "searches": {
