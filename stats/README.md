@@ -1,6 +1,6 @@
 # Instagram stats
 
-Updated Sat 19 Dec 2026, 4:27 PM (Sydney). Refreshes about every 4 hours.
+Updated Sun 20 Dec 2026, 1:20 AM (Sydney). Refreshes about every 4 hours.
 
 ## Retained (@retained.au)
 
@@ -28,7 +28,7 @@ Updated Sat 19 Dec 2026, 4:27 PM (Sydney). Refreshes about every 4 hours.
 
 ## Return Policy (@returnpolicy.au)
 
-**Followers: 2** (-1 in the last 7 days)
+**Followers: 2** (+0 in the last 7 days)
 
 | Day | Reach | Profile visits |
 | --- | ---: | ---: |

@@ -1,59 +1,113 @@
 {
-  "fetched_at": "2026-12-19T05:27+00:00",
+  "fetched_at": "2026-12-19T14:20+00:00",
   "trending": [
     {
-      "audio_id": "1144466887001347",
-      "title": "FutureTeller (feat. Sharkie J)",
-      "display_artist": "Neko Fuzz",
-      "duration_in_ms": 180050
+      "audio_id": "1309084214093658",
+      "title": "Smaranam",
+      "display_artist": "Satish Raghunathan",
+      "duration_in_ms": 171376
     },
     {
-      "audio_id": "2132711847292507",
-      "title": "Reaper",
-      "display_artist": "Summer Islands",
-      "duration_in_ms": 64437
+      "audio_id": "1133910824559071",
+      "title": "Shake The Floor (Reels Sound - Listicle)",
+      "display_artist": "half.cool",
+      "duration_in_ms": 14630
     },
     {
-      "audio_id": "771668987886587",
-      "title": "Dangerous",
-      "display_artist": "Golden Braid Productions",
-      "duration_in_ms": 186300
+      "audio_id": "641423628526200",
+      "title": "Sparkle Phantom",
+      "display_artist": "Global Genius",
+      "duration_in_ms": 189407
     },
     {
-      "audio_id": "1420343802260413",
-      "title": "VIP (Instrumental)",
-      "display_artist": "Kolektivo",
-      "duration_in_ms": 163950
+      "audio_id": "1378056307097083",
+      "title": "Disco Matrix",
+      "display_artist": "Global Genius",
+      "duration_in_ms": 149685
     },
     {
-      "audio_id": "5734129146663062",
-      "title": "Dried Sunflower",
-      "display_artist": "Symphonic Planet",
-      "duration_in_ms": 202474
+      "audio_id": "1196773409254567",
+      "title": "Holy (feat. Luke Lasso) (Instrumental)",
+      "display_artist": "Bryan Todd",
+      "duration_in_ms": 189813
     },
     {
-      "audio_id": "5490902791025441",
-      "title": "C'est La Vie",
-      "display_artist": "Jennah Bell",
-      "duration_in_ms": 205764
+      "audio_id": "1973927099636764",
+      "title": "Hide & Seek",
+      "display_artist": "Alexa Aronson",
+      "duration_in_ms": 211764
     },
     {
-      "audio_id": "677019558539928",
-      "title": "You And I (Instrumental)",
-      "display_artist": "Chela Rivas",
-      "duration_in_ms": 127161
+      "audio_id": "3695293557352976",
+      "title": "Daily Greetings (Reels Sound - Listicle)",
+      "display_artist": "Reels Studio",
+      "duration_in_ms": 8270
     },
     {
-      "audio_id": "475952991870894",
-      "title": "Happy Go Lucky (Reels Sound - Reveal)",
-      "display_artist": "Corduroy Egg",
-      "duration_in_ms": 29110
+      "audio_id": "679332618578990",
+      "title": "We Three Kings",
+      "display_artist": "Julia Gartha",
+      "duration_in_ms": 153298
     },
     {
-      "audio_id": "3210382259271645",
-      "title": "O Sol",
-      "display_artist": "Kolektivo",
-      "duration_in_ms": 170000
+      "audio_id": "1000513156346444",
+      "title": "A Bit Of Fun",
+      "display_artist": "Jim Hustwit",
+      "duration_in_ms": 66040
+    },
+    {
+      "audio_id": "389517863847212",
+      "title": "Oneness Vibration (feat. Kamau Imhotep)",
+      "display_artist": "Tribal Global",
+      "duration_in_ms": 246330
+    },
+    {
+      "audio_id": "1200542577286703",
+      "title": "Samba Bom 30s",
+      "display_artist": "Mike Block",
+      "duration_in_ms": 28900
+    },
+    {
+      "audio_id": "7380918362022650",
+      "title": "Robot Weekend",
+      "display_artist": "Sam Marshall",
+      "duration_in_ms": 196390
+    },
+    {
+      "audio_id": "760532889509893",
+      "title": "Curry Favor",
+      "display_artist": "Cy Curnin",
+      "duration_in_ms": 180220
+    },
+    {
+      "audio_id": "1022347212503576",
+      "title": "Love On Me (Instrumental)",
+      "display_artist": "Mike Floss",
+      "duration_in_ms": 121716
+    },
+    {
+      "audio_id": "1304150494131412",
+      "title": "Crazy Love (feat. Alan Avry)",
+      "display_artist": "Company Money",
+      "duration_in_ms": 273440
+    },
+    {
+      "audio_id": "828702119351016",
+      "title": "Punch Drunk",
+      "display_artist": "TrackTribe",
+      "duration_in_ms": 134450
+    },
+    {
+      "audio_id": "444912368442785",
+      "title": "Long Game (Spanish) (Reels Sound - Photo Dump)",
+      "display_artist": "Company Money",
+      "duration_in_ms": 22860
+    },
+    {
+      "audio_id": "1227824005379160",
+      "title": "Bed Time",
+      "display_artist": "Danie",
+      "duration_in_ms": 181690
     },
     {
       "audio_id": "7935044723212099",
@@ -62,94 +116,40 @@
       "duration_in_ms": 167820
     },
     {
-      "audio_id": "1164633220791057",
-      "title": "Summer In A Bottle",
-      "display_artist": "Trout Recording",
-      "duration_in_ms": 180828
-    },
-    {
-      "audio_id": "883933086363434",
-      "title": "Feeling Alive",
-      "display_artist": "Tokay",
-      "duration_in_ms": 215605
-    },
-    {
-      "audio_id": "1701754537209990",
-      "title": "Magic Hour Remix (Brendan Philip McCusker)",
-      "display_artist": "Sleeping Lion",
-      "duration_in_ms": 188460
-    },
-    {
-      "audio_id": "493961742951292",
-      "title": "Close Your Eyes (feat. Sharkie J)",
+      "audio_id": "477397611328081",
+      "title": "Tetrahedron (Reels Sound - Before and After)",
       "display_artist": "Neko Fuzz",
-      "duration_in_ms": 192043
+      "duration_in_ms": 19070
     },
     {
-      "audio_id": "496700212782181",
-      "title": "Lofi Magic",
-      "display_artist": "Ella Joy Meir",
-      "duration_in_ms": 152890
+      "audio_id": "948807320625767",
+      "title": "Hypnotic Dark Mood",
+      "display_artist": "bbox",
+      "duration_in_ms": 186810
     },
     {
-      "audio_id": "9351430898247355",
-      "title": "Good Girl (Instrumental)",
-      "display_artist": "Mont Lee",
-      "duration_in_ms": 144320
+      "audio_id": "1096817922668318",
+      "title": "Unfortunately",
+      "display_artist": "Lightbox Music",
+      "duration_in_ms": 70950
     },
     {
-      "audio_id": "1647112746882241",
-      "title": "Miami In Madrid",
-      "display_artist": "Fellow Travelers",
-      "duration_in_ms": 165794
+      "audio_id": "882815996323280",
+      "title": "Kire Bhujli",
+      "display_artist": "Cizzy",
+      "duration_in_ms": 176928
     },
     {
-      "audio_id": "1029338276527053",
-      "title": "Spanish Fire",
-      "display_artist": "Summer Islands",
-      "duration_in_ms": 61390
+      "audio_id": "1179765612975342",
+      "title": "Hiking",
+      "display_artist": "Sleeping Lion",
+      "duration_in_ms": 179419
     },
     {
-      "audio_id": "1766154027721373",
-      "title": "Bounce House",
-      "display_artist": "Summer Islands",
-      "duration_in_ms": 61250
-    },
-    {
-      "audio_id": "2532370660537861",
-      "title": "Twist Pop",
-      "display_artist": "Inod",
-      "duration_in_ms": 63440
-    },
-    {
-      "audio_id": "1525690658262739",
-      "title": "Festivals",
-      "display_artist": "Dhruv Goel",
-      "duration_in_ms": 126820
-    },
-    {
-      "audio_id": "1073109941758246",
-      "title": "Remember",
-      "display_artist": "Jesse Robitaille",
-      "duration_in_ms": 66720
-    },
-    {
-      "audio_id": "1669365320954243",
-      "title": "Tinta (Zig Zag)",
-      "display_artist": "Kolektivo",
-      "duration_in_ms": 154247
-    },
-    {
-      "audio_id": "1289509889606390",
-      "title": "When You Got It Good",
-      "display_artist": "Company Money",
-      "duration_in_ms": 11589
-    },
-    {
-      "audio_id": "1044505611502259",
-      "title": "Vanishing Sky",
-      "display_artist": "Fellow Travelers",
-      "duration_in_ms": 61640
+      "audio_id": "225031524000321",
+      "title": "Satiated Dragon",
+      "display_artist": "Makana",
+      "duration_in_ms": 173714
     }
   ],
   "searches": {
