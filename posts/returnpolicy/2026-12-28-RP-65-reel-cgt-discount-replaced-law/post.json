@@ -1,0 +1,22 @@
+{
+  "id": "RP-65",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "native list",
+  "series": "native list",
+  "pillar": "lead",
+  "publish_at": "2026-12-28T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 9121939431256694,
+  "audio_note": "Heart & Soul (Instrumental)",
+  "caption": "The 50% CGT discount is being replaced from 1 July 2027, and it's already law.\n\n1. From 1 July 2027, cost base indexation replaces the 50% CGT discount for resident individuals, trusts and partnerships\n2. It applies to gains that accrue from that date: an asset held across 1 July 2027 has its gain split into before and after\n3. Individuals face a minimum 30% tax on certain net capital gains from that date\n4. Assets acquired and disposed of before 1 July 2027: no change\n5. The 2027–28 return is the first that could be affected. The 2025–26 return is not\n\nThe catch: the detail (which gains, which assets, how the split works) is in the ATO's CGT reform page, and a sale should never be timed for tax alone. Worth a registered adviser's view before any big decision.\n\nSave this one.\n\n#cgt #capitalgains #australiantax #atoaustralia #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "broll_credit": "Cheng, Pexels (escalator-to-public-transportation-station-12463035)",
+  "figures_checked": [
+    "CGT reform: announced in 2026–27 Budget (12 May 2026); core legislation (Treasury Laws Amendment (Tax Reform No. 1) Act 2026 and No. 3 Act 2026) now law; from 1 July 2027 cost base indexation replaces 50% discount for resident individuals, trusts, partnerships on gains accruing from that date; minimum 30% tax for individuals on certain net capital gains; no change for assets acquired and disposed of before 1 July 2027; assets held across split; 2027-28 return first affected | ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/capital-gains-tax-reform (updated 18 Dec 2026), checked 20 Dec 2026"
+  ],
+  "status": "queued"
+}

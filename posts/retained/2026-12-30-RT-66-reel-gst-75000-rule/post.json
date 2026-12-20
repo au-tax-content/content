@@ -1,0 +1,22 @@
+{
+  "id": "RT-66",
+  "account": "retained",
+  "type": "reel",
+  "format": "native list",
+  "series": "native list",
+  "pillar": "lead",
+  "publish_at": "2026-12-30T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 1579921342191993,
+  "audio_note": "Motive (Instrumental)",
+  "caption": "Do you have to register for GST? The $75,000 rule.\n\n1. GST turnover is your business income, not profit, less the GST included in your sales\n2. Register when turnover for this month plus the previous 11 reaches $75,000 or more\n3. Or when this month plus the next 11 is likely to reach it\n4. You have 21 days to register once you pass the threshold\n5. Taxi and ride-sourcing drivers must register whatever their turnover\n6. Miss it and you can owe GST on sales since the date you should have registered, plus penalties and interest\n\nThe catch: below $75,000 registering is optional, but if you do, you generally stay registered for at least 12 months, charge GST on taxable sales and lodge a BAS. Not sure where you sit? Ask a registered adviser.\n\nComment ABN for the free Starter Kit.\n\n#gst #soletrader #abn #smallbusinessaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "broll_credit": "Artem Podrez, Pexels (person-using-a-calculator-6781916)",
+  "figures_checked": [
+    "GST registration: $75,000 or more GST turnover (current month + previous 11, or projected current + next 11); GST turnover = business income not profit minus GST in sales etc; register within 21 days; taxi/limo/ride-sourcing must register regardless; below threshold optional, generally stay registered 12 months; must lodge BAS; late registration can mean GST owing on sales since the date you should have registered plus penalties and interest | ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/registering-for-gst (updated 14 Sep 2026), checked 20 Dec 2026"
+  ],
+  "status": "queued"
+}

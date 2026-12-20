@@ -1,0 +1,23 @@
+{
+  "id": "RT-65",
+  "account": "retained",
+  "type": "reel",
+  "format": "native list",
+  "series": "native list",
+  "pillar": "lead",
+  "publish_at": "2026-12-28T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 1606763111170419,
+  "audio_note": "Clear Signal",
+  "caption": "Payday Super is already law: employers, check these 5 things.\n\n1. Super is paid with each payday, not quarterly (from 1 July 2026)\n2. It must reach the employee's fund within 7 business days of payday (payday is day 0)\n3. The rate is still 12% (2026–27), now worked out on qualifying earnings\n4. Late? The ATO assesses the super guarantee charge: interest that compounds daily plus an administrative uplift\n5. Year one runs to 30 June 2027: the ATO looks at whether you try to pay each payday and fix issues quickly\n\nThe catch: the window can be longer in some cases (a new employee's first contribution, for example), and none of this applies unless you have employees to pay super for. Check your payroll software, and ask a registered adviser if you're unsure.\n\nSave this for your next pay run.\n\n#paydaysuper #smallbusiness #superguarantee #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "broll_credit": "Glenn Langhorst, Pexels (skyscraper-at-night-11335976)",
+  "figures_checked": [
+    "Payday Super: from 1 July 2026 super paid each payday; must be received by the fund within 7 business days after payday (payday = day 0); rate still 12%, base is qualifying earnings; SG charge assessed by ATO with daily compounding interest and administrative uplift | ato.gov.au/businesses-and-organisations/super-for-employers/about-payday-super (updated 10 Aug 2026), checked 20 Dec 2026",
+    "First year 1 July 2026 to 30 June 2027; ATO looks at paying each payday and fixing issues quickly; longer windows in some cases (new employee) | ato.gov.au/businesses-and-organisations/super-for-employers/missed-or-late-payday-super-payments/getting-it-right-compliance-in-the-first-year-of-payday-super (updated 23 Jun 2026), checked 20 Dec 2026"
+  ],
+  "status": "queued"
+}

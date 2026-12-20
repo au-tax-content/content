@@ -1,0 +1,24 @@
+{
+  "id": "RT-67",
+  "account": "retained",
+  "type": "reel",
+  "format": "native list",
+  "series": "native list",
+  "pillar": "lead",
+  "publish_at": "2027-01-01T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 24357110390657450,
+  "audio_note": "Elevate",
+  "caption": "Why the ATO wants your tax before you lodge: PAYG instalments.\n\n1. Instalments are regular prepayments of the expected tax on your business and investment income, usually every 3 months\n2. You're entered automatically if all 3 apply: instalment income of $4,000 or more on your latest return, tax payable of $1,000 or more on your latest assessment, and notional tax of $500 or more\n3. Two ways to pay: the ATO calculates the instalment amount, or you multiply an instalment rate by your actual income\n4. For a standard income year the Oct–Dec quarter is generally due 28 February\n5. You can vary the amount, but if you vary it down and end up with a tax shortfall of 15% or more, you may be charged interest\n\nThe catch: instalment income is gross business and investment income (excluding GST and capital gains), and a new business can also opt in voluntarily. Ask a registered adviser how it fits your situation.\n\nComment ABN for the free Starter Kit.\n\n#paygi #soletrader #abn #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "broll_credit": "Artem Podrez, Pexels (person-putting-paper-on-table-6782251)",
+  "figures_checked": [
+    "PAYG instalments: individuals/sole traders entered automatically if instalment income $4,000+ (latest return), tax payable $1,000+ (latest assessment) and notional tax $500+; instalment income = gross business and investment income excluding GST and capital gains; usually every 3 months; can vary | ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/payg-instalments/starting-payg-instalments (updated 17 Dec 2024), checked 20 Dec 2026",
+    "Due dates standard income year: Q1 28 Oct, Q2 (Oct-Dec) 28 Feb, Q3 28 Apr, Q4 28 Jul | .../payg-instalments/when-are-payg-instalments-due (updated 3 Mar 2026), checked 20 Dec 2026",
+    "Two methods (ATO-calculated instalment amount or instalment rate x income); varying down with 15%+ shortfall may mean interest | .../payg-instalments/calculate-your-payg-instalments (updated 9 Mar 2022), checked 20 Dec 2026"
+  ],
+  "status": "queued"
+}

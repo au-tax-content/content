@@ -1,5 +1,13 @@
 # Notes: what's working (newest first)
 
+## 20 Dec 2026: weekly run (week of 28 Dec – 3 Jan, first native-clip week)
+
+**Scorecard (14–20 Dec):** Followers Retained 3 (-1), Return Policy 2 (0); profile visits ~0; 0 follows, 0 saves from the week's Reels. Only RT-58 (super before June, list loop) broke 100 reach (113, hold 4.1 s of 12 s); RP-52/54/58/60 got 10–20, everything else 0–5. Median Reel reach is 13 (Retained) and 18 (Return Policy) over 58 Reels. Reach is still lottery: the same format gets 113 or 2.
+
+**Built (6 Reels, all native_list over Pexels clips, first use):** RT-65 Payday Super (employers), RT-66 GST $75K rule, RT-67 PAYG instalments; RP-65 CGT discount replaced from 1 July 2027 (now law, ATO page updated 18 Dec), RP-66 $21B lost super, RP-67 Payday Super (employee view). Mon/Wed/Fri 28 Dec, 30 Dec, 1 Jan, 7:30 pm. Figures checked 20 Dec (figures.md). Dropped a "no-CGT assets" list: ATO exemptions page blocked, thresholds unverified.
+
+**Experiment:** format. Native clip lists (this week) vs branded listloops (21–25 Dec, RT/RP-62 to 64). Judge 4 Jan on reach and hold ratio (avg watch ÷ 12–13 s).
+
 ## 17 Dec 2026: cadence cut (Daniel agreed)
 
 - 3 list Reels a week per account (Mon/Wed/Fri 7:30 pm), Retained first. Full rule at the top of CLAUDE.md.

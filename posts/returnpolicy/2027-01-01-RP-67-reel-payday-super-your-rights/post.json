@@ -1,0 +1,22 @@
+{
+  "id": "RP-67",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "native list",
+  "series": "native list",
+  "pillar": "lead",
+  "publish_at": "2027-01-01T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 1678950662710536,
+  "audio_note": "New Tet, New Thing (Reels Sound - Listicle)",
+  "caption": "New rule: your employer must now pay your super every payday.\n\n1. Since 1 July 2026 super is paid with each payday, not quarterly\n2. It must reach your fund within 7 business days after you're paid\n3. The rate is still 12% (2026–27), now worked out on qualifying earnings\n4. If it's late, your employer faces the super guarantee charge, assessed by the ATO\n5. Exceptions exist, like the first contribution for a new employee\n6. A simple habit: after payday, check your fund's online account\n\nThe catch: this is the employer's obligation, so if something looks off, the ATO's lost and unpaid super pages are the place to start.\n\nSave this and check after your next payday.\n\n#paydaysuper #superannuation #australiantax #moneytips #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "broll_credit": "Mikhail Nilov, Pexels (a-woman-multi-tasking-at-the-office-8298299)",
+  "figures_checked": [
+    "Payday Super: from 1 July 2026 super paid each payday; received by fund within 7 business days after payday; rate still 12% on qualifying earnings; late = super guarantee charge assessed by ATO; exceptions e.g. new employee | ato.gov.au/businesses-and-organisations/super-for-employers/about-payday-super (updated 10 Aug 2026) and .../getting-it-right-compliance-in-the-first-year-of-payday-super (updated 23 Jun 2026), checked 20 Dec 2026"
+  ],
+  "status": "queued"
+}

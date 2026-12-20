@@ -1,0 +1,24 @@
+{
+  "id": "RP-66",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "native list",
+  "series": "native list",
+  "pillar": "lead",
+  "publish_at": "2026-12-30T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 1945352069623138,
+  "audio_note": "Drift Away",
+  "caption": "$21 billion of lost super is unclaimed. Is some of it yours?\n\n1. The ATO says over $21 billion is waiting to be claimed, and the average amount in lost super is around $41,000\n2. As at 30 June 2026, around 4 million people held 2 or more super accounts\n3. To check: log in to ATO online services through myGov, select Super, then Fund details\n4. \"Contact fund\" next to a fund means a lost account held by the fund. \"ATO-held super\" is unclaimed super already transferred to the ATO\n5. Before you merge accounts, check with both funds about fees and charges, the effect on your benefits and any insurance you'd lose\n\nThe catch: closing an old account can end its insurance cover, so check before you consolidate.\n\nComment CLAIM for the free Claim Sheet.\n\n#superannuation #lostsuper #australiantax #moneytips #payless",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "broll_credit": "Natalya Fedorova, Pexels (modern-skyscrapers-at-night-9921286)",
+  "figures_checked": [
+    "Over $21 billion in lost and ATO-held super waiting to be claimed; average lost super around $41,000; around 4 million people held 2+ accounts at 30 June 2026 | ato.gov.au/media-centre/21-billion-dollars-in-lost-super-find-yours (published 18 Aug 2026), checked 20 Dec 2026",
+    "Check lost or unclaimed super: ATO online services > Super > Fund details; 'Contact fund' = lost with fund; 'ATO-held super' | ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/keeping-track-of-your-super/keeping-track-of-your-super-online (updated 21 Apr 2026) and ato.gov.au/forms-and-instructions/superannuation-searching-for-lost-superannuation (updated 19 Jun 2026), checked 20 Dec 2026",
+    "Before transferring: check fees or charges, effect on benefits, loss of entitlements such as insurance | ato.gov.au/.../keeping-track-of-your-super/transferring-or-consolidating-your-super (updated 11 May 2026), checked 20 Dec 2026"
+  ],
+  "status": "queued"
+}
