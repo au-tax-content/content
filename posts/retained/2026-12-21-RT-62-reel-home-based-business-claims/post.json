@@ -18,5 +18,10 @@
     "Home-based business: running vs occupancy expenses, place-of-business indicators, 5-year records | ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/income-and-deductions-for-business/deductions/deductions-for-home-based-business-expenses (updated 18 Jun 2026), checked 13 Dec 2026",
     "CGT main residence exemption partly lost when area used exclusively as place of business and occupancy expenses claimable | same section /home-based-business-and-cgt-implications (updated 3 Nov 2026), checked 13 Dec 2026"
   ],
-  "status": "queued"
+  "status": "published",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18144078853729211",
+  "published_at": "2026-12-21T10:58:42.588831+00:00",
+  "permalink": "https://www.instagram.com/reel/DhNUXhggsj6/"
 }

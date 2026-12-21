@@ -17,5 +17,10 @@
   "figures_checked": [
     "Negative gearing changes from 1 July 2027: not 2026-27; established property acquired/contracted after 7:30pm AEST 12 May 2026 limited; new residential rental not caught; quarantined losses; 'some details not yet law' | ato.gov.au/individuals-and-families/investments-and-assets/property-and-land/residential-rental-properties/negative-gearing-changes-for-rental-properties (published 26 Nov 2026), checked 13 Dec 2026"
   ],
-  "status": "queued"
+  "status": "published",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18124438342994121",
+  "published_at": "2026-12-21T10:58:42.588831+00:00",
+  "permalink": "https://www.instagram.com/reel/DhNUcj_i5YD/"
 }
