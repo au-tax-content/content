@@ -1,6 +1,6 @@
 # Instagram stats
 
-Updated Tue 22 Dec 2026, 1:13 PM (Sydney). Refreshes about every 4 hours.
+Updated Tue 22 Dec 2026, 10:47 PM (Sydney). Refreshes about every 4 hours.
 
 ## Retained (@retained.au)
 
