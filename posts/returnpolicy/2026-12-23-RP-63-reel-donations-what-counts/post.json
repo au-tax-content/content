@@ -17,5 +17,10 @@
   "figures_checked": [
     "Gifts and donations: DGR receipt; bucket collections up to $10 without receipt; fund-raising event net contribution over $150; raffle/dinner and crowdfunding (unless DGR) and salary-sacrificed gifts not deductible | ato.gov.au myTax 2026 gifts-or-donations (applies 1 Jul 2025 to 30 Jun 2026, updated 2 Jul 2026), checked 13 Dec 2026"
   ],
-  "status": "queued"
+  "status": "published",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "17914127328327862",
+  "published_at": "2026-12-23T15:23:44.049589+00:00",
+  "permalink": "https://www.instagram.com/reel/DhS8XZwRgBH/"
 }

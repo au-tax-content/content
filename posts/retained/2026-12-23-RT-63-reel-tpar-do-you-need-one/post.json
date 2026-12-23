@@ -17,5 +17,10 @@
   "figures_checked": [
     "TPAR: five TPRS services; 10% of business income test for mixed businesses; due 28 August; payee details and records | ato.gov.au/businesses-and-organisations/preparing-lodging-and-paying/reports-and-returns/taxable-payments-annual-report/work-out-if-you-need-to-lodge-a-tpar (updated 20 Oct 2026) and /lodge-your-tpar (updated 29 Aug 2025) and /lodge-your-tpar/tpar-contractor-details-to-report (updated 20 Oct 2026), checked 13 Dec 2026"
   ],
-  "status": "queued"
+  "status": "published",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18214025668371532",
+  "published_at": "2026-12-23T15:23:44.049589+00:00",
+  "permalink": "https://www.instagram.com/reel/DhS8SPnBLBQ/"
 }
