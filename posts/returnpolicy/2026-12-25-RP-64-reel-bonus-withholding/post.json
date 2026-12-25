@@ -17,5 +17,10 @@
   "figures_checked": [
     "Bonus withholding: Schedule 5 Method A; single pay period uses regular table; limit 47% of additional payment; ATO Example 1 ($900 bonus, $1,400/wk: PAYG $260, HELP $104); withholding may be insufficient for end-of-year liability | ato.gov.au/tax-rates-and-codes/schedule-5-tax-table-for-back-payments-commissions-bonuses-and-similar-payments/withholding-amounts-examples (published 17 Jun 2026, 2026-27 tables), checked 13 Dec 2026"
   ],
-  "status": "queued"
+  "status": "published",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18040115474914231",
+  "published_at": "2026-12-25T14:31:05.630259+00:00",
+  "permalink": "https://www.instagram.com/reel/DhX_64tNMGJ/"
 }
