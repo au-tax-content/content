@@ -1,10 +1,10 @@
 # Instagram stats
 
-Updated Fri 25 Dec 2026, 10:38 PM (Sydney). Refreshes about every 4 hours.
+Updated Sat 26 Dec 2026, 5:50 AM (Sydney). Refreshes about every 4 hours.
 
 ## Retained (@retained.au)
 
-**Followers: 3** (-1 in the last 7 days)
+**Followers: 3** (+0 in the last 7 days)
 
 | Day | Reach | Profile visits |
 | --- | ---: | ---: |
