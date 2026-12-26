@@ -1,6 +1,6 @@
 # Instagram stats
 
-Updated Sat 26 Dec 2026, 5:50 AM (Sydney). Refreshes about every 4 hours.
+Updated Sat 26 Dec 2026, 11:13 AM (Sydney). Refreshes about every 4 hours.
 
 ## Retained (@retained.au)
 
@@ -8,13 +8,13 @@ Updated Sat 26 Dec 2026, 5:50 AM (Sydney). Refreshes about every 4 hours.
 
 | Day | Reach | Profile visits |
 | --- | ---: | ---: |
-| 2026-12-18 | 91 | 2 |
 | 2026-12-19 | 1 | 0 |
 | 2026-12-20 | 7 | 0 |
 | 2026-12-21 | 5 | 0 |
 | 2026-12-22 | 0 | 0 |
 | 2026-12-23 | 4 | 0 |
 | 2026-12-24 | 1 | 0 |
+| 2026-12-25 | 10 | 0 |
 
 **Top posts by reach**
 
@@ -32,13 +32,13 @@ Updated Sat 26 Dec 2026, 5:50 AM (Sydney). Refreshes about every 4 hours.
 
 | Day | Reach | Profile visits |
 | --- | ---: | ---: |
-| 2026-12-18 | 6 | 0 |
 | 2026-12-19 | 23 | 0 |
 | 2026-12-20 | 4 | 0 |
 | 2026-12-21 | 105 | 0 |
 | 2026-12-22 | 0 | 0 |
 | 2026-12-23 | 9 | 0 |
 | 2026-12-24 | 6 | 0 |
+| 2026-12-25 | 68 | 0 |
 
 **Top posts by reach**
 
