@@ -1,0 +1,22 @@
+{
+  "id": "RP-69",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "native list",
+  "series": "native list",
+  "pillar": "practical",
+  "publish_at": "2027-01-06T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 8344195318938437,
+  "audio_note": "Good Day",
+  "caption": "Starting a new job? The ATO says to sort these early.\n\n1. Complete the online commencement forms through ATO online services in myGov (Employment menu, New Employment) within 28 days of starting\n2. Your tax file number declaration covers your TFN, residency status, study and training loan debts, and whether you claim the tax-free threshold\n3. If no TFN is given and no valid exemption applies, your employer has to withhold at the top rate of tax plus Medicare\n4. Most employees can choose their own super fund using the standard choice form\n5. Print the summary and give it to your employer. You don't send it to the ATO\n\nThe catch: if your employer doesn't use online commencement forms they may give you paper versions instead. Check your details match your latest tax situation, and ask a registered adviser if you're unsure.\n\nSave this for day one.\n\n#newjob #tfn #superannuation #taxaustralia #paylesslegally",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "broll_credit": "Mizuno K, Pexels (man-crossing-the-street-13801230)",
+  "figures_checked": [
+    "New worker forms: online commencement forms within 28 days of starting (myGov, Employment menu, New Employment); print summary and give to employer, not the ATO; TFN declaration contents; no TFN and no exemption: top rate plus Medicare; most employees can choose super fund via standard choice form | ato.gov.au/businesses-and-organisations/hiring-and-paying-your-workers/engaging-a-worker/hiring-a-new-worker (updated 27 Jun 2026), checked 27 Dec 2026"
+  ],
+  "status": "queued"
+}

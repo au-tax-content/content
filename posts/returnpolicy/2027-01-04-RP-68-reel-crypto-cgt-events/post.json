@@ -1,0 +1,23 @@
+{
+  "id": "RP-68",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "native list",
+  "series": "native list",
+  "pillar": "lead",
+  "publish_at": "2027-01-04T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 1327478284628085,
+  "audio_note": "Melancholia",
+  "caption": "Crypto and tax: the ATO says most crypto activity counts as a transaction that can trigger a capital gains tax (CGT) event. Disposals include:\n\n1. Selling a crypto asset\n2. Swapping one crypto asset for another\n3. Converting crypto to Australian or foreign currency\n4. Buying goods or services with crypto\n5. Gifting crypto\n\nGains and losses are worked out by valuing the asset in AUD when you acquired it and when you disposed of it. Keep records of each: the date, what the transaction was for, who the other party was (their address is enough), and the AUD value at the time. The ATO suggests exporting your transaction history at least every 3 months.\n\nThe catch: each crypto asset is its own CGT asset, and business use of crypto has different rules. Ask a registered adviser if you trade a lot.\n\nSave this before you swap.\n\n#crypto #cgt #taxaustralia #taxtime #paylesslegally",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "broll_credit": "RDNE Stock project, Pexels (a-hand-placing-bitcoins-in-a-mouse-bank-8370543)",
+  "figures_checked": [
+    "Crypto disposals that can be CGT events: sell, gift, swap crypto for crypto, convert to fiat, buy goods/services; AUD valuation at acquisition and disposal | ato.gov.au/individuals-and-families/investments-and-assets/crypto-asset-investments/transactions-acquiring-and-disposing-of-crypto-assets/crypto-asset-transactions (updated 22 Jun 2026), checked 27 Dec 2026",
+    "Crypto records: date, purpose, other party, AUD value, exchange records; each asset separate CGT asset; export history at least every 3 months | ato.gov.au/individuals-and-families/investments-and-assets/crypto-asset-investments/keeping-crypto-records (updated 22 Jun 2026), checked 27 Dec 2026"
+  ],
+  "status": "queued"
+}

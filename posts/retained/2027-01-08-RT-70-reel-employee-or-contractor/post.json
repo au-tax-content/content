@@ -1,0 +1,22 @@
+{
+  "id": "RT-70",
+  "account": "retained",
+  "type": "reel",
+  "format": "native list",
+  "series": "native list",
+  "pillar": "practical",
+  "publish_at": "2027-01-08T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 1025342359089263,
+  "audio_note": "Put Your Best Face On (Instrumental)",
+  "caption": "Employee or independent contractor? The ATO looks at the whole working arrangement, not the label.\n\n1. A \"contractor\" label in the contract doesn't decide it\n2. Control: who has the legal right to decide how, where and when the work is done?\n3. Paid for time worked, or to achieve a specific result?\n4. Can they delegate the work, and is that right genuine, not a sham?\n5. Who provides the tools and bears the commercial risk if the work is faulty?\n6. Whose business benefits from the goodwill?\n\nThe catch: no single factor decides it, and it's not a checklist. Get it wrong and you may face penalties, and some contractors paid mainly for their labour still need super. Apprentices and trainees are always employees. Ask a registered adviser before you classify someone.\n\nSave this before you sign anyone.\n\n#smallbusiness #contractor #superguarantee #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "broll_credit": "Mikhail Nilov, Pexels (people-signing-documents-8731585)",
+  "figures_checked": [
+    "Employee vs contractor: indicia (control, integration, remuneration, delegation, tools, risk, goodwill); label doesn't determine; no single indicium decisive; employer must classify correctly, penalties possible; some contractors still need super (labour contracts) | ato.gov.au/businesses-and-organisations/hiring-and-paying-your-workers/employee-or-independent-contractor/difference-between-employees-and-independent-contractors (updated 17 Dec 2024), checked 27 Dec 2026"
+  ],
+  "status": "queued"
+}

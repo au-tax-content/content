@@ -1,0 +1,23 @@
+{
+  "id": "RT-68",
+  "account": "retained",
+  "type": "reel",
+  "format": "native list",
+  "series": "native list",
+  "pillar": "practical",
+  "publish_at": "2027-01-04T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 2111989726193682,
+  "audio_note": "Stay Awake",
+  "caption": "Hiring your first employee? 5 things the ATO says to sort before the first payday.\n\n1. Register for PAYG withholding before your first payment that you need to withhold from (even if nothing ends up withheld)\n2. Set up Single Touch Payroll: you report pay, withholding and super each time you pay\n3. Choose a default super fund and a payment method; super guarantee contributions are paid through SuperStream\n4. Ask the new hire for their tax file number declaration and standard choice super form. Employees can do the online commencement forms within 28 days of starting\n5. Check state payroll tax: you may need to register if your total payments pass your state or territory's threshold\n\nThe catch: first decide if the worker is an employee or a contractor, because that changes all of this. And fringe benefits tax only applies if you provide fringe benefits. Not sure? Ask a registered adviser.\n\nSave this before you hire.\n\n#smallbusiness #payroll #paydaysuper #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "broll_credit": "This And No Internet 25, Pexels (office-team-meeting-in-bright-workspace-39931085)",
+  "figures_checked": [
+    "Before first worker: register for PAYG withholding before first payment to withhold from; STP; default super fund and payment method, SuperStream; FBT only if benefits provided; state payroll tax if over threshold | ato.gov.au/businesses-and-organisations/hiring-and-paying-your-workers/engaging-a-worker/before-you-hire-your-first-worker (updated 24 Jul 2025), checked 27 Dec 2026",
+    "Hiring a new worker: online commencement forms within 28 days of starting; TFN declaration; standard choice super form | ato.gov.au/businesses-and-organisations/hiring-and-paying-your-workers/engaging-a-worker/hiring-a-new-worker (updated 27 Jun 2026), checked 27 Dec 2026"
+  ],
+  "status": "queued"
+}

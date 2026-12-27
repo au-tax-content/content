@@ -1,5 +1,13 @@
 # Notes: what's working (newest first)
 
+## 27 Dec 2026: weekly run (week of 4–10 Jan)
+
+**Scorecard (21–25 Dec, branded listloops):** Followers Retained 3, Return Policy 2 (no change), 0 follows, profile visits ~0. Retained RT-62/63/64 reach 5/5/16, hold 11–26% of 12 s; Return Policy RP-62 (negative gearing news) 104 reach, hold 60%, 1 save, RP-63 21, RP-64 (bonus withholding) 103, hold 28%. Medians now 12 (Retained) and 21 (Return Policy). News/ATO-rule topics did best again on RP; reach is still luck of the test audience. The native-clip experiment (RT/RP-65 to 67) starts publishing 28 Dec: judge 4 Jan.
+
+**Queue check:** full to Fri 1 Jan, so built Mon 4, Wed 6, Fri 8 Jan, 7:30 pm, both accounts, native_list over Pexels clips (6 Reels, figures 27 Dec in figures.md). Retained: first employee checklist, tax invoice 7 items, employee vs contractor. Return Policy: crypto CGT events, new-job forms (28 days), bank statement isn't a receipt. No repeats from the last 28 days.
+
+**Dropped:** a laundry/uniform Reel (2026-27 record rules cite a draft ruling; $150/$300 only for 2025-26 and earlier). Crypto "not a CGT event" claims and the super rate are not on the ATO pages read, so left out.
+
 ## 20 Dec 2026: weekly run (week of 28 Dec – 3 Jan, first native-clip week)
 
 **Scorecard (14–20 Dec):** Followers Retained 3 (-1), Return Policy 2 (0); profile visits ~0; 0 follows, 0 saves from the week's Reels. Only RT-58 (super before June, list loop) broke 100 reach (113, hold 4.1 s of 12 s); RP-52/54/58/60 got 10–20, everything else 0–5. Median Reel reach is 13 (Retained) and 18 (Return Policy) over 58 Reels. Reach is still lottery: the same format gets 113 or 2.

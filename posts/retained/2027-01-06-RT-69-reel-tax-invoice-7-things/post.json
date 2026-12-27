@@ -1,0 +1,23 @@
+{
+  "id": "RT-69",
+  "account": "retained",
+  "type": "reel",
+  "format": "native list",
+  "series": "native list",
+  "pillar": "practical",
+  "publish_at": "2027-01-06T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 662072209708834,
+  "audio_note": "Enough (Instrumental)",
+  "caption": "A tax invoice needs more than a total and a bank account. For taxable sales under $1,000, the ATO says it must show:\n\n1. That it's meant to be a tax invoice\n2. Your business identity\n3. Your ABN\n4. The date you issued it\n5. A brief description of what you sold, with quantity and price\n6. The GST amount (or a statement that the total price includes GST, when GST is one-eleventh of the total)\n7. How much of each sale is taxable\n\nSales of $1,000 or more also need the buyer's identity or ABN.\n\nThe catch: if a customer asks for a tax invoice you must provide one within 28 days, unless the sale is $82.50 or less including GST. A digital copy is fine if it has everything. Ask a registered adviser if your invoices mix taxable and GST-free items.\n\nSave this for your next invoice.\n\n#gst #invoicing #smallbusiness #taxaustralia #keepmore",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "broll_credit": "Mikhail Nilov, Pexels (person-typing-on-laptop-7821405)",
+  "figures_checked": [
+    "Tax invoice contents for taxable sales under $1,000 (7 items); $1,000+ also buyer identity or ABN | ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices/what-your-invoice-needs-to-include (updated 15 Dec 2026), checked 27 Dec 2026",
+    "Customer asks: provide within 28 days unless sale is $82.50 or less incl GST; digital invoices allowed | ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices/when-and-how-to-issue-tax-invoices (updated 15 Dec 2026), checked 27 Dec 2026"
+  ],
+  "status": "queued"
+}

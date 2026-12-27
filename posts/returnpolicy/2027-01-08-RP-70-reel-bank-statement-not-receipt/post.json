@@ -1,0 +1,22 @@
+{
+  "id": "RP-70",
+  "account": "returnpolicy",
+  "type": "reel",
+  "format": "native list",
+  "series": "native list",
+  "pillar": "practical",
+  "publish_at": "2027-01-08T19:30:00+11:00",
+  "trial": true,
+  "graduation": "SS_PERFORMANCE",
+  "audio_id": 6088611654531020,
+  "audio_note": "Spinning Sky",
+  "caption": "Your bank statement isn't proof on its own. The ATO says a bank or credit card statement isn't written evidence because it isn't from the supplier.\n\n1. Written evidence is something from the supplier, like a receipt or invoice\n2. For work-related expenses it shows the cost, the supplier's name, the nature of the expense and the date you bought it\n3. A photo of your receipt counts as long as it's a true and clear copy\n4. Keep written evidence for 5 years from the date you lodge your tax return\n5. The myDeductions tool in the ATO app can store your records digitally\n\nThe catch: some records have different timeframes (for example, assets and capital gains), and you also need a record of how you worked out each claim. Ask a registered adviser if you're unsure.\n\nSave this before you lodge.\n\n#taxreturn #receipts #recordkeeping #taxaustralia #paylesslegally",
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "images": [],
+  "broll_credit": "Leeloo The First, Pexels (a-person-using-magnifying-glass-and-calculator-while-writing-on-notebook-8970367)",
+  "figures_checked": [
+    "Records for individuals: bank or card statement alone is not written evidence; receipt/invoice from supplier; written evidence shows cost, supplier name, nature, date bought (and date prepared); photos of receipts accepted if true and clear copy; keep 5 years from lodgement; myDeductions in ATO app | ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/records-you-need-to-keep (updated 8 Jun 2026), checked 27 Dec 2026"
+  ],
+  "status": "queued"
+}
