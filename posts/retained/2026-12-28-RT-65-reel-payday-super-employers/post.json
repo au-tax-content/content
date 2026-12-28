@@ -19,5 +19,10 @@
     "Payday Super: from 1 July 2026 super paid each payday; must be received by the fund within 7 business days after payday (payday = day 0); rate still 12%, base is qualifying earnings; SG charge assessed by ATO with daily compounding interest and administrative uplift | ato.gov.au/businesses-and-organisations/super-for-employers/about-payday-super (updated 10 Aug 2026), checked 20 Dec 2026",
     "First year 1 July 2026 to 30 June 2027; ATO looks at paying each payday and fixing issues quickly; longer windows in some cases (new employee) | ato.gov.au/businesses-and-organisations/super-for-employers/missed-or-late-payday-super-payments/getting-it-right-compliance-in-the-first-year-of-payday-super (updated 23 Jun 2026), checked 20 Dec 2026"
   ],
-  "status": "queued"
+  "status": "published",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18108065735671690",
+  "published_at": "2026-12-28T09:43:44.070369+00:00",
+  "permalink": "https://www.instagram.com/reel/DhfNWfqhKN7/"
 }
