@@ -1,6 +1,6 @@
 # Instagram stats
 
-Updated Mon 28 Dec 2026, 5:55 PM (Sydney). Refreshes about every 4 hours.
+Updated Tue 29 Dec 2026, 6:13 AM (Sydney). Refreshes about every 4 hours.
 
 ## Retained (@retained.au)
 
@@ -21,10 +21,10 @@ Updated Mon 28 Dec 2026, 5:55 PM (Sydney). Refreshes about every 4 hours.
 | Post | Type | Reach | Likes | Saves | Shares |
 | --- | --- | ---: | ---: | ---: | ---: |
 | [RT-19](https://www.instagram.com/reel/Df1ia8Pj0aA/) | Reels | 124 | 0 | 1 | 0 |
+| [RT-65](https://www.instagram.com/reel/DhfNWfqhKN7/) | Reels | 115 | 0 | 0 | 0 |
 | [RT-58](https://www.instagram.com/reel/DhFEVwCti2W/) | Reels | 113 | 0 | 0 | 0 |
 | [RT-04](https://www.instagram.com/reel/DfOqmDajkQk/) | Reels | 105 | 0 | 0 | 0 |
 | [RT-30](https://www.instagram.com/reel/DgR2Y2xgCEc/) | Reels | 103 | 0 | 1 | 0 |
-| [RT-14R](https://www.instagram.com/reel/Dfoqe3NILfO/) | Reels | 102 | 0 | 0 | 0 |
 
 ## Return Policy (@returnpolicy.au)
 
@@ -48,5 +48,5 @@ Updated Mon 28 Dec 2026, 5:55 PM (Sydney). Refreshes about every 4 hours.
 | [RP-42](https://www.instagram.com/reel/DgpDe8Tijsv/) | Reels | 111 | 0 | 0 | 0 |
 | [RP-34](https://www.instagram.com/reel/DgbwfuBmQmi/) | Reels | 110 | 0 | 1 | 0 |
 | [RP-48](https://www.instagram.com/reel/Dg0G6eZNmYl/) | Reels | 110 | 0 | 0 | 0 |
-| [RP-21](https://www.instagram.com/reel/Df6s7RDDsnJ/) | Reels | 108 | 1 | 1 | 0 |
+| [RP-65](https://www.instagram.com/reel/DhfNa82M15l/) | Reels | 110 | 0 | 0 | 0 |
 
