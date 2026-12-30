@@ -18,5 +18,10 @@
   "figures_checked": [
     "GST registration: $75,000 or more GST turnover (current month + previous 11, or projected current + next 11); GST turnover = business income not profit minus GST in sales etc; register within 21 days; taxi/limo/ride-sourcing must register regardless; below threshold optional, generally stay registered 12 months; must lodge BAS; late registration can mean GST owing on sales since the date you should have registered plus penalties and interest | ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/registering-for-gst (updated 14 Sep 2026), checked 20 Dec 2026"
   ],
-  "status": "queued"
+  "status": "published",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "18141741874734602",
+  "published_at": "2026-12-30T12:05:15.866974+00:00",
+  "permalink": "https://www.instagram.com/reel/DhknMMUKIZw/"
 }
