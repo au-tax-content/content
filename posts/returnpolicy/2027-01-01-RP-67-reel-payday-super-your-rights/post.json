@@ -18,5 +18,10 @@
   "figures_checked": [
     "Payday Super: from 1 July 2026 super paid each payday; received by fund within 7 business days after payday; rate still 12% on qualifying earnings; late = super guarantee charge assessed by ATO; exceptions e.g. new employee | ato.gov.au/businesses-and-organisations/super-for-employers/about-payday-super (updated 10 Aug 2026) and .../getting-it-right-compliance-in-the-first-year-of-payday-super (updated 23 Jun 2026), checked 20 Dec 2026"
   ],
-  "status": "queued"
+  "status": "published",
+  "trial_used": false,
+  "trial_error": "HTTP 400: Application does not have permission for this action (code 10, subcode 2207081)",
+  "media_id": "17953172412366580",
+  "published_at": "2027-01-01T09:41:19.180664+00:00",
+  "permalink": "https://www.instagram.com/reel/DhpgcuKB8Lr/"
 }
